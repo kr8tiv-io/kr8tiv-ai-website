@@ -1,53 +1,19 @@
----
-slug: ai-scams-small-business-canada
-title: "How do AI scams target small businesses in Canada, and how do you stop them?"
-seo_title: "AI scams targeting Canadian shops | KR8TIV AI"
-meta_description: "Cloned voices, fake invoices, and Google listing calls hit Canadian shops. A code word, a known-number call-back, and a till card hold the money."
-excerpt: "The voice can sound like you, and the invoice can be spelled perfectly. A code word and a call-back on a number you already trust will stop the payment."
-publish_date: '2026-12-10'
-updated: '2026-12-10'
-draft: true
-author: Matt Haynes
-category: Field notes
-read_minutes: 12
-tags:
-- AI scams
-- Small business
-- Alberta
-- Phishing
-- Cyber security
-- Google Business Profile
-keywords:
-- AI scams targeting small businesses Canada
-- business email compromise small business
-- voice cloning phone scam Canada
-- fake Google Business Profile verification call
-- CRA scam calls for businesses
-- how to report a scam Canadian Anti-Fraud Centre
-- Google review extortion small business
-hero_image: /blog/images/ai-scams-small-business-canada-hero
-hero_alt: "A shop owner in a worn jacket and safety glasses takes a phone call in an auto shop, with a pickup raised on a lift behind a frosted window"
-og_image: /blog/images/ai-scams-small-business-canada-og.jpg
-summary:
-- "A familiar voice, a clean email, and a Google listing call are the same trick: urgency plus trust."
-- "Any payment change gets a call-back on a number you already saved, and a code word covers the family and the crew."
-- "In the first hour, call the bank, report to police and the Canadian Anti-Fraud Centre, and keep the messages."
-- "Pin the rules by the till and rehearse three scenarios out loud."
-faqs:
-- q: "Can a scammer copy my voice from a short video or voicemail?"
-  a: "Yes. The Canadian Centre for Cyber Security says people use artificial intelligence and a short audio sample to imitate a voice you trust, and they can fake the caller ID so your own number appears. A familiar voice is not proof. Ask for the code word, then hang up and call back on a number you already saved."
-- q: "What if a supplier emails new banking details?"
-  a: "Do not reply, and do not call the number in that email. Call the supplier on the number from your last real invoice, a contract, or your contacts. The Canadian Anti-Fraud Centre says these payment redirections often impersonate a supplier, a contractor, or an executive, and they wait until you are hard to reach. If the real supplier did not ask for the change, tell them, and tell your bank if you already paid."
-- q: "Does Google phone businesses about their listing?"
-  a: "Google does call some businesses to check public details such as hours, and those calls say they are from Google and why. On those calls Google will not ask you to pay, to sign up for a service, or to give personal or payment information, and it will not ask you to read out a verification code. If the caller wants money, a password, or a code, hang up and sign in to your profile yourself."
-- q: "How do I know a CRA call about my business is real?"
-  a: "The CRA will not demand gift cards, prepaid cards, cryptocurrency, or an immediate Interac e-transfer, and it will not threaten arrest. Caller ID can be faked. Ask for a name and a callback number, hang up, and confirm the number before you use it. For business tax questions, call 1-800-959-5525, which the CRA lists for businesses."
-- q: "What do I do in the first hour if we already sent the money?"
-  a: "Call your bank or credit union on the number printed on the card and ask them to stop or recall the payment. Then report it to your local police and to the Canadian Anti-Fraud Centre at 1-888-495-8501. Keep the emails, texts, and screenshots. Do not pay anyone who calls later and offers to recover the funds for a fee."
-- q: "Is a code word enough for a one-person shop?"
-  a: "The code word stops the voice trick. The call-back rule stops the invoice trick. You still want multi-factor authentication on email and banking, and a pause before any payment over the amount you chose. A one-person shop can use a spouse, a bookkeeper, or a saved number and a ten-minute wait. One urgent voice should not be able to move the money alone."
----
+# How do AI scams target small businesses in Canada, and how do you stop them?
 
+This is a plain-text version of https://kr8tiv.ai/blog/ai-scams-small-business-canada/. The HTML page is the source of truth.
+
+- Author: Matt Haynes, founder of KR8TIV AI (Edmonton, Alberta)
+- Published: December 10, 2026. Updated: December 10, 2026.
+- Blog: https://kr8tiv.ai/blog/
+
+The voice can sound like you, and the invoice can be spelled perfectly. A code word and a call-back on a number you already trust will stop the payment.
+
+## The short answer
+
+- A familiar voice, a clean email, and a Google listing call are the same trick: urgency plus trust.
+- Any payment change gets a call-back on a number you already saved, and a code word covers the family and the crew.
+- In the first hour, call the bank, report to police and the Canadian Anti-Fraud Centre, and keep the messages.
+- Pin the rules by the till and rehearse three scenarios out loud.
 
 Picture a bookkeeper at an Edmonton shop with the banking app already open. The call sounds like the owner, down to the pause before a joke. The real owner is in the bay with a truck on the lift and his phone in a jacket pocket. The voice wants an Interac e-transfer before the bank closes, to a supplier the shop already uses, at a new account. The new account is the scam.
 
@@ -93,18 +59,18 @@ This is the one that empties the operating account. The Centre describes a patie
 
 Do not reply to ask if it is real. Whoever holds the mailbox will say yes. Call the number on the last real invoice, the contract, or the card you saved before today. The Centre wants that spoken check on every urgent payment and every banking change, including a message that looks like it came from you.
 
-[Evolve Eco Blasting](../../work/evolve/) in Edmonton is one crew and no office staff. The person on the tools is the person who would approve the transfer. The saved number is the control.
+[Evolve Eco Blasting](https://kr8tiv.ai/work/evolve/) in Edmonton is one crew and no office staff. The person on the tools is the person who would approve the transfer. The saved number is the control.
 
 ## Why is the phishing email spelled perfectly?
 
-The Cyber Centre says artificial intelligence now writes phishing in a natural style and a company's wording, so tidy grammar will not expose it. Read the request: money, a new account, a code, a link, an unexpected file, secrecy, or a deadline. Hover the address. The display name can be your lumber yard while the domain is one letter off. Do not open a surprise file on the computer that signs into the bank. If approval prompts arrive and you did not start a login, deny them. That repeat-until-you-tap pattern is what the Cyber Centre calls multi-factor authentication fatigue. The separate phone call is what actually stops the payment, which is the useful line in [what AI can and cannot do for a small business](../../blog/what-ai-can-and-cant-do-for-your-business/).
+The Cyber Centre says artificial intelligence now writes phishing in a natural style and a company's wording, so tidy grammar will not expose it. Read the request: money, a new account, a code, a link, an unexpected file, secrecy, or a deadline. Hover the address. The display name can be your lumber yard while the domain is one letter off. Do not open a surprise file on the computer that signs into the bank. If approval prompts arrive and you did not start a login, deny them. That repeat-until-you-tap pattern is what the Cyber Centre calls multi-factor authentication fatigue. The separate phone call is what actually stops the payment, which is the useful line in [what AI can and cannot do for a small business](https://kr8tiv.ai/blog/what-ai-can-and-cant-do-for-your-business/).
 
 
 ## Is that Google call about your Business Profile a scam?
 
 If they want money or a code, yes. [Google's page on fraudulent calls and texts](https://support.google.com/business/answer/6212928?hl=en) says real calls may check hours, prices, or reservations, they say they are from Google, and they will not ask you to pay, to sign up, or to hand over personal information, and they will not promise you a special spot. Google's verification steps say it will never ask for your code and will not call you to collect it. You type the code in the profile. A pushy call gets a hang-up. Do not press 1. Sign in yourself.
 
-Review extortion starts as a pile of new 1-star and 2-star reviews, then a WhatsApp message or email demanding money or a favour. Do not pay. Screenshot the demand with the time and the sender, copy the review links, and file Google's merchant extortion report. The [Competition Bureau](https://www.canada.ca/en/competition-bureau/news/2022/03/five-star-fake-out.html) says a sudden spike, new profiles, and repeated vague wording are the signs of manufactured reviews. Report those to the Bureau, and report the extortion to police and the Anti-Fraud Centre. Lock the profile. That listing is how a lot of people choose a shop, which I wrote about in [how businesses get seen online](https://kr8tiv.io/blog/how-businesses-get-seen-online/).
+Review extortion starts as a pile of new 1-star and 2-star reviews, then a chat message or email demanding money or a favour. Do not pay. Screenshot the demand with the time and the sender, copy the review links, and file Google's merchant extortion report. The [Competition Bureau](https://www.canada.ca/en/competition-bureau/news/2022/03/five-star-fake-out.html) says a sudden spike, new profiles, and repeated vague wording are the signs of manufactured reviews. Report those to the Bureau, and report the extortion to police and the Anti-Fraud Centre. Lock the profile. That listing is how a lot of people choose a shop, which I wrote about in [how businesses get seen online](https://kr8tiv.io/blog/how-businesses-get-seen-online/).
 
 ## What should you do with a too-perfect job applicant?
 
@@ -114,7 +80,7 @@ Applicants coming at you are the other half. The Cyber Centre describes syntheti
 
 ## How do you spot a CRA scam aimed at your business?
 
-The CRA does contact businesses about GST/HST, filings, and balances. Its [scam page](https://www.canada.ca/en/revenue-agency/corporate/scams-fraud/recognize-scam.html) says it will not refund you by e-transfer or text, will not take cryptocurrency, and will not demand immediate payment by Interac e-transfer, crypto, prepaid cards, or gift cards. It will not threaten arrest or use aggressive language, and it will not ask for personal or financial details by voicemail or email. It does not use WhatsApp. A text is a sign-in code if you enrolled, not a tax bill.
+The CRA does contact businesses about GST/HST, filings, and balances. Its [scam page](https://www.canada.ca/en/revenue-agency/corporate/scams-fraud/recognize-scam.html) says it will not refund you by e-transfer or text, and will not demand immediate payment by Interac e-transfer, prepaid cards, or gift cards. It will not threaten arrest or use aggressive language, and it will not ask for personal or financial details by voicemail or email. A text is a sign-in code if you enrolled, not a tax bill.
 
 Caller ID can show a real CRA number and still be fake. Ask for a name and a callback number, hang up, and confirm it before you dial. Businesses use 1-800-959-5525. Official pages start with canada.ca or end with cra-arc.gc.ca. If they phoned you and want the one-time passcode, refuse. The CRA will never call to ask for it. If you called a number you already checked, you may give a code to their system or the agent.
 
@@ -158,7 +124,7 @@ Write your amount in the blank. Stick it where the person who pays can see it.
 - Bank change, pay deposit, or gift cards: hang up, then call a number you saved earlier.
 - Two people, or a ten-minute pause plus that call, over $________.
 - Google will not ask you to pay on a listing call, or to read a code.
-- The CRA will not take gift cards, crypto, or a rushed e-transfer, and it will not call you for your one-time passcode.
+- The CRA will not take gift cards or a rushed e-transfer, and it will not call you for your one-time passcode.
 - Multi-factor authentication is on for email, the bank, and the Google profile. The admin login is not the inbox on the truck.
 - First hour: bank, police, Canadian Anti-Fraud Centre 1-888-495-8501. Keep the messages.
 - A recovery fee is another scam.
@@ -168,7 +134,7 @@ Write your amount in the blank. Stick it where the person who pays can see it.
 
 Read the card out loud before a shift, and again with every new hire. October is Cyber Security Awareness Month on the Get Cyber Safe calendar.
 
-[The AI rule that fits on one page](../../blog/ai-policy-small-business-alberta/) keeps bank details and odd invoices out of chat tools. Do not paste a suspect invoice into a personal login to ask if it looks wrong. The longer notes are [AI training for employees in Canada](../../blog/ai-training-for-employees-canada/) and [an AI-ready crew in Alberta](../../blog/ai-ready-workforce-alberta/). I run the three scenes on site. The point of [that training](../../training/) is the pause before the payment.
+[The AI rule that fits on one page](https://kr8tiv.ai/blog/ai-policy-small-business-alberta/) keeps bank details and odd invoices out of chat tools. Do not paste a suspect invoice into a personal login to ask if it looks wrong. The longer notes are [AI training for employees in Canada](https://kr8tiv.ai/blog/ai-training-for-employees-canada/) and [an AI-ready crew in Alberta](https://kr8tiv.ai/blog/ai-ready-workforce-alberta/). I run the three scenes on site. The point of [that training](https://kr8tiv.ai/training/) is the pause before the payment.
 
 ## Frequently asked questions
 
@@ -186,7 +152,31 @@ Google does call some businesses to check public details such as hours, and thos
 
 ### How do I know a CRA call about my business is real?
 
-The CRA will not demand gift cards, prepaid cards, cryptocurrency, or an immediate Interac e-transfer, and it will not threaten arrest. Caller ID can be faked. Ask for a name and a callback number, hang up, and confirm the number before you use it. For business tax questions, call 1-800-959-5525, which the CRA lists for businesses.
+The CRA will not demand gift cards, prepaid cards, or an immediate Interac e-transfer, and it will not threaten arrest. Caller ID can be faked. Ask for a name and a callback number, hang up, and confirm the number before you use it. For business tax questions, call 1-800-959-5525, which the CRA lists for businesses.
+
+### What do I do in the first hour if we already sent the money?
+
+Call your bank or credit union on the number printed on the card and ask them to stop or recall the payment. Then report it to your local police and to the Canadian Anti-Fraud Centre at 1-888-495-8501. Keep the emails, texts, and screenshots. Do not pay anyone who calls later and offers to recover the funds for a fee.
+
+### Is a code word enough for a one-person shop?
+
+The code word stops the voice trick. The call-back rule stops the invoice trick. You still want multi-factor authentication on email and banking, and a pause before any payment over the amount you chose. A one-person shop can use a spouse, a bookkeeper, or a saved number and a ten-minute wait. One urgent voice should not be able to move the money alone.
+
+### Can a scammer copy my voice from a short video or voicemail?
+
+Yes. The Canadian Centre for Cyber Security says people use artificial intelligence and a short audio sample to imitate a voice you trust, and they can fake the caller ID so your own number appears. A familiar voice is not proof. Ask for the code word, then hang up and call back on a number you already saved.
+
+### What if a supplier emails new banking details?
+
+Do not reply, and do not call the number in that email. Call the supplier on the number from your last real invoice, a contract, or your contacts. The Canadian Anti-Fraud Centre says these payment redirections often impersonate a supplier, a contractor, or an executive, and they wait until you are hard to reach. If the real supplier did not ask for the change, tell them, and tell your bank if you already paid.
+
+### Does Google phone businesses about their listing?
+
+Google does call some businesses to check public details such as hours, and those calls say they are from Google and why. On those calls Google will not ask you to pay, to sign up for a service, or to give personal or payment information, and it will not ask you to read out a verification code. If the caller wants money, a password, or a code, hang up and sign in to your profile yourself.
+
+### How do I know a CRA call about my business is real?
+
+The CRA will not demand gift cards, prepaid cards, or an immediate Interac e-transfer, and it will not threaten arrest. Caller ID can be faked. Ask for a name and a callback number, hang up, and confirm the number before you use it. For business tax questions, call 1-800-959-5525, which the CRA lists for businesses.
 
 ### What do I do in the first hour if we already sent the money?
 
@@ -198,4 +188,4 @@ The code word stops the voice trick. The call-back rule stops the invoice trick.
 
 ## If you want this rehearsed with your crew
 
-The card covers a two-person shop and a one-crew outfit with no office. If you want those scenes run with the people who answer your phone, including the round where the owner is the one being told no, [tell us what your team is working on](../../start/).
+The card covers a two-person shop and a one-crew outfit with no office. If you want those scenes run with the people who answer your phone, including the round where the owner is the one being told no, [tell us what your team is working on](https://kr8tiv.ai/start/).

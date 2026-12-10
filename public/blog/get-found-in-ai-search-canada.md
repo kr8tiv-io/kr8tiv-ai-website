@@ -1,53 +1,19 @@
----
-slug: get-found-in-ai-search-canada
-title: "How to get your business seen in AI search"
-seo_title: "Get found in AI search in Canada | KR8TIV AI"
-meta_description: "ChatGPT, Gemini, Copilot, and Google AI Overviews pick Edmonton businesses from the web. Here is how to be named, and how to catch a wrong fact."
-excerpt: "A homeowner asks a chatbot who to call. The answer is stitched from your website, your listings, and whoever else the web already trusts."
-publish_date: '2026-12-10'
-updated: '2026-12-10'
-draft: true
-author: Matt Haynes
-category: Field notes
-read_minutes: 11
-tags:
-- AI search
-- Edmonton
-- Small business
-- Google Business Profile
-- Reviews
-- ChatGPT
-keywords:
-- how to get found in AI search Canada
-- ChatGPT recommend my business Edmonton
-- Google AI Overviews local business
-- Bing Webmaster Tools Copilot
-- show up in Perplexity search
-- Apple Business Connect Siri
-- Edmonton small business AI search
-hero_image: /blog/images/get-found-in-ai-search-canada-hero
-hero_alt: "A smiling shop owner in a plaid shirt and canvas apron leans on a wooden counter reading her phone, with sacks of beans, a coffee roaster, and a snowy field glowing in low winter sun behind her"
-og_image: /blog/images/get-found-in-ai-search-canada-og.jpg
-summary:
-- "AI answers are built from web pages, search indexes, maps, reviews, and directories, and you do not control the final sentence."
-- "Google says AI Overviews and AI Mode use the same Search index as regular results, so a clear, indexed page still matters."
-- "Bing matters because Copilot queries Bing, and Microsoft says the same web index feeds ChatGPT."
-- "Match your name, phone, hours, and service area everywhere, then test real prompts and fix the source of any wrong fact."
-faqs:
-- q: "How do I get my business to show up in ChatGPT?"
-  a: "ChatGPT rewrites the question and sends targeted searches to partner providers. A general location from the network can turn a vague near me question into a city name. Microsoft says Web IQ powers ChatGPT and is built on the same web index as its own AI products, so a page Bing can find is part of the path. Nobody can force the sentence."
-- q: "Does Google AI Overviews use my website?"
-  a: "It can, when the page is indexed and allowed to show a snippet. Google says AI Overviews and AI Mode pull from the same Search index as regular results and link to the pages they used. A Google Business Profile can add local details. Being eligible does not mean you are named every time."
-- q: "Do I need Bing if my customers use Google?"
-  a: "Yes, if customers use Copilot. Copilot sends a short query to the Bing search service, and Microsoft says that same web index feeds ChatGPT through Web IQ. There is no separate submission. Add the site in Bing Webmaster Tools, send the sitemap, and claim Bing Places so the hours match."
-- q: "Can I pay a company to guarantee a spot in AI search?"
-  a: "No honest offer can guarantee a mention in ChatGPT, Gemini, Perplexity, Grok, Copilot, or Google AI Overviews. Those answers come from the web, and the companies behind the tools do not sell a spot in the sentence. Put the money into accurate pages, real reviews, and listings that match."
-- q: "Are fake reviews illegal if an AI tool repeats them?"
-  a: "The Competition Bureau says reviews that leave a false or misleading impression can create liability under the Competition Act. Employees who review their own company, or a competitor, must disclose that connection, even when the opinion is honest. An assistant that repeats a fake review does not make it lawful. Ask real customers."
-- q: "What should I type to see if AI tools mention my business?"
-  a: "In a fresh chat, ask for the best provider of your service in Edmonton, and who does that work near Sherwood Park. Note whether you are named, which links are cited, and whether the hours, phone, and service area are right. Run it in ChatGPT, Gemini, Copilot, Perplexity, Grok, and Google AI Overviews or AI Mode, then repeat on another day."
----
+# How to get your business seen in AI search
 
+This is a plain-text version of https://kr8tiv.ai/blog/get-found-in-ai-search-canada/. The HTML page is the source of truth.
+
+- Author: Matt Haynes, founder of KR8TIV AI (Edmonton, Alberta)
+- Published: December 10, 2026. Updated: December 10, 2026.
+- Blog: https://kr8tiv.ai/blog/
+
+A homeowner asks a chatbot who to call. The answer is stitched from your website, your listings, and whoever else the web already trusts.
+
+## The short answer
+
+- AI answers are built from web pages, search indexes, maps, reviews, and directories, and you do not control the final sentence.
+- Google says AI Overviews and AI Mode use the same Search index as regular results, so a clear, indexed page still matters.
+- Bing matters because Copilot queries Bing, and Microsoft says the same web index feeds ChatGPT.
+- Match your name, phone, hours, and service area everywhere, then test real prompts and fix the source of any wrong fact.
 
 A furnace dies on a Tuesday night in Mill Woods. The house is cold. Somebody asks the phone who fixes furnaces in Edmonton tonight, and they call the name that comes back.
 
@@ -95,7 +61,7 @@ Claim Bing Places the same day you fix the Google profile. Same address, hours, 
 
 ## How do you show up for Siri and Apple Maps?
 
-Siri and Apple Maps read the place card in [Apple Business](https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/), the free tool that took over from Apple Business Connect. Apple said the older place cards would move on April 14, 2026. Update photos, hours, and holiday closures on that card. It shows across Apple Maps, Mail, Wallet, Siri, and other Apple apps. There is no separate Siri form. A stale number in Siri is a stale place card.
+Siri and Apple Maps read the place card in [Apple Business](https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/), the free tool that took over from Apple Business Connect. Apple said the older place cards would move on April 14, 2026. Update photos, hours, and holiday closures on that card. It shows across Apple Maps, Mail, Siri, and other Apple apps. There is no separate Siri form. A stale number in Siri is a stale place card.
 
 ## Make the facts match, including winter hours
 
@@ -111,7 +77,7 @@ Assistants repeat whichever version they can find. Write one block and check eve
 
 Put that block on the website, the Google Business Profile, Bing Places, Apple Business, and your Edmonton Chamber of Commerce profile if you have one. The Chamber directory is public. Add a trade association you already belong to, and a Business Improvement Area such as Old Strathcona or 124 Street only if you operate there.
 
-[Evolve Eco Blasting](../../work/evolve/) in Edmonton is one crew and zero office staff, so the site and the listings are the person who picks up. When they disagree, the old line can be the one that gets quoted.
+[Evolve Eco Blasting](https://kr8tiv.ai/work/evolve/) in Edmonton is one crew and zero office staff, so the site and the listings are the person who picks up. When they disagree, the old line can be the one that gets quoted.
 
 Hours go stale first. Before Christmas markets, and again in the January cold, change the profile and the website on the same day, including a blizzard closure. Say when construction-season booking opens. A restaurant near the arena should say if it takes a walk-in before a game.
 
@@ -132,7 +98,7 @@ Give each service its own page when people buy it on its own. Answer these up fr
 
 Write the FAQ the way you would answer the phone. "Do you come to Sherwood Park in January?" can be: "Yes. We book Sherwood Park through the winter. If a pipe is leaking, say so, and we treat it as urgent. Routine visits are usually the next open morning."
 
-One page that names the real service area is enough. For what these tools still get wrong on a decent site, see [what AI can and cannot do for your business](../../blog/what-ai-can-and-cant-do-for-your-business/).
+One page that names the real service area is enough. For what these tools still get wrong on a decent site, see [what AI can and cannot do for your business](https://kr8tiv.ai/blog/what-ai-can-and-cant-do-for-your-business/).
 
 ## Do reviews and local mentions still count?
 
@@ -190,7 +156,7 @@ Run them in ChatGPT with web search on, in Gemini, Copilot, Perplexity, Grok, an
 
 Write down whether your name appeared, which links were cited, which facts were wrong, who was named in your place and what their first paragraph says, and any detail that no page of yours contains.
 
-Fix the page and the profiles. A reply inside the chat does not update the web. If another company won because their page names Sherwood Park and yours says "area," edit yours, then test again in a week. Crews who want to practise these prompts can do that in [AI training on site](../../services/ai-training/).
+Fix the page and the profiles. A reply inside the chat does not update the web. If another company won because their page names Sherwood Park and yours says "area," edit yours, then test again in a week. Crews who want to practise these prompts can do that in [AI training on site](https://kr8tiv.ai/services/ai-training/).
 
 ## What should you refuse to buy?
 
@@ -198,7 +164,7 @@ Skip bought reviews and staff posts that pretend to be customers. Ask two happy 
 
 Skip pages that could describe any city with Edmonton pasted on. Google's guide says publish what a visitor finds satisfying, and skip scaled pages built to manipulate results. If you would not hand the page to a client in the shop, do not publish it.
 
-Nobody sells a guaranteed sentence in ChatGPT, Gemini, Copilot, Perplexity, Grok, or Google's AI answers. Read [how AI scams hit small businesses in Canada](../../blog/ai-scams-small-business-canada/) before you pay. You can do the honest work and still miss a given answer. The tools choose.
+Nobody sells a guaranteed sentence in ChatGPT, Gemini, Copilot, Perplexity, Grok, or Google's AI answers. Read [how AI scams hit small businesses in Canada](https://kr8tiv.ai/blog/ai-scams-small-business-canada/) before you pay. You can do the honest work and still miss a given answer. The tools choose.
 
 ## Frequently asked questions
 
@@ -226,6 +192,30 @@ The Competition Bureau says reviews that leave a false or misleading impression 
 
 In a fresh chat, ask for the best provider of your service in Edmonton, and who does that work near Sherwood Park. Note whether you are named, which links are cited, and whether the hours, phone, and service area are right. Run it in ChatGPT, Gemini, Copilot, Perplexity, Grok, and Google AI Overviews or AI Mode, then repeat on another day.
 
+### How do I get my business to show up in ChatGPT?
+
+ChatGPT rewrites the question and sends targeted searches to partner providers. A general location from the network can turn a vague near me question into a city name. Microsoft says Web IQ powers ChatGPT and is built on the same web index as its own AI products, so a page Bing can find is part of the path. Nobody can force the sentence.
+
+### Does Google AI Overviews use my website?
+
+It can, when the page is indexed and allowed to show a snippet. Google says AI Overviews and AI Mode pull from the same Search index as regular results and link to the pages they used. A Google Business Profile can add local details. Being eligible does not mean you are named every time.
+
+### Do I need Bing if my customers use Google?
+
+Yes, if customers use Copilot. Copilot sends a short query to the Bing search service, and Microsoft says that same web index feeds ChatGPT through Web IQ. There is no separate submission. Add the site in Bing Webmaster Tools, send the sitemap, and claim Bing Places so the hours match.
+
+### Can I pay a company to guarantee a spot in AI search?
+
+No honest offer can guarantee a mention in ChatGPT, Gemini, Perplexity, Grok, Copilot, or Google AI Overviews. Those answers come from the web, and the companies behind the tools do not sell a spot in the sentence. Put the money into accurate pages, real reviews, and listings that match.
+
+### Are fake reviews illegal if an AI tool repeats them?
+
+The Competition Bureau says reviews that leave a false or misleading impression can create liability under the Competition Act. Employees who review their own company, or a competitor, must disclose that connection, even when the opinion is honest. An assistant that repeats a fake review does not make it lawful. Ask real customers.
+
+### What should I type to see if AI tools mention my business?
+
+In a fresh chat, ask for the best provider of your service in Edmonton, and who does that work near Sherwood Park. Note whether you are named, which links are cited, and whether the hours, phone, and service area are right. Run it in ChatGPT, Gemini, Copilot, Perplexity, Grok, and Google AI Overviews or AI Mode, then repeat on another day.
+
 ## Bring the wrong answer with you
 
-You do not need a perfect site to start. A screenshot of the wrong hours, and the page that caused them, is enough. Fixing the source is usually an afternoon of work, and it is the kind of tidy, practical job KR8TIV AI does for Edmonton and Canadian businesses. If you would like a hand, [tell us what you are working on](../../start/) and bring the screenshot.
+You do not need a perfect site to start. A screenshot of the wrong hours, and the page that caused them, is enough. Fixing the source is usually an afternoon of work, and it is the kind of tidy, practical job KR8TIV AI does for Edmonton and Canadian businesses. If you would like a hand, [tell us what you are working on](https://kr8tiv.ai/start/) and bring the screenshot.

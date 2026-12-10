@@ -1,59 +1,25 @@
----
-slug: ai-policy-small-business-alberta
-title: "Does a small Alberta business need an AI policy? Here is one page that works"
-seo_title: "A one-page AI policy for Alberta shops | KR8TIV AI"
-meta_description: "Staff already paste customer details into ChatGPT. A one-page AI policy for Alberta shops covers what stays out, who reviews it, and the privacy rules."
-excerpt: "Your crew already has a chat tool on their phones. One page can say which account is allowed, what never gets pasted, and who reads the draft before it goes out."
-publish_date: '2026-12-10'
-updated: '2026-12-10'
-draft: true
-author: Matt Haynes
-category: Field notes
-read_minutes: 12
-tags:
-- AI policy
-- Alberta
-- Small business
-- Privacy
-- Hiring
-- PIPA
-keywords:
-- AI use policy for small business Canada
-- AI policy template Alberta
-- what not to put in ChatGPT at work
-- PIPA and generative AI Alberta
-- PIPEDA generative AI principles for business
-- AI hiring Alberta Human Rights Act
-- ChatGPT business account versus personal
-hero_image: /blog/images/ai-policy-small-business-alberta-hero
-hero_alt: "Six people in work jackets and flannel sit around a long wooden table in a bright Edmonton warehouse, phones and coffee mugs in front of them, one man reading from a single sheet of paper"
-og_image: /blog/images/ai-policy-small-business-alberta-og.jpg
-summary:
-- "Name the approved work account, turn off training where the vendor allows it, and keep customer, health, and client files out of the prompt."
-- "A person reads every email, quote, ad, and post before it leaves, and you tell a customer when they are talking to a tool."
-- "Alberta PIPA and federal PIPEDA still apply to personal information, and the Alberta Human Rights Act still applies to hiring."
-- "Keep the rule to one page, teach it in a twenty-minute meeting, and read it again every few months."
-faqs:
-- q: "Do I need a written AI policy for a two-person shop?"
-  a: "Yes. The mistake is a paste, and a two-person shop can make it on a Tuesday. Write one page, name the tool and the person to ask, and read it out loud once. If you work alone, write it for the tired version of you."
-- q: "Can my staff use the free version of ChatGPT?"
-  a: "Only on the approved list, with Improve the model for everyone turned off, and with no personal information, health information, passwords, or client files. OpenAI says sharing is on by default for Free, Plus, and Pro personal workspaces, and off by default for Business, Enterprise, and Edu. The plan does not replace the never list."
-- q: "Does PIPA ban AI in Alberta?"
-  a: "No. The Personal Information Protection Act does not mention chat tools. It requires consent, a purpose a reasonable person would consider appropriate, and protection from unauthorized disclosure. Pasting a customer's details into a chat tool is a disclosure. If you cannot explain the purpose and the protection, do not paste it."
-- q: "Do I have to tell customers that we use AI?"
-  a: "Tell them when they are talking to a tool, or when a tool had a real part in a decision about them, and name a person they can ask. An email a person rewrote and sent does not need a footnote. Canada's privacy commissioners said this on December 7, 2023: be open, and keep a human accountable for the decision."
-- q: "Can I use AI to screen job applicants in Alberta?"
-  a: "Do not. A résumé is personal information, and it often shows protected grounds under the Alberta Human Rights Act, such as age, gender, place of origin, family status, or disability. The Act covers job ads, applications, and employment. A person reads every application. A tool may only help you phrase duties, with no candidate's name in the prompt."
-- q: "Who owns text that AI writes for a client?"
-  a: "Do not assume you own it, and do not promise the client they do. A federal report says Canadian cases point to a human author who exercises skill and judgment, and that a rule for thin human input was still under study. Read the client contract and the tool's terms before you send the draft as the work."
----
+# Does a small Alberta business need an AI policy? Here is one page that works
 
+This is a plain-text version of https://kr8tiv.ai/blog/ai-policy-small-business-alberta/. The HTML page is the source of truth.
+
+- Author: Matt Haynes, founder of KR8TIV AI (Edmonton, Alberta)
+- Published: December 10, 2026. Updated: December 10, 2026.
+- Blog: https://kr8tiv.ai/blog/
+
+Your crew already has a chat tool on their phones. One page can say which account is allowed, what never gets pasted, and who reads the draft before it goes out.
+
+## The short answer
+
+- Name the approved work account, turn off training where the vendor allows it, and keep customer, health, and client files out of the prompt.
+- A person reads every email, quote, ad, and post before it leaves, and you tell a customer when they are talking to a tool.
+- Alberta PIPA and federal PIPEDA still apply to personal information, and the Alberta Human Rights Act still applies to hiring.
+- Keep the rule to one page, teach it in a twenty-minute meeting, and read it again every few months.
 
 The invoice complaint landed at 4:40 p.m. on a Tuesday in January. A customer was unhappy about a charge, the shop was loud, and the office was a corner of the parts counter. The free ChatGPT on a personal phone was the shortcut. In went the name, the street in Mill Creek, the dollar amount, and the angry text. Out came a calm reply. The reply was good. The paste was the problem.
 
 Nobody was sneaking. They wanted to answer before the customer cooled off into a bad review. The same shortcut shows up in a van on the Whitemud, and at a salon on Whyte Avenue. The rule already in use is "be helpful, and do not fall behind." It has no never list.
 
-[Evolve Eco Blasting](../../work/evolve/) in Edmonton is one crew and no office staff. The office is the cab. A long handbook will not get read between driveways. One page will.
+[Evolve Eco Blasting](https://kr8tiv.ai/work/evolve/) in Edmonton is one crew and no office staff. The office is the cab. A long handbook will not get read between driveways. One page will.
 
 ## What belongs on the one page
 
@@ -110,7 +76,7 @@ The federal law is the Personal Information Protection and Electronic Documents 
 
 On December 7, 2023, federal, provincial, and territorial privacy commissioners, Alberta included, published [principles for generative AI](https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai). The principles cover companies that build the tools and shops that use them.
 
-Have a lawful reason before personal information goes near a prompt, and use made-up details unless you are allowed to do otherwise. Stop any use that profiles people into unfair or discriminatory treatment. If a customer is talking to a tool, they should be able to tell. If a tool took part in a decision about a person, say so, and name a human they can ask. The decision sits with you. If a price, a bylaw, or a part number is not in your own records, it does not go out. More on invented facts is in [what AI can and cannot do for a business](../../blog/what-ai-can-and-cant-do-for-your-business/).
+Have a lawful reason before personal information goes near a prompt, and use made-up details unless you are allowed to do otherwise. Stop any use that profiles people into unfair or discriminatory treatment. If a customer is talking to a tool, they should be able to tell. If a tool took part in a decision about a person, say so, and name a human they can ask. The decision sits with you. If a price, a bylaw, or a part number is not in your own records, it does not go out. More on invented facts is in [what AI can and cannot do for a business](https://kr8tiv.ai/blog/what-ai-can-and-cant-do-for-your-business/).
 
 ## Which account, and which setting
 
@@ -193,7 +159,7 @@ Tell [name] the same day. Leave the chat until [name] has seen it. We will decid
 
 ## How do you teach it in twenty minutes
 
-Coffee, the page, and the approved account. When I run [hands-on AI training](../../services/ai-training/), we open the setting before any clever prompt. That habit is the point of [AI training for employees in Canada](../../blog/ai-training-for-employees-canada/).
+Coffee, the page, and the approved account. When I run [hands-on AI training](https://kr8tiv.ai/services/ai-training/), we open the setting before any clever prompt. That habit is the point of [AI training for employees in Canada](https://kr8tiv.ai/blog/ai-training-for-employees-canada/).
 
 Minutes 0 to 3. Say why. Someone already used a personal app to save time, and this page means they do not guess next time.
 
@@ -201,7 +167,7 @@ Minutes 3 to 8. Read the never list. Each person names one recent task that stay
 
 Minutes 8 to 14. Find the training setting on the approved account and write the date on the page. Personal apps stay personal.
 
-Minutes 14 to 18. One prompt, Pat Example, a fake street. Plant a detail you know is wrong, or catch the one the tool invents. A person fixes it before anyone nods. The same check belongs on [customer emails](../../blog/ai-customer-emails-small-business/).
+Minutes 14 to 18. One prompt, Pat Example, a fake street. Plant a detail you know is wrong, or catch the one the tool invents. A person fixes it before anyone nods. The same check belongs on [customer emails](https://kr8tiv.ai/blog/ai-customer-emails-small-business/).
 
 Minutes 18 to 20. Circle the name to text and the next review date. Put the page with the safety sheet. Photo the page into the group chat, not a customer file. If it does not make sense in the cab, it is too long.
 
@@ -218,7 +184,31 @@ Yes. The mistake is a paste, and a two-person shop can make it on a Tuesday. Wri
 
 ### Can my staff use the free version of ChatGPT?
 
-Only on the approved list, with Improve the model for everyone turned off, and with no personal information, health information, passwords, or client files. OpenAI says sharing is on by default for Free, Plus, and Pro personal workspaces, and off by default for Business, Enterprise, and Edu. The plan does not replace the never list.
+Only on the approved list, with Improve the model for everyone turned off, and with no personal information, health information, passwords, or client files. OpenAI says sharing is on by default for the personal Free, Plus, and Pro workspaces, and off by default for Business, Enterprise, and Edu. The plan does not replace the never list.
+
+### Does PIPA ban AI in Alberta?
+
+No. The Personal Information Protection Act does not mention chat tools. It requires consent, a purpose a reasonable person would consider appropriate, and protection from unauthorized disclosure. Pasting a customer's details into a chat tool is a disclosure. If you cannot explain the purpose and the protection, do not paste it.
+
+### Do I have to tell customers that we use AI?
+
+Tell them when they are talking to a tool, or when a tool had a real part in a decision about them, and name a person they can ask. An email a person rewrote and sent does not need a footnote. Canada's privacy commissioners said this on December 7, 2023: be open, and keep a human accountable for the decision.
+
+### Can I use AI to screen job applicants in Alberta?
+
+Do not. A résumé is personal information, and it often shows protected grounds under the Alberta Human Rights Act, such as age, gender, place of origin, family status, or disability. The Act covers job ads, applications, and employment. A person reads every application. A tool may only help you phrase duties, with no candidate's name in the prompt.
+
+### Who owns text that AI writes for a client?
+
+Do not assume you own it, and do not promise the client they do. A federal report says Canadian cases point to a human author who exercises skill and judgment, and that a rule for thin human input was still under study. Read the client contract and the tool's terms before you send the draft as the work.
+
+### Do I need a written AI policy for a two-person shop?
+
+Yes. The mistake is a paste, and a two-person shop can make it on a Tuesday. Write one page, name the tool and the person to ask, and read it out loud once. If you work alone, write it for the tired version of you.
+
+### Can my staff use the free version of ChatGPT?
+
+Only on the approved list, with Improve the model for everyone turned off, and with no personal information, health information, passwords, or client files. OpenAI says sharing is on by default for the personal Free, Plus, and Pro workspaces, and off by default for Business, Enterprise, and Edu. The plan does not replace the never list.
 
 ### Does PIPA ban AI in Alberta?
 
@@ -238,4 +228,4 @@ Do not assume you own it, and do not promise the client they do. A federal repor
 
 ## Put the page on the table this week
 
-You already know the Tuesday this page is for. Fill in the brackets, book twenty minutes, and open one setting while people watch. If you want a second pair of eyes on the draft before you teach it, [tell us what your team is working on](../../start/).
+You already know the Tuesday this page is for. Fill in the brackets, book twenty minutes, and open one setting while people watch. If you want a second pair of eyes on the draft before you teach it, [tell us what your team is working on](https://kr8tiv.ai/start/).

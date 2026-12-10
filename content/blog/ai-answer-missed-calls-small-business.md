@@ -6,7 +6,7 @@ meta_description: "The phone rings while you are on a roof or with a client. How
 excerpt: "The customer already decided to call you. If your hands are full, the next company on the list is one tap away."
 publish_date: '2026-12-10'
 updated: '2026-12-10'
-draft: true
+draft: false
 author: Matt Haynes
 category: Field notes
 read_minutes: 11

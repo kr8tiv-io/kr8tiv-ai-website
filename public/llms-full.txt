@@ -52,6 +52,11 @@ Evolve is a business app kr8tiv AI built for Evolve Eco Blasting, and the proof 
 ## Field Notes (blog)
 
 - Index: https://kr8tiv.ai/blog/ (plain text: https://kr8tiv.ai/blog.md)
+- [How do you stop missing customer calls when your hands are full?](https://kr8tiv.ai/blog/ai-answer-missed-calls-small-business/): The phone rings while you are on a roof or with a client. How Alberta shops use texts, booking links, and an AI line that will not invent a price. Plain text: https://kr8tiv.ai/blog/ai-answer-missed-calls-small-business.md
+- [How can you answer customer emails faster and still sound like you?](https://kr8tiv.ai/blog/ai-customer-emails-small-business/): How Alberta shops answer email, DMs, and Google reviews with AI and still sound human. Copyable prompts, a privacy rule, and a 15-minute habit. Plain text: https://kr8tiv.ai/blog/ai-customer-emails-small-business.md
+- [Does a small Alberta business need an AI policy? Here is one page that works](https://kr8tiv.ai/blog/ai-policy-small-business-alberta/): Staff already paste customer details into ChatGPT. A one-page AI policy for Alberta shops covers what stays out, who reviews it, and the privacy rules. Plain text: https://kr8tiv.ai/blog/ai-policy-small-business-alberta.md
+- [How do AI scams target small businesses in Canada, and how do you stop them?](https://kr8tiv.ai/blog/ai-scams-small-business-canada/): Cloned voices, fake invoices, and Google listing calls hit Canadian shops. A code word, a known-number call-back, and a till card hold the money. Plain text: https://kr8tiv.ai/blog/ai-scams-small-business-canada.md
+- [How to get your business seen in AI search](https://kr8tiv.ai/blog/get-found-in-ai-search-canada/): ChatGPT, Gemini, Copilot, and Google AI Overviews pick Edmonton businesses from the web. Here is how to be named, and how to catch a wrong fact. Plain text: https://kr8tiv.ai/blog/get-found-in-ai-search-canada.md
 - [AI adoption in Alberta: the winners will have the most AI-capable people](https://kr8tiv.ai/blog/ai-ready-workforce-alberta/): AI adoption in Alberta is 18.4 percent of businesses, behind B.C. at 25.1. The Western rates, the grants that pay for training, and a plan for your crew. Plain text: https://kr8tiv.ai/blog/ai-ready-workforce-alberta.md
 - [Why AI training for employees matters for Canadian businesses](https://kr8tiv.ai/blog/ai-training-for-employees-canada/): Why employee AI training matters for Canadian businesses: real stats, privacy rules under PIPEDA and Alberta PIPA, and how Edmonton teams can start. Plain text: https://kr8tiv.ai/blog/ai-training-for-employees-canada.md
 - [What AI can and can't do for your Edmonton business](https://kr8tiv.ai/blog/what-ai-can-and-cant-do-for-your-business/): What AI can really do for a small business in Edmonton, what it can't, and why the companies replacing people with AI keep walking it back. Real examples and sources. Plain text: https://kr8tiv.ai/blog/what-ai-can-and-cant-do-for-your-business.md
@@ -71,6 +76,106 @@ Evolve is a business app kr8tiv AI built for Evolve Eco Blasting, and the proof 
 ## Field Notes in detail
 
 Summaries and answers from each published article. The article pages are the source of truth.
+
+### How do you stop missing customer calls when your hands are full?
+
+URL: https://kr8tiv.ai/blog/ai-answer-missed-calls-small-business/
+Plain text: https://kr8tiv.ai/blog/ai-answer-missed-calls-small-business.md
+Author: Matt Haynes. Published December 10, 2026.
+
+Short answer:
+- Set up a real booking link, readable voicemail, and one careful missed-call text before you let an AI voice pick up.
+- During posted hours, a useful reply should land within five minutes: a booked time, or a clock time you will actually call.
+- A commercial text in Canada needs consent, your identity, and a way to unsubscribe, and a recorded call needs a stated purpose.
+- The business is responsible for what the bot says, so it must not quote a price or an arrival that is not written down.
+
+Questions answered:
+- Is a missed-call text allowed in Canada? A text that encourages someone to hire you is a commercial message under Canada's Anti-Spam Legislation. You need express or implied consent, your identity, and a working unsubscribe. A person who just called has made an inquiry, and implied consent from an inquiry can last six months. Keep the text about that call, skip the discount, and stop marketing when the clock runs out.
+- Do I have to tell callers they are talking to a computer? No single Alberta statute forces every shop to say the words automated assistant. Say them in the first sentence anyway. If you record, the Office of the Privacy Commissioner of Canada expects you to state that, and the purpose. A caller who thinks they reached a person will hold you to whatever was booked.
+- Can an AI receptionist book the appointment? Yes, when it can see the calendar you actually use, and only the openings that are real. A message with no time still leaves you in phone tag from the van. Booking a full slot is worse than missing the call. Test a time you know is taken, and a time you know is open.
+- What if the bot quotes the wrong price? You own that quote. In Moffatt v. Air Canada, 2024 BCCRT 149, a tribunal held the airline responsible for a wrong fare explanation from its chatbot, and rejected the idea that the bot was a separate legal entity. If the price is not on a written list, the only line is that someone from the shop will call back.
+- Should the phone bot handle emergency calls? Gas, smoke, a fire, chest pain, or someone unconscious is 911. The bot should say that and stop. No heat in a January cold snap, or water through a ceiling, needs a human path you have staffed. If you do not offer after-hours emergency work, say so, and do not promise a technician who is not coming.
+- What should a one-person shop turn on first? A booking link that shows real openings, then voicemail you can read on your phone, then one missed-call text with your name and a way to stop the texts. Put that link on your Google Business Profile, your site, and your Instagram bio. Add an AI receptionist after the script, the price rule, and the handoff are written down.
+
+### How can you answer customer emails faster and still sound like you?
+
+URL: https://kr8tiv.ai/blog/ai-customer-emails-small-business/
+Plain text: https://kr8tiv.ai/blog/ai-customer-emails-small-business.md
+Author: Matt Haynes. Published December 10, 2026.
+
+Short answer:
+- Build a reply library from your real best answers before you open a chat tool.
+- A useful prompt carries the customer message, your facts, the tone, and the length, and it must not invent a price or a time.
+- You send every reply. Serious apologies, refunds, and anything legal stay with a person.
+- Track minutes to a useful reply, and keep personal details out of consumer chat tools.
+
+Questions answered:
+- Can AI send customer emails for me? No. Let it draft, then you check the name, the date, and any dollar amount before you send. A wrong price or a time you cannot keep is still your promise.
+- How do I make an AI reply sound like my shop? Paste three replies you were proud of, with names and addresses removed, and a short list of words you never say. Set the length, and tell it to write [NEED FACT] instead of guessing a price or a time. If a draft says valued customer or do not hesitate, delete the line and add that phrase to the banned list.
+- Should I use AI on a bad Google review? You can draft a short reply, and you should answer in your own edited words. Google asks you to stay polite, keep it short, skip the sales pitch, and never share the reviewer's private details. If the review describes an injury, serious damage, or a legal threat, you write that one yourself.
+- Is it allowed to paste a customer's email into a chat tool in Alberta? Do not paste their name, phone, address, payment details, or anything else that identifies them into a consumer chat tool. Alberta's Personal Information Protection Act expects reasonable protection against unauthorized disclosure, and a service provider outside Canada comes with extra notice duties. Strip those details, or draft inside the mailbox you already use.
+- What response time should a small business aim for? Pick a clock you can keep and write it down. A good starting clock is a useful reply the same weekday, and the next morning if the message arrived after close. Track ten messages. The middle time is the number you try to beat.
+- Can Gmail or Outlook draft the reply? Gmail's Help me write can draft, then formalize, make the tone friendly, or shorten, on an eligible Workspace or Google AI plan. Google's help page limits the personal-account version to the United States, so an Alberta Gmail address may not show the button. Outlook's Copilot can draft, change length and tone, summarize a thread, and in new Outlook build a meeting from that thread. You still edit, then you send.
+
+### Does a small Alberta business need an AI policy? Here is one page that works
+
+URL: https://kr8tiv.ai/blog/ai-policy-small-business-alberta/
+Plain text: https://kr8tiv.ai/blog/ai-policy-small-business-alberta.md
+Author: Matt Haynes. Published December 10, 2026.
+
+Short answer:
+- Name the approved work account, turn off training where the vendor allows it, and keep customer, health, and client files out of the prompt.
+- A person reads every email, quote, ad, and post before it leaves, and you tell a customer when they are talking to a tool.
+- Alberta PIPA and federal PIPEDA still apply to personal information, and the Alberta Human Rights Act still applies to hiring.
+- Keep the rule to one page, teach it in a twenty-minute meeting, and read it again every few months.
+
+Questions answered:
+- Do I need a written AI policy for a two-person shop? Yes. The mistake is a paste, and a two-person shop can make it on a Tuesday. Write one page, name the tool and the person to ask, and read it out loud once. If you work alone, write it for the tired version of you.
+- Can my staff use the free version of ChatGPT? Only on the approved list, with Improve the model for everyone turned off, and with no personal information, health information, passwords, or client files. OpenAI says sharing is on by default for the personal Free, Plus, and Pro workspaces, and off by default for Business, Enterprise, and Edu. The plan does not replace the never list.
+- Does PIPA ban AI in Alberta? No. The Personal Information Protection Act does not mention chat tools. It requires consent, a purpose a reasonable person would consider appropriate, and protection from unauthorized disclosure. Pasting a customer's details into a chat tool is a disclosure. If you cannot explain the purpose and the protection, do not paste it.
+- Do I have to tell customers that we use AI? Tell them when they are talking to a tool, or when a tool had a real part in a decision about them, and name a person they can ask. An email a person rewrote and sent does not need a footnote. Canada's privacy commissioners said this on December 7, 2023: be open, and keep a human accountable for the decision.
+- Can I use AI to screen job applicants in Alberta? Do not. A résumé is personal information, and it often shows protected grounds under the Alberta Human Rights Act, such as age, gender, place of origin, family status, or disability. The Act covers job ads, applications, and employment. A person reads every application. A tool may only help you phrase duties, with no candidate's name in the prompt.
+- Who owns text that AI writes for a client? Do not assume you own it, and do not promise the client they do. A federal report says Canadian cases point to a human author who exercises skill and judgment, and that a rule for thin human input was still under study. Read the client contract and the tool's terms before you send the draft as the work.
+
+### How do AI scams target small businesses in Canada, and how do you stop them?
+
+URL: https://kr8tiv.ai/blog/ai-scams-small-business-canada/
+Plain text: https://kr8tiv.ai/blog/ai-scams-small-business-canada.md
+Author: Matt Haynes. Published December 10, 2026.
+
+Short answer:
+- A familiar voice, a clean email, and a Google listing call are the same trick: urgency plus trust.
+- Any payment change gets a call-back on a number you already saved, and a code word covers the family and the crew.
+- In the first hour, call the bank, report to police and the Canadian Anti-Fraud Centre, and keep the messages.
+- Pin the rules by the till and rehearse three scenarios out loud.
+
+Questions answered:
+- Can a scammer copy my voice from a short video or voicemail? Yes. The Canadian Centre for Cyber Security says people use artificial intelligence and a short audio sample to imitate a voice you trust, and they can fake the caller ID so your own number appears. A familiar voice is not proof. Ask for the code word, then hang up and call back on a number you already saved.
+- What if a supplier emails new banking details? Do not reply, and do not call the number in that email. Call the supplier on the number from your last real invoice, a contract, or your contacts. The Canadian Anti-Fraud Centre says these payment redirections often impersonate a supplier, a contractor, or an executive, and they wait until you are hard to reach. If the real supplier did not ask for the change, tell them, and tell your bank if you already paid.
+- Does Google phone businesses about their listing? Google does call some businesses to check public details such as hours, and those calls say they are from Google and why. On those calls Google will not ask you to pay, to sign up for a service, or to give personal or payment information, and it will not ask you to read out a verification code. If the caller wants money, a password, or a code, hang up and sign in to your profile yourself.
+- How do I know a CRA call about my business is real? The CRA will not demand gift cards, prepaid cards, or an immediate Interac e-transfer, and it will not threaten arrest. Caller ID can be faked. Ask for a name and a callback number, hang up, and confirm the number before you use it. For business tax questions, call 1-800-959-5525, which the CRA lists for businesses.
+- What do I do in the first hour if we already sent the money? Call your bank or credit union on the number printed on the card and ask them to stop or recall the payment. Then report it to your local police and to the Canadian Anti-Fraud Centre at 1-888-495-8501. Keep the emails, texts, and screenshots. Do not pay anyone who calls later and offers to recover the funds for a fee.
+- Is a code word enough for a one-person shop? The code word stops the voice trick. The call-back rule stops the invoice trick. You still want multi-factor authentication on email and banking, and a pause before any payment over the amount you chose. A one-person shop can use a spouse, a bookkeeper, or a saved number and a ten-minute wait. One urgent voice should not be able to move the money alone.
+
+### How to get your business seen in AI search
+
+URL: https://kr8tiv.ai/blog/get-found-in-ai-search-canada/
+Plain text: https://kr8tiv.ai/blog/get-found-in-ai-search-canada.md
+Author: Matt Haynes. Published December 10, 2026.
+
+Short answer:
+- AI answers are built from web pages, search indexes, maps, reviews, and directories, and you do not control the final sentence.
+- Google says AI Overviews and AI Mode use the same Search index as regular results, so a clear, indexed page still matters.
+- Bing matters because Copilot queries Bing, and Microsoft says the same web index feeds ChatGPT.
+- Match your name, phone, hours, and service area everywhere, then test real prompts and fix the source of any wrong fact.
+
+Questions answered:
+- How do I get my business to show up in ChatGPT? ChatGPT rewrites the question and sends targeted searches to partner providers. A general location from the network can turn a vague near me question into a city name. Microsoft says Web IQ powers ChatGPT and is built on the same web index as its own AI products, so a page Bing can find is part of the path. Nobody can force the sentence.
+- Does Google AI Overviews use my website? It can, when the page is indexed and allowed to show a snippet. Google says AI Overviews and AI Mode pull from the same Search index as regular results and link to the pages they used. A Google Business Profile can add local details. Being eligible does not mean you are named every time.
+- Do I need Bing if my customers use Google? Yes, if customers use Copilot. Copilot sends a short query to the Bing search service, and Microsoft says that same web index feeds ChatGPT through Web IQ. There is no separate submission. Add the site in Bing Webmaster Tools, send the sitemap, and claim Bing Places so the hours match.
+- Can I pay a company to guarantee a spot in AI search? No honest offer can guarantee a mention in ChatGPT, Gemini, Perplexity, Grok, Copilot, or Google AI Overviews. Those answers come from the web, and the companies behind the tools do not sell a spot in the sentence. Put the money into accurate pages, real reviews, and listings that match.
+- Are fake reviews illegal if an AI tool repeats them? The Competition Bureau says reviews that leave a false or misleading impression can create liability under the Competition Act. Employees who review their own company, or a competitor, must disclose that connection, even when the opinion is honest. An assistant that repeats a fake review does not make it lawful. Ask real customers.
+- What should I type to see if AI tools mention my business? In a fresh chat, ask for the best provider of your service in Edmonton, and who does that work near Sherwood Park. Note whether you are named, which links are cited, and whether the hours, phone, and service area are right. Run it in ChatGPT, Gemini, Copilot, Perplexity, Grok, and Google AI Overviews or AI Mode, then repeat on another day.
 
 ### AI adoption in Alberta: the winners will have the most AI-capable people
 
