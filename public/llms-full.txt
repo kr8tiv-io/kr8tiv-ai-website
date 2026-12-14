@@ -52,6 +52,7 @@ Evolve is a business app kr8tiv AI built for Evolve Eco Blasting, and the proof 
 ## Field Notes (blog)
 
 - Index: https://kr8tiv.ai/blog/ (plain text: https://kr8tiv.ai/blog.md)
+- [Your Best Employee Is Doing Robot Work: How to Automate Your Business With AI](https://kr8tiv.ai/blog/how-to-implement-ai-in-your-business-edmonton/): A plain-language Edmonton guide to automating your business with AI: what to automate first, what a person must always check, and a 30-day pilot. Plain text: https://kr8tiv.ai/blog/how-to-implement-ai-in-your-business-edmonton.md
 - [How do you stop missing customer calls when your hands are full?](https://kr8tiv.ai/blog/ai-answer-missed-calls-small-business/): The phone rings while you are on a roof or with a client. How Alberta shops use texts, booking links, and an AI line that will not invent a price. Plain text: https://kr8tiv.ai/blog/ai-answer-missed-calls-small-business.md
 - [How can you answer customer emails faster and still sound like you?](https://kr8tiv.ai/blog/ai-customer-emails-small-business/): How Alberta shops answer email, DMs, and Google reviews with AI and still sound human. Copyable prompts, a privacy rule, and a 15-minute habit. Plain text: https://kr8tiv.ai/blog/ai-customer-emails-small-business.md
 - [Does a small Alberta business need an AI policy? Here is one page that works](https://kr8tiv.ai/blog/ai-policy-small-business-alberta/): Staff already paste customer details into ChatGPT. A one-page AI policy for Alberta shops covers what stays out, who reviews it, and the privacy rules. Plain text: https://kr8tiv.ai/blog/ai-policy-small-business-alberta.md
@@ -76,6 +77,26 @@ Evolve is a business app kr8tiv AI built for Evolve Eco Blasting, and the proof 
 ## Field Notes in detail
 
 Summaries and answers from each published article. The article pages are the source of truth.
+
+### Your Best Employee Is Doing Robot Work: How to Automate Your Business With AI
+
+URL: https://kr8tiv.ai/blog/how-to-implement-ai-in-your-business-edmonton/
+Plain text: https://kr8tiv.ai/blog/how-to-implement-ai-in-your-business-edmonton.md
+Author: Matt Haynes. Published December 14, 2026.
+
+Short answer:
+- Automation is a repeatable job handed to a tool. AI is the part that can read, write, sort, and summarize. Together they remove the copy, paste, and chasing from a week.
+- Start with work that is repetitive and low risk: intake, scheduling, follow-ups, first drafts, documentation, and reporting.
+- A person always checks anything customer facing, anything about money, legal, or safety, every final approval, and anything with personal information in it.
+- Four parts make it stick: systems, one company brain, redundancy, and a feedback loop. Prove it with a baseline and a 30-day pilot.
+
+Questions answered:
+- How can I implement AI in my business if I am not technical? Start with one repeatable task you already do every week, such as a quote follow-up or a meeting recap. Write down the steps, let an AI tool draft the first version, and have a person check it before it goes anywhere. You do not need code. You need a clear task, a clear checker, and a place to write down what worked.
+- What should a small business automate first? Pick work that is repetitive, rule-based, and low risk if it goes wrong: intake forms, appointment reminders, internal summaries, first drafts of quotes and emails, and weekly reports. Leave anything involving money, legal promises, safety, or an upset customer with a person until the system has earned your trust.
+- Will AI replace my employees? Used well, it replaces tasks, not people. The goal of a first project is to give your team back the hours they spend on copy, paste, and chasing, so they can spend them on customers and craft. In my experience, staff who see the plan early help build it, and staff who find out later quietly hide their own use.
+- How much does it cost to start automating with AI? A pilot can start with tools you already pay for, plus a few hours of your own time to write down the process and measure it. The real cost is attention: someone has to own the project and check the output. Price anything bigger only after your 30-day pilot shows a saving worth paying for.
+- How do I know if AI is actually making a difference? Measure before you start. Write down how long the task takes, how often it happens, how many mistakes it has, and how fast customers get an answer. Run the same count for 30 days after. If the numbers did not move, change the process or stop. That is a perfectly good result.
+- Is it safe to put customer information into AI tools? Not by default. Keep names, phone numbers, addresses, and payment details out of consumer chat tools. Alberta businesses are still responsible for personal information under the Personal Information Protection Act, so use business accounts with clear privacy terms, or remove identifying details before you paste.
 
 ### How do you stop missing customer calls when your hands are full?
 
