@@ -75,7 +75,7 @@ Ask a generic AI tool what you charge for a basement reno and it will happily gu
 
 ### It's uneven, and it doesn't warn you
 
-A Harvard Business School and Boston Consulting Group experiment with 758 consultants found that on tasks inside AI's abilities, people using GPT-4 completed 12.2% more tasks, 25.1% faster, with significantly better quality. But on a task picked to sit just outside what the AI could do, consultants using AI were 19% less likely to get the right answer than those working without it. The researchers call this the "jagged frontier." ([Dell'Acqua et al., Harvard Business School](https://www.hbs.edu/faculty/Pages/item.aspx?num=68729))
+A Harvard Business School and Boston Consulting Group experiment with 758 consultants found that on tasks inside AI's abilities, people using GPT-4 completed 12.2% more tasks, 25.1% faster, with significantly better quality. But on a task picked to sit just outside what the AI could do, consultants using AI were 19% less likely to get the right answer than those working without it. The researchers call this the "jagged frontier." ([Dell'Acqua et al., Harvard Business School](https://www.hbs.edu/ris/Publication%20Files/dell-acqua-et-al-2026-navigating-the-jagged-technological-frontier_5c589c8c-fbb5-458f-b285-c944746cd717.pdf))
 
 The AI did not raise its hand and say "this one's beyond me." It just sounded right. A person who knows the work is the safety rail.
 
@@ -182,7 +182,7 @@ KR8TIV AI is an AI consulting and training company in Edmonton, Alberta. We map 
 ## Sources
 
 1. Erik Brynjolfsson, Danielle Li and Lindsey Raymond, "Generative AI at Work," NBER Working Paper 31161; The Quarterly Journal of Economics 140(2), 2025. [arxiv.org/abs/2304.11771](https://arxiv.org/abs/2304.11771)
-2. Fabrizio Dell'Acqua et al., "Navigating the Jagged Technological Frontier," Harvard Business School. [hbs.edu](https://www.hbs.edu/faculty/Pages/item.aspx?num=68729)
+2. Fabrizio Dell'Acqua et al., "Navigating the Jagged Technological Frontier," Harvard Business School. [hbs.edu](https://www.hbs.edu/ris/Publication%20Files/dell-acqua-et-al-2026-navigating-the-jagged-technological-frontier_5c589c8c-fbb5-458f-b285-c944746cd717.pdf)
 3. OpenAI, "Why language models hallucinate," September 5, 2025. [openai.com](https://openai.com/index/why-language-models-hallucinate/)
 4. Moffatt v. Air Canada, 2024 BCCRT 149, February 14, 2024. Civil Resolution Tribunal; CBC News, February 15, 2024. [cbc.ca](https://www.cbc.ca/news/canada/british-columbia/air-canada-chatbot-lawsuit-1.7116416)
 5. Zhang v. Chen, 2024 BCSC 285; summary by Gardiner Roberts LLP, March 15, 2024. [grllp.com](https://grllp.com/lawyer-ordered-to-pay-costs-for-citing-fake-cases-in-court-material-zhang-v-chen)
