@@ -1,4 +1,4 @@
-import { Suspense, lazy, useState, useCallback, useEffect, useMemo, type ReactNode } from 'react'
+import { Suspense, lazy, useState, useCallback, useEffect, useLayoutEffect, useMemo, type ReactNode } from 'react'
 import { ReactLenis } from 'lenis/react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
@@ -75,7 +75,10 @@ export default function App() {
 
   // The prerendered SEO copy in index.html is for crawlers only  - 
   // remove it once React owns the page so nothing is announced twice.
-  useEffect(() => {
+  // Layout effect, not a plain effect: it runs before the first paint of the
+  // React tree, so the app never paints below the static copy and then jumps
+  // up when the copy is removed (that jump was a CLS of 1.0 in lab tests).
+  useLayoutEffect(() => {
     document.getElementById('static-content')?.remove()
   }, [])
 

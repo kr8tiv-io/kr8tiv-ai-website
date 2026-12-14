@@ -15,6 +15,12 @@ const LOW_RENDERER_PATTERN = /(Mali|Adreno 5|SwiftShader)/i
 const MEDIUM_RENDERER_PATTERN =
   /(Intel\(R\) UHD|Intel\(R\) Iris|Intel\(R\) HD Graphics|Apple GPU)/i
 const FIREFOX_PATTERN = /firefox/i
+// No GPU at all: WebGL is emulated on the CPU (headless browsers, lab audits,
+// machines with a blocklisted driver). The scene runs at a few frames a second
+// there and pins the main thread, so those visitors get the poster frame, the
+// same still the page already shows while three.js streams in. ?gl=force keeps
+// the full scene for testing.
+const SOFTWARE_RENDERER_PATTERN = /(SwiftShader|llvmpipe|softpipe|Software Rasterizer|Microsoft Basic Render)/i
 
 /** Viewport width alone is enough to know we are on a phone, and it is known
  *  synchronously. Starting at 'high' and downgrading in an effect meant phones
@@ -83,7 +89,19 @@ export function useDeviceCapability(): DeviceCapability {
       const startupGl =
         startupCanvas.getContext('webgl2', probeOptions) ||
         startupCanvas.getContext('webgl', probeOptions)
-      const supportsWebGL = Boolean(startupGl)
+      const forceGL = /[?&]gl=force/.test(window.location.search)
+      // RENDERER is masked ("WebKit WebGL") in Chromium; the real string sits
+      // behind WEBGL_debug_renderer_info. Only the software check reads it, so
+      // the GPU tiers above behave exactly as before.
+      const debugInfo = detectionGl?.getExtension('WEBGL_debug_renderer_info')
+      const unmaskedRenderer =
+        detectionGl && debugInfo
+          ? detectionGl.getParameter(debugInfo.UNMASKED_RENDERER_WEBGL)
+          : ''
+      const isSoftwareRenderer = [renderer, unmaskedRenderer].some(
+        (r) => typeof r === 'string' && SOFTWARE_RENDERER_PATTERN.test(r)
+      )
+      const supportsWebGL = Boolean(startupGl) && (forceGL || !isSoftwareRenderer)
 
       setCapability({
         tier,
