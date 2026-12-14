@@ -168,7 +168,7 @@ Write your amount in the blank. Stick it where the person who pays can see it.
 
 Read the card out loud before a shift, and again with every new hire. October is Cyber Security Awareness Month on the Get Cyber Safe calendar.
 
-[The AI rule that fits on one page](../../blog/ai-policy-small-business-alberta/) keeps bank details and odd invoices out of chat tools. Do not paste a suspect invoice into a personal login to ask if it looks wrong. The longer notes are [AI training for employees in Canada](../../blog/ai-training-for-employees-canada/) and [an AI-ready crew in Alberta](../../blog/ai-ready-workforce-alberta/). I run the three scenes on site. The point of [that training](../../training/) is the pause before the payment.
+[The AI rule that fits on one page](../../blog/ai-policy-small-business-alberta/) keeps bank details and odd invoices out of chat tools. Do not paste a suspect invoice into a personal login to ask if it looks wrong. The longer notes are [AI training for employees in Canada](../../blog/ai-training-for-employees-canada/) and [an AI-ready crew in Alberta](../../blog/ai-ready-workforce-alberta/). I run the three scenes on site. The point of [that training](../../services/ai-training/) is the pause before the payment.
 
 ## Frequently asked questions
 

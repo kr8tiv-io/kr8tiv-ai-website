@@ -25,14 +25,13 @@ OUT = PUB / 'blog'
 SITE = 'https://kr8tiv.ai'
 ORG_ID = f'{SITE}/#organization'
 AUTHOR = {'@type': 'Person', '@id': 'https://kr8tiv.io/#matt', 'name': 'Matt Haynes',
-          'url': 'https://www.linkedin.com/in/matthaynes88/', 'jobTitle': 'Founder, KR8TIV AI'}
+          'url': 'https://www.linkedin.com/in/matthaynes88', 'jobTitle': 'Founder, KR8TIV AI'}
 PUBLISHER = {'@type': 'Organization', '@id': ORG_ID, 'name': 'KR8TIV AI', 'url': f'{SITE}/',
              'logo': {'@type': 'ImageObject', 'url': f'{SITE}/images/kr8tiv-logo.png'},
              'sameAs': ['https://www.linkedin.com/company/kr8tivai', 'https://github.com/kr8tiv-ai', 'https://www.facebook.com/people/Kr8tiv-AI/61588252989738/']}
 BLOG_NAME = 'Field Notes'
 BLOG_TITLE = 'Field Notes: AI for Edmonton Small Businesses | KR8TIV AI'
-BLOG_DESC = ('Plain-language field notes on AI for small businesses in Edmonton and Alberta: '
-             'what AI can do, what it cannot, and how to put it to work without replacing people.')
+BLOG_DESC = ('Plain-language field notes on AI for Edmonton and Alberta small businesses: what AI can do, what it cannot, and how to use it without replacing people.')
 E = html.escape
 MONTHS = 'January February March April May June July August September October November December'.split()
 
@@ -119,12 +118,7 @@ def head(title, description, canonical, depth, schema, og_type='website', og_ima
 {json.dumps(schema, indent=2, ensure_ascii=False)}
     </script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="{up}styles/fonts.css" />
     <link rel="stylesheet" href="{up}styles/page.css" />
     <link rel="stylesheet" href="{up}styles/blog.css" />
   </head>
@@ -278,7 +272,7 @@ def article_page(post):
             <nav aria-label="Breadcrumb" class="eyebrow"><a href="../../">Home</a> / <a href="../">{BLOG_NAME}</a> / Edmonton, Alberta</nav>
             <h1>{E(post["title"])}</h1>
             <p class="lede">{E(post["excerpt"])}</p>
-            <p class="byline">By <a href="https://www.linkedin.com/in/matthaynes88/" target="_blank" rel="noopener">Matt Haynes</a>, founder of KR8TIV AI · <time datetime="{post["publish_date"]}">{nice_date(str(post["publish_date"]))}</time> · {post.get("read_minutes", max(1, round(words / 230)))} min read</p>
+            <p class="byline">By <a href="https://www.linkedin.com/in/matthaynes88" target="_blank" rel="noopener">Matt Haynes</a>, founder of KR8TIV AI · <time datetime="{post["publish_date"]}">{nice_date(str(post["publish_date"]))}</time> · {post.get("read_minutes", max(1, round(words / 230)))} min read</p>
             <figure class="hero-figure">
           {picture(post["hero_image"], post["hero_alt"], 2, True)}{hero_video(post, 2)}
             </figure>

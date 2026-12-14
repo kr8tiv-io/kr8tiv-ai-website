@@ -23,7 +23,7 @@ This guide covers why AI training for employees is worth doing, what the Canadia
 
 ## The AI skills gap in Canada is real (and measurable)
 
-AI adoption in Canada is not creeping along anymore. It is jogging. Statistics Canada found that 12.2% of Canadian businesses used AI to produce goods or deliver services in the year leading up to the second quarter of 2025, double the 6.1% reported a year earlier ([Statistics Canada, 2025](https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025008-eng.htm)). By the second quarter of 2026 that figure reached 19.2%, roughly triple the 2024 rate ([Statistics Canada, 2026](https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm)).
+AI adoption in Canada is not creeping along anymore. It is jogging. Statistics Canada found that 12.2% of Canadian businesses used AI to produce goods or deliver services in the year leading up to the second quarter of 2025, double the 6.1% reported a year earlier (Statistics Canada, 2025). By the second quarter of 2026 that figure reached 19.2%, roughly triple the 2024 rate (Statistics Canada, 2026).
 
 Employees are moving even faster than their bosses. KPMG's Generative AI Adoption Index 2025 found that 51% of Canadian employees now use generative AI at work, up from 22% in 2023 ([KPMG Canada, 2025](https://assets.kpmg.com/content/dam/kpmgsites/ca/pdf/services/digital/ca-generative-ai-adoption-index-report-en.pdf.coredownload.inline.pdf)).
 
@@ -53,7 +53,7 @@ Canada's federal, provincial and territorial privacy regulators published joint 
 
 ### Accuracy and liability
 
-AI mistakes look polished, which is exactly what makes them sneaky. In Moffatt v. Air Canada, 2024 BCCRT 149, the BC Civil Resolution Tribunal held Air Canada responsible after its website chatbot gave a customer incorrect information about bereavement fares ([CRT decision](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do)). The dollar amount was small. The lesson was not: your business owns what its AI tools tell people. "The robot said it" is not a defence.
+AI mistakes look polished, which is exactly what makes them sneaky. In Moffatt v. Air Canada, 2024 BCCRT 149, the BC Civil Resolution Tribunal held Air Canada responsible after its website chatbot gave a customer incorrect information about bereavement fares (CRT decision). The dollar amount was small. The lesson was not: your business owns what its AI tools tell people. "The robot said it" is not a defence.
 
 Trained employees know to check sources, verify numbers and keep a human in the loop for anything going to a client, a regulator or a job site.
 
@@ -99,7 +99,7 @@ Remember those people who tried AI after training and quit because it felt overw
 
 ## The Alberta and Edmonton angle
 
-Alberta runs on construction, energy, the trades and professional services. These are industries where AI has a lot of room to help, and where some have been slower to pick it up. Statistics Canada's 2026 data showed AI use was highest in information and cultural industries (42.3% of businesses), finance and insurance (40.4%) and professional, scientific and technical services (32.4%). Construction came in at 9.2%, less than half the national rate and among the lowest of any industry, just ahead of wholesale trade (7.9%) and agriculture, forestry, fishing and hunting (4.5%) ([Statistics Canada, 2026](https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm)).
+Alberta runs on construction, energy, the trades and professional services. These are industries where AI has a lot of room to help, and where some have been slower to pick it up. Statistics Canada's 2026 data showed AI use was highest in information and cultural industries (42.3% of businesses), finance and insurance (40.4%) and professional, scientific and technical services (32.4%). Construction came in at 9.2%, less than half the national rate and among the lowest of any industry, just ahead of wholesale trade (7.9%) and agriculture, forestry, fishing and hunting (4.5%) (Statistics Canada, 2026).
 
 That is not a knock on construction. People who pour foundations and run crews in minus 30 have better things to do than read AI newsletters. It does mean there is a big head start waiting for the companies that get their teams comfortable first. BDC's 2026 research makes the same point: AI is less often a priority for construction and primary sector businesses, but it can still help with administration, planning and customer service.
 
@@ -120,6 +120,8 @@ The point is not replacing anyone. It is giving a crew lead, a bookkeeper or a p
 4. **Train by role, hands-on.** Short sessions on real tasks beat one marathon lecture.
 5. **Measure and adjust.** Track hours saved and errors caught, then expand what works.
 6. **Schedule refreshers.** The tools will change. Your training should too.
+
+For the bigger Alberta picture, including the grants that can cover most of the training bill, see [AI adoption in Alberta](https://kr8tiv.ai/blog/ai-ready-workforce-alberta/). For the first project itself, start with [how to implement AI in your business](https://kr8tiv.ai/blog/how-to-implement-ai-in-your-business-edmonton/).
 
 ## Frequently asked questions
 
@@ -161,7 +163,7 @@ And you do not need to be a tech person. If you can talk into a phone, we can te
 
 ### Ways to work with us
 
-- **[AI training](https://kr8tiv.ai/services/ai-training/)** (also at [/training](https://kr8tiv.ai/training/)): a $1,000 group session for a small team, a $2,000 seminar for a larger group (half or full day), custom hands-on instruction packages, and on-site training at $5,000 a month for three days a month. Travel is quoted separately.
+- **[AI training](https://kr8tiv.ai/services/ai-training/)** (also at /training): a $1,000 group session for a small team, a $2,000 seminar for a larger group (half or full day), custom hands-on instruction packages, and on-site training at $5,000 a month for three days a month. Travel is quoted separately.
 - **[Corporate AI training](https://kr8tiv.ai/services/corporate-training/)**: a full program for whole departments and locations, from $7,500, with role-based tracks, a library and onboarding.
 
 We fly anywhere in Canada to set up seminars, so whether you are in Edmonton, Calgary, Halifax or a camp up north, we can come to you. Travel is quoted separately. Bring the coffee. We will bring the demos.
@@ -170,8 +172,8 @@ Curious what this could look like for your crew? [Tell us what your team is work
 
 ## Sources
 
-1. Statistics Canada, "Analysis on artificial intelligence use by businesses in Canada, second quarter of 2025," June 16, 2025. [statcan.gc.ca](https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025008-eng.htm)
-2. Statistics Canada, "Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026," June 11, 2026. [statcan.gc.ca](https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm)
+1. Statistics Canada, "Analysis on artificial intelligence use by businesses in Canada, second quarter of 2025," June 16, 2025. statcan.gc.ca
+2. Statistics Canada, "Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026," June 11, 2026. statcan.gc.ca
 3. KPMG in Canada, "Generative AI Adoption Index: The new work order," November 2025. [kpmg.com](https://assets.kpmg.com/content/dam/kpmgsites/ca/pdf/services/digital/ca-generative-ai-adoption-index-report-en.pdf.coredownload.inline.pdf)
 4. Strategy, "As gen AI use grows, Canadians want clearer rules and better training: study," December 2, 2025. [strategyonline.ca](https://strategyonline.ca/2025/12/02/kpmg-ai-study-better-training/)
 5. Microsoft and LinkedIn, "2024 Work Trend Index: AI at work is here. Now comes the hard part," May 8, 2024. [microsoft.com](https://blogs.microsoft.com/blog/2024/05/08/microsoft-and-linkedin-release-the-2024-work-trend-index-on-the-state-of-ai-at-work/)
@@ -179,4 +181,4 @@ Curious what this could look like for your crew? [Tell us what your team is work
 7. BDC, "State of Entrepreneurship in Canada 2026." [bdc.ca](https://www.bdc.ca/en/about/analysis-research/state-of-entrepreneurship-in-2026-adapting-to-an-accelerating-world)
 8. Office of the Privacy Commissioner of Canada and provincial and territorial regulators, "Principles for responsible, trustworthy and privacy-protective generative AI technologies," December 7, 2023. [priv.gc.ca](https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai)
 9. Office of the Information and Privacy Commissioner of Alberta, "Personal Information Protection Act (PIPA) Overview." [oipc.ab.ca](https://oipc.ab.ca/legislation/pipa/)
-10. Moffatt v. Air Canada, 2024 BCCRT 149. [Civil Resolution Tribunal](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do)
+10. Moffatt v. Air Canada, 2024 BCCRT 149. Civil Resolution Tribunal

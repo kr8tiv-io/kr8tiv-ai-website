@@ -2,7 +2,7 @@
 
 This is a plain-text version of https://kr8tiv.ai/blog/. The HTML page is the source of truth. Each article also has a plain-text version at the same address ending in .md.
 
-Plain-language field notes on AI for small businesses in Edmonton and Alberta: what AI can do, what it cannot, and how to put it to work without replacing people.
+Plain-language field notes on AI for Edmonton and Alberta small businesses: what AI can do, what it cannot, and how to use it without replacing people.
 
 ## Articles
 

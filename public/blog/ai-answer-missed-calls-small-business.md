@@ -100,7 +100,7 @@ After hours, sort three ways. Gas, smoke, fire, chest pain, someone unconscious,
 
 Meta Business Suite can send an instant reply on a first message, and an away message on hours you set, across Facebook, Messenger, and Instagram. Stick to hours, the booking link, how to reach a person, and no prices.
 
-Meta Business Agent can learn from your Page, old chats, and your website, and turning it on can pause the simpler replies. If it leaves the written sheet, it may invent a price. Use the same sheet as the phone, or leave the agent off. Website chat uses that sheet too.
+Meta Business Agent can learn from your Page, old chats, and your website, and turning it on can pause the simpler replies. If it leaves the written sheet, it may invent a price. Use the same sheet as the phone, or leave the agent off. Website chat uses that sheet too. Want the chatbots out there sending people your way in the first place? That is [how to get your business seen in AI search](https://kr8tiv.ai/blog/get-found-in-ai-search-canada/).
 
 Jane, for clinics, gives a booking link and lets you choose services, people, and times. It can text or email reminders, and Jane says it is built to support PIPEDA. Read the reminder text. A note about a visit already booked is not a blast.
 
@@ -128,7 +128,7 @@ A compressor, an accent the microphone mangled, or an angry caller will drop wor
 
 A made-up price, discount, area, or policy is the expensive miss. Off the written sheet, the only line is that someone from the shop will call. Phone, Instagram, and the site read that same sheet: a [company brain](https://kr8tiv.ai/services/company-brain/). The wider limit is in [what AI can and cannot do](https://kr8tiv.ai/blog/what-ai-can-and-cant-do-for-your-business/).
 
-In Moffatt v. Air Canada, 2024 BCCRT 149, the airline's chatbot described a bereavement refund the policy did not allow. Air Canada said the bot was its own legal entity. The tribunal called that remarkable, found negligent misrepresentation, and held the company responsible. The decision is on [CanLII](https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html). If your bot quoted it, you quoted it.
+In Moffatt v. Air Canada, 2024 BCCRT 149, the airline's chatbot described a bereavement refund the policy did not allow. Air Canada said the bot was its own legal entity. The tribunal called that remarkable, found negligent misrepresentation, and held the company responsible. The decision is on CanLII. If your bot quoted it, you quoted it.
 
 
 <figure>
@@ -225,6 +225,6 @@ A booking link that shows real openings, then voicemail you can read on your pho
 
 ## Put a front desk on the phone you already own
 
-A true booking link, a lawful text, and a script the crew has heard come before any voice. I build that on the spreadsheet, the drive, the email, and the calendar you already have. You keep the code. The data stays in your accounts. The path is an AI Ops Audit, then a Back-Office Build, then Care month to month, with no lock-in. Hearing the script fail on purpose is hands-on [training on site](https://kr8tiv.ai/training/).
+A true booking link, a lawful text, and a script the crew has heard come before any voice. I build that on the spreadsheet, the drive, the email, and the calendar you already have. You keep the code. The data stays in your accounts. The path is an AI Ops Audit, then a Back-Office Build, then Care month to month, with no lock-in. Hearing the script fail on purpose is hands-on [training on site](https://kr8tiv.ai/services/ai-training/).
 
 If the phone is the leak, [tell us what your team is working on](https://kr8tiv.ai/start/).
