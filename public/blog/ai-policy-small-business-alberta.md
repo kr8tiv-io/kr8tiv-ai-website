@@ -98,7 +98,7 @@ An opt-out is not a vault. Microsoft says a consumer opt-out still allows use fo
 
 ## Copyright, and the work a client thinks they own
 
-A federal [report on copyright and generative AI](https://ised-isde.canada.ca/site/strategic-policy-sector/en/marketplace-framework-policy/consultation-copyright-age-generative-artificial-intelligence-what-we-heard-report) says Canadian cases point to a human author who exercises skill and judgment, and that a new rule for thin human input was still open. Do not promise the client, or yourself, that a short prompt created property. Your contract may already give them original work. Vendor terms do not rewrite that contract. Read both before you deliver the draft.
+A federal [report on copyright and generative AI](https://web.archive.org/web/20261203101202id_/https://ised-isde.canada.ca/site/strategic-policy-sector/en/marketplace-framework-policy/consultation-copyright-age-generative-artificial-intelligence-what-we-heard-report) says Canadian cases point to a human author who exercises skill and judgment, and that a new rule for thin human input was still open. Do not promise the client, or yourself, that a short prompt created property. Your contract may already give them original work. Vendor terms do not rewrite that contract. Read both before you deliver the draft.
 
 Do not paste unpublished client work in to match a voice. That can break confidentiality, and you do not control the file after that. Describe the tone yourself. If a sentence might be someone else's, rewrite it.
 
