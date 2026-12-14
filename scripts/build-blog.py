@@ -311,7 +311,7 @@ def index_page(posts):
     cards = []
     for p in posts:
         cards.append(f'''            <li class="card post-card">
-              <a href="{p["slug"]}/" tabindex="-1" aria-hidden="true">{picture(p["hero_image"], "", 1, False)}</a>
+              <a href="{p["slug"]}/" tabindex="-1" aria-hidden="true" aria-label="{E(p["title"])}">{picture(p["hero_image"], p["hero_alt"], 1, False)}</a>
               <p class="meta"><time datetime="{p["publish_date"]}">{nice_date(str(p["publish_date"]))}</time> · {p.get("read_minutes", "")} min read</p>
               <h3><a href="{p["slug"]}/">{E(p["title"])}</a></h3>
               <p>{E(p["excerpt"])}</p>
