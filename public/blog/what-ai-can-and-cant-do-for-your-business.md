@@ -49,7 +49,7 @@ This is the quiet superpower, and it is most of what our [automations](https://k
 
 ### Making new people good, faster
 
-This one surprises owners. When Stanford and MIT researchers studied 5,179 customer support agents using an AI assistant, productivity rose 14% on average and **34% for novice and lower-skilled workers**, while experienced agents saw little change. The AI was spreading the know-how of the best people to the newest ones. Customer sentiment improved and employees were more likely to stay. ([Brynjolfsson, Li and Raymond, NBER / Quarterly Journal of Economics](https://www.nber.org/papers/w31161))
+This one surprises owners. When Stanford and MIT researchers studied 5,179 customer support agents using an AI assistant, productivity rose 14% on average and **34% for novice and lower-skilled workers**, while experienced agents saw little change. The AI was spreading the know-how of the best people to the newest ones. Customer sentiment improved and employees were more likely to stay. ([Brynjolfsson, Li and Raymond, NBER / Quarterly Journal of Economics](https://arxiv.org/abs/2304.11771))
 
 Read that again: the biggest win was making the people you already have better. Not removing them.
 
@@ -57,7 +57,7 @@ Read that again: the biggest win was making the people you already have better. 
 
 ### It can't be responsible
 
-In 2024, Air Canada's website chatbot told a grieving customer they could claim a bereavement fare after travelling. That was wrong. When they asked for the money back, Air Canada argued the chatbot was responsible for its own actions. The BC Civil Resolution Tribunal called that "a remarkable submission" and ruled that the airline is responsible for everything on its website, "whether the information comes from a static page or a chatbot." ([CBC News](https://www.cbc.ca/news/canada/british-columbia/air-canada-chatbot-lawsuit-1.7116416), [Moffatt v. Air Canada, 2024 BCCRT 149](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do))
+In 2024, Air Canada's website chatbot told a grieving customer they could claim a bereavement fare after travelling. That was wrong. When they asked for the money back, Air Canada argued the chatbot was responsible for its own actions. The BC Civil Resolution Tribunal called that "a remarkable submission" and ruled that the airline is responsible for everything on its website, "whether the information comes from a static page or a chatbot." ([CBC News](https://www.cbc.ca/news/canada/british-columbia/air-canada-chatbot-lawsuit-1.7116416), Moffatt v. Air Canada, 2024 BCCRT 149)
 
 Translation for an Edmonton business owner: if your AI promises a price, a date or a warranty, you promised it. A chatbot is not a separate legal entity. Air Canada checked.
 
@@ -93,7 +93,7 @@ Here is our position, stated plainly: **the companies that treat AI as a reason 
 
 **The regret is measurable.** In an Orgvue survey of 1,163 senior leaders at large organizations, 39% said they had made employees redundant because of AI. Of those, **55% admitted they made the wrong decisions** about those redundancies. ([Orgvue, April 2025](https://www.orgvue.com/news/55-of-businesses-admit-wrong-decisions-in-making-employees-redundant-when-bringing-ai-into-the-workforce/))
 
-**The analysts see the rebound coming.** Gartner predicts that by 2027, half of the companies that attributed headcount cuts to AI will rehire people for similar work under new job titles. Its October 2025 survey found only 20% of customer service leaders had actually reduced staff because of AI. ([Gartner, February 2026](https://www.gartner.com/en/newsroom/press-releases/2026-02-03-gartner-predicts-half-of-companies-that-cut-customer-service-staff-due-to-ai-will-rehire-by-2027)) Forrester went further and predicted that half of AI-attributed layoffs would be quietly reversed in 2026. ([Forrester](https://www.forrester.com/blogs/future-of-work-predictions-2026-whats-coming-for-work-and-the-workforce/))
+**The analysts see the rebound coming.** Gartner predicts that by 2027, half of the companies that attributed headcount cuts to AI will rehire people for similar work under new job titles. Its October 2025 survey found only 20% of customer service leaders had actually reduced staff because of AI. (Gartner, February 2026) Forrester went further and predicted that half of AI-attributed layoffs would be quietly reversed in 2026. ([Forrester](https://www.forrester.com/blogs/future-of-work-predictions-2026-whats-coming-for-work-and-the-workforce/))
 
 **And the counterexample is instructive.** IBM's CEO said AI took over work done by a few hundred HR staff, yet IBM's total employment went *up*, because the savings were put into programmers and salespeople. ([PYMNTS, reporting The Wall Street Journal](https://www.pymnts.com/news/artificial-intelligence/2025/ibm-ceo-hr-layoffs-due-to-ai-led-to-more-investment-in-other-roles/)) The automation paid for more people doing higher-value work. That is the enabler model, at enterprise scale.
 
@@ -103,11 +103,11 @@ For a 6-person Edmonton company, the math is even simpler. You do not have 700 a
 
 Statistics Canada asks Canadian businesses about AI every year. A few findings worth knowing:
 
-- **Adoption is climbing fast.** 19.2% of Canadian businesses used AI to produce goods or deliver services in the 12 months before the 2026 survey, triple the 6.1% from 2024. ([Statistics Canada, June 2026](https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm))
+- **Adoption is climbing fast.** 19.2% of Canadian businesses used AI to produce goods or deliver services in the 12 months before the 2026 survey, triple the 6.1% from 2024. (Statistics Canada, June 2026)
 - **Small businesses are in it too.** Among businesses with 1 to 4 employees, 19.9% reported using AI. (Same source.)
 - **Trades are early.** Construction sat at 9.2%, one of the lowest rates of any industry. If you run a trades business in Edmonton, most of your competitors have not started yet. (Same source.)
 - **Training, not firing.** Of businesses using AI, 44.4% changed their training or staffing practices, and the most common change was training existing employees (32.0%). (Same source.)
-- **Headcount mostly held.** In the 2025 survey, 89.4% of businesses using AI reported no change in their number of employees. ([Statistics Canada, June 2025](https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025008-eng.pdf))
+- **Headcount mostly held.** In the 2025 survey, 89.4% of businesses using AI reported no change in their number of employees. (Statistics Canada, June 2025)
 
 The pattern in Canada so far is not robots replacing crews. It is businesses teaching the people they already have to use a new tool.
 
@@ -136,6 +136,8 @@ That is the enabler model at the size most Edmonton businesses actually are.
 4. **Give AI your real facts.** Prices, processes, warranty terms and voice in one place, so it stops guessing. This is what a [company brain](https://kr8tiv.ai/services/company-brain/) is for.
 5. **Use the tools you already have.** You probably do not need new software. You need your spreadsheets, email and calendar [pulling in the same direction](https://kr8tiv.ai/services/tool-integration/).
 6. **Train your people.** AI pays off when people know where it is strong and where it slips (remember the jagged frontier), and Canadian businesses using AI are already training their staff. [Teach your team properly](https://kr8tiv.ai/services/ai-training/) and they will find uses you never thought of.
+
+Want the step-by-step version? [How to implement AI in your Edmonton business](https://kr8tiv.ai/blog/how-to-implement-ai-in-your-business-edmonton/) walks through what to automate first and a 30-day pilot.
 
 ## Quick test: should AI do this job?
 
@@ -179,17 +181,17 @@ KR8TIV AI is an AI consulting and training company in Edmonton, Alberta. We map 
 
 ## Sources
 
-1. Erik Brynjolfsson, Danielle Li and Lindsey Raymond, "Generative AI at Work," NBER Working Paper 31161; The Quarterly Journal of Economics 140(2), 2025. [nber.org/papers/w31161](https://www.nber.org/papers/w31161)
+1. Erik Brynjolfsson, Danielle Li and Lindsey Raymond, "Generative AI at Work," NBER Working Paper 31161; The Quarterly Journal of Economics 140(2), 2025. [arxiv.org/abs/2304.11771](https://arxiv.org/abs/2304.11771)
 2. Fabrizio Dell'Acqua et al., "Navigating the Jagged Technological Frontier," Harvard Business School. [hbs.edu](https://www.hbs.edu/faculty/Pages/item.aspx?num=68729)
 3. OpenAI, "Why language models hallucinate," September 5, 2025. [openai.com](https://openai.com/index/why-language-models-hallucinate/)
-4. Moffatt v. Air Canada, 2024 BCCRT 149, February 14, 2024. [Civil Resolution Tribunal](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do); CBC News, February 15, 2024. [cbc.ca](https://www.cbc.ca/news/canada/british-columbia/air-canada-chatbot-lawsuit-1.7116416)
+4. Moffatt v. Air Canada, 2024 BCCRT 149, February 14, 2024. Civil Resolution Tribunal; CBC News, February 15, 2024. [cbc.ca](https://www.cbc.ca/news/canada/british-columbia/air-canada-chatbot-lawsuit-1.7116416)
 5. Zhang v. Chen, 2024 BCSC 285; summary by Gardiner Roberts LLP, March 15, 2024. [grllp.com](https://grllp.com/lawyer-ordered-to-pay-costs-for-citing-fake-cases-in-court-material-zhang-v-chen)
 6. Fortune, "Klarna plans to hire humans again," May 9, 2025, reporting Bloomberg. [fortune.com](https://fortune.com/2025/05/09/klarna-ai-humans-return-on-investment/)
 7. ABC News (Australia), "Commonwealth Bank backtracks on AI job cuts," August 21, 2025. [abc.net.au](https://www.abc.net.au/news/2025-08-21/cba-backtracks-on-ai-job-cuts-as-chatbot-lifts-call-volumes/105679492)
 8. Orgvue, "55% of businesses admit wrong decisions in making employees redundant when bringing AI into the workforce," April 29, 2025. [orgvue.com](https://www.orgvue.com/news/55-of-businesses-admit-wrong-decisions-in-making-employees-redundant-when-bringing-ai-into-the-workforce/)
-9. Gartner, "Gartner Predicts Half of Companies That Cut Customer Service Staff Due to AI Will Rehire by 2027," February 2, 2026. [gartner.com](https://www.gartner.com/en/newsroom/press-releases/2026-02-03-gartner-predicts-half-of-companies-that-cut-customer-service-staff-due-to-ai-will-rehire-by-2027)
+9. Gartner, "Gartner Predicts Half of Companies That Cut Customer Service Staff Due to AI Will Rehire by 2027," February 2, 2026. gartner.com
 10. Forrester, "Predictions 2026: The Workforce Muddles Through Ambient Disruption," November 12, 2025. [forrester.com](https://www.forrester.com/blogs/future-of-work-predictions-2026-whats-coming-for-work-and-the-workforce/)
 11. PYMNTS, "IBM CEO: Layoffs Due to AI Led to 'More Investment' in Other Roles," May 6, 2025, reporting The Wall Street Journal. [pymnts.com](https://www.pymnts.com/news/artificial-intelligence/2025/ibm-ceo-hr-layoffs-due-to-ai-led-to-more-investment-in-other-roles/)
-12. Statistics Canada, "Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026," June 11, 2026. [statcan.gc.ca](https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm)
-13. Statistics Canada, "Analysis on artificial intelligence use by businesses in Canada, second quarter of 2025," June 16, 2025. [statcan.gc.ca](https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025008-eng.pdf)
+12. Statistics Canada, "Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026," June 11, 2026. statcan.gc.ca
+13. Statistics Canada, "Analysis on artificial intelligence use by businesses in Canada, second quarter of 2025," June 16, 2025. statcan.gc.ca
 14. KR8TIV AI, Evolve Eco Blasting case study. [kr8tiv.ai/work/evolve](https://kr8tiv.ai/work/evolve/)

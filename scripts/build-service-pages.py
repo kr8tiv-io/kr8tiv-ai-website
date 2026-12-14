@@ -105,7 +105,7 @@ SERVICES = [
         'slug': 'ai-training', 'tier': 'start', 'card_price': 'From $1,000',
         'name': 'AI Training & Courses',
         'service_type': 'AI training for teams and individuals',
-        'title': 'AI Training & Courses in Edmonton and Across Canada | kr8tiv AI',
+        'title': 'AI Training and Courses in Edmonton and Canada | kr8tiv AI',
         'description': 'Hands-on AI training for teams in Edmonton and across Canada. Group sessions $1,000, seminars $2,000, custom packages, and on-site training at $5,000 a month.',
         'eyebrow': 'AI training · Edmonton, Alberta and across Canada',
         'h1': 'We teach your people AI. Nobody falls asleep.',
@@ -279,7 +279,7 @@ SERVICES = [
         'lastmod': '2026-11-25',
         'name': 'Corporate Training Systems',
         'service_type': 'Corporate AI training program design and delivery',
-        'title': 'Corporate AI Training Systems, Edmonton and Canada | kr8tiv AI',
+        'title': 'Corporate AI Training Systems in Edmonton | kr8tiv AI',
         'description': 'Corporate AI training systems for Alberta and Canadian organizations: a full program with role-based tracks, your own playbook, and onboarding built in.',
         'eyebrow': 'Corporate Training Systems · Edmonton, Alberta and across Canada',
         'h1': 'Training that keeps working after we leave the room.',
@@ -315,7 +315,7 @@ SERVICES = [
         'slug': 'tool-integration', 'tier': 'premium', 'card_price': 'From $5,000',
         'name': 'Tool Selection & Integration',
         'service_type': 'Business software selection and integration',
-        'title': 'Business Tool Selection & Integration in Edmonton | kr8tiv AI',
+        'title': 'Tool Selection and Integration in Edmonton | kr8tiv AI',
         'description': 'We help Alberta and Canadian companies choose the right tools, retire the wrong ones, and wire the rest together so they work as one system.',
         'eyebrow': 'Tool Selection & Integration · Edmonton, Alberta and across Canada',
         'h1': 'All your tools, pulling in the same direction.',
@@ -356,7 +356,7 @@ SERVICES = [
         'slug': 'fractional-cto', 'tier': 'premium', 'card_price': '$5,000 / month',
         'name': 'Fractional CTO',
         'service_type': 'Fractional CTO and AI operations',
-        'title': 'Fractional CTO and AI Ops for Edmonton Businesses | kr8tiv AI',
+        'title': 'Fractional CTO and AI Ops in Edmonton | kr8tiv AI',
         'description': 'A fractional CTO for Alberta small and mid-sized businesses: tech decisions, builds and AI operations, without a full-time hire. $5,000 a month to start.',
         'eyebrow': 'Fractional CTO · Edmonton, Alberta and across Canada',
         'h1': 'A CTO, minus the corner office.',
@@ -464,12 +464,7 @@ def head(title, description, canonical, depth, schema):
 {json.dumps(schema, indent=2, ensure_ascii=False)}
     </script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="{up}styles/fonts.css" />
     <link rel="stylesheet" href="{up}styles/page.css" />
   </head>
   <body>
@@ -704,7 +699,7 @@ def service_page(s, *, depth=2, page_url=None, canonical=None, start_href=None,
 
 def hub_page():
     url = f'{SITE}/services/'
-    title = 'AI Services for Small Businesses in Edmonton, Alberta | kr8tiv AI'
+    title = 'AI Services for Small Businesses in Edmonton | kr8tiv AI'
     description = ('AI consulting, training, automations, company brains, custom business apps and tool '
                    'integration for small businesses in Edmonton, Alberta and Canada.')
     schema = {'@context': 'https://schema.org', '@graph': [
@@ -856,24 +851,10 @@ def update_sitemap():
     marker = f'  <url>\n    <loc>{SITE}/services/</loc>'
     i = txt.index(marker); j = txt.index('</url>\n', i) + len('</url>\n')
     txt = txt[:j] + entries + txt[j:]
-    # Alias page. Canonical on the HTML points at /services/ai-training/.
+    # /training/ is an alias that 301s to /services/ai-training/ (public/.htaccess),
+    # so it stays out of the sitemap. Only 200, canonical, indexable URLs go in.
     import re as _re
     txt = _re.sub(r'  <url>\n    <loc>https://kr8tiv\.ai/training/</loc>.*?</url>\n', '', txt, flags=_re.S)
-    alias = f"""  <url>
-    <loc>{SITE}/training/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-"""
-    # Place it after the official training service URL if present, else after the hub.
-    needle = f'    <loc>{SITE}/services/ai-training/</loc>'
-    if needle in txt:
-        k = txt.index(needle)
-        j2 = txt.index('</url>\n', k) + len('</url>\n')
-        txt = txt[:j2] + alias + txt[j2:]
-    else:
-        txt = txt[:j] + alias + txt[j:]
     path.write_text(txt, encoding='utf-8')
 
 

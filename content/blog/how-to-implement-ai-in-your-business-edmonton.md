@@ -1,7 +1,7 @@
 ---
 slug: how-to-implement-ai-in-your-business-edmonton
 title: "Your Best Employee Is Doing Robot Work: How to Automate Your Business With AI"
-seo_title: "How to Implement AI in Your Business: Edmonton Guide | KR8TIV AI"
+seo_title: "How to Implement AI in Your Edmonton Business | KR8TIV AI"
 meta_description: "A plain-language Edmonton guide to automating your business with AI: what to automate first, what a person must always check, and a 30-day pilot."
 excerpt: "Start with the work that makes your best people sigh. Here is how to automate it with AI, what must keep a human in charge, and how to prove it worked in 30 days."
 publish_date: '2026-12-14'
@@ -67,7 +67,7 @@ Put them together and you can think in three levels:
 
 Most owners should live at level one for a week or two, then move one job to level two. Level three is where a company brain comes in, and we will get there.
 
-You are not behind. Statistics Canada reports that [19.2 percent of Canadian businesses used AI to produce goods or deliver services in the second quarter of 2026](https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm), up from 6.1 percent in the spring of 2024. It is growing fast, and most businesses are still standing at the trailhead reading the map.
+You are not behind. Statistics Canada reports that 19.2 percent of Canadian businesses used AI to produce goods or deliver services in the second quarter of 2026, up from 6.1 percent in the spring of 2024. It is growing fast, and most businesses are still standing at the trailhead reading the map.
 
 ## Why would you want to? What AI can really do for a business
 
@@ -252,6 +252,8 @@ The last row matters. If a task took 20 minutes and now takes 5 to draft plus 8 
 
 A few local notes. Our busy and quiet seasons swing hard, so run your pilot in a normal stretch, not the week of the first snowfall or the long weekend before Christmas. Many Edmonton businesses are small crews with one person wearing five hats, so keep the first project small enough to be done between jobs. And if customers are in Alberta, personal information rules apply to you, so build the privacy habit from day one. If you want to see what a small Edmonton crew with no office staff looks like with its systems in place, our [Evolve Eco Blasting case study](../../work/evolve/) is the real-world version.
 
+And when a customer asks a chatbot who to call in Edmonton, you want your name in the answer. That part is in [how to get your business seen in AI search](../../blog/get-found-in-ai-search-canada/).
+
 ## Frequently asked questions
 
 ### How can I implement AI in my business if I am not technical?
@@ -282,4 +284,4 @@ Not by default. Keep names, phone numbers, addresses, and payment details out of
 
 If you would like someone to look at your setup, KR8TIV AI does reviews. We look at how your work moves today, point out what is safe to automate first, and tell you what to leave alone. That starts with an [AI audit](../../services/ai-audit/).
 
-If you would rather have your people learn it properly, we also teach it. Hands-on [AI training](../../services/ai-training/) for your team, in plain words, on your own work. See the [training options](../../training/), or [tell us what your team is working on](../../start/).
+If you would rather have your people learn it properly, we also teach it. Hands-on [AI training](../../services/ai-training/) for your team, in plain words, on your own work. See the [training options](../../services/ai-training/), or [tell us what your team is working on](../../start/).

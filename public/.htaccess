@@ -31,7 +31,17 @@
 
   # Never let an intermediary cache a personalised/varying response by mistake
   Header append Vary "Accept-Encoding"
+
+  # Security headers (free, no visual effect; same set as kr8tiv.io)
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
 </IfModule>
+
+# Charset in the HTTP header. Pages carry <meta charset>, but some crawlers
+# and AI fetchers trust only the header, which was a bare text/html.
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .html .txt .xml
 
 <IfModule mod_expires.c>
   ExpiresActive On
@@ -55,6 +65,30 @@
 <IfModule mod_alias.c>
   RedirectMatch 301 ^/contact/?$ /start/
   RedirectMatch 301 ^/contact/index\.html$ /start/
+</IfModule>
+
+# /training/ was a second copy of the AI training page. It now sends people
+# and crawlers to the one canonical page, so there is no duplicate to index.
+<IfModule mod_alias.c>
+  RedirectMatch 301 ^/training/?$ https://kr8tiv.ai/services/ai-training/
+  RedirectMatch 301 ^/training/index\.html$ https://kr8tiv.ai/services/ai-training/
+</IfModule>
+
+# Canonical host + HTTPS (301): www.kr8tiv.ai -> kr8tiv.ai and http -> https,
+# keeping the path and query string, in a single hop. The HTTPS check also
+# honours X-Forwarded-Proto so the Hostinger CDN edge cannot loop it. Same
+# rules as kr8tiv.io. Then /index.html and /dir/index.html go to the clean
+# URL, so the homepage and sub-pages each have exactly one address.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^www\.kr8tiv\.ai$ [NC]
+  RewriteRule ^(.*)$ https://kr8tiv.ai/$1 [R=301,L,NE]
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^(.*)$ https://kr8tiv.ai/$1 [R=301,L,NE]
+  RewriteCond %{REQUEST_URI} !^/(kin|jarvis|contact|training)/
+  RewriteCond %{THE_REQUEST} \s/+((?:[^\s?]*/)?)index\.html[\s?]
+  RewriteRule ^ https://kr8tiv.ai/%1 [R=301,L,NE]
 </IfModule>
 
 ErrorDocument 404 /404.html

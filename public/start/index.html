@@ -6,7 +6,7 @@
     <link rel="icon" type="image/png" href="../favicon.png" />
 
     <title>Start an AI Ops Audit, 3-minute intake | kr8tiv AI</title>
-    <meta name="description" content="Tell us what eats your week. A 3-minute intake for the kr8tiv AI Ops Audit: we map your manual work and tell you what an AI back-office could take off your plate." />
+    <meta name="description" content="Tell us what eats your week. A 3-minute intake for the kr8tiv AI Ops Audit in Edmonton: we map your manual work and what AI could take off your plate." />
     <link rel="canonical" href="https://kr8tiv.ai/start/" />
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
     <meta name="theme-color" content="#050510" />
@@ -30,9 +30,7 @@
 
     
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles/fonts.css" />
     <link rel="stylesheet" href="../styles/page.css" />
     <style>
       .intake { max-width: 44rem; }
@@ -243,7 +241,7 @@
           console.error('[intake] delivery failed:', reason);
           btn.disabled = false; btn.innerHTML = 'Try again &rarr;';
           var mail = 'mailto:hello@kr8tiv.ai?subject=' + encodeURIComponent(body._subject) + '&body=' + encodeURIComponent(Object.keys(body).filter(function (k) { return k[0] !== '_'; }).map(function (k) { return k + ': ' + body[k]; }).join('\n'));
-          status.innerHTML = 'Couldn\u2019t send. Try again, <a href="' + mail + '">email it to us</a>, or call 780-915-5471.'; status.className = 'status is-error';
+          status.innerHTML = 'Couldn\u2019t send. Try again, <a hr' + 'ef="' + mail + '">email it to us</a>, or call 780-915-5471.'; /* split so link crawlers do not read a fake URL out of this string */ status.className = 'status is-error';
         }
       });
     })();

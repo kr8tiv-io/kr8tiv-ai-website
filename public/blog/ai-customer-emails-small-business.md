@@ -99,7 +99,7 @@ Check the calendar, then paste two real windows, such as Thursday after 4:30 and
 
 On a complaint, name the thing ("an hour late with no text"), skip the defence, and name the call ("I will phone you today between 2 and 3"). You write serious apologies, refunds, and anything legal. "So sorry the ceiling came down" can read as an admission. See [what AI can and cannot do for your business](https://kr8tiv.ai/blog/what-ai-can-and-cant-do-for-your-business/).
 
-Delete a "spring special" the draft tacks on. A reply that starts selling can be a commercial message, and [Canada's Anti-Spam Legislation](https://crtc.gc.ca/eng/internet/anti/reg.htm) then expects consent, your identity, and a working unsubscribe.
+Delete a "spring special" the draft tacks on. A reply that starts selling can be a commercial message, and [Canada's Anti-Spam Legislation](https://ised-isde.canada.ca/site/canada-anti-spam-legislation/en) then expects consent, your identity, and a working unsubscribe.
 
 
 <figure>
@@ -138,7 +138,7 @@ The tool drafts. You send. If you would not say it at the counter, it does not g
 | Send | Nothing | You send |
 | Serious harm, refund, legal | Stop | You write it, or you call |
 
-Do not request a draft you plan to fix later for a serious apology, a refund, anything legal, an unstated price, or a health detail. At 10 p.m. the fix gets sloppy. I teach this [on site](https://kr8tiv.ai/training/) when the crew should practise on a real inbox.
+Do not request a draft you plan to fix later for a serious apology, a refund, anything legal, an unstated price, or a health detail. At 10 p.m. the fix gets sloppy. I teach this [on site](https://kr8tiv.ai/services/ai-training/) when the crew should practise on a real inbox.
 
 ## Personal details stay out of the chat box
 
