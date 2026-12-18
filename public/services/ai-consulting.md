@@ -59,5 +59,5 @@ AI Ops Audit (https://kr8tiv.ai/services/ai-audit/), Fractional CTO (https://kr8
 ## Contact
 
 - Website: https://kr8tiv.ai/
-- Email: hello@kr8tiv.ai
+- Email: lucidbloks@gmail.com
 - Intake: https://kr8tiv.ai/start/

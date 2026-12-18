@@ -401,7 +401,7 @@ export default function ScrollSections() {
               780-915-5471
             </a>
             <a
-              href="mailto:hello@kr8tiv.ai?subject=AI%20Ops%20Audit"
+              href="mailto:lucidbloks@gmail.com?subject=AI%20Ops%20Audit"
               className="px-8 py-3 bg-black/60 border border-white/20 text-white text-xs tracking-[0.2em] uppercase hover:border-white/40 hover:bg-black/80 transition-all duration-300 backdrop-blur-sm"
             >
               Email us &rarr;
@@ -455,7 +455,7 @@ export default function ScrollSections() {
               <span className="text-[9px] tracking-[0.2em] uppercase text-white/20 font-mono">Facebook</span>
             </a>
 
-            <a href="mailto:hello@kr8tiv.ai"
+            <a href="mailto:lucidbloks@gmail.com"
                className="group flex flex-col items-center gap-2">
               <div className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center group-hover:border-white/30 group-hover:bg-white/5 transition-all duration-300">
                 <span className="text-white/50 group-hover:text-white text-sm transition-colors">@</span>

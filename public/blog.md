@@ -20,5 +20,5 @@ Plain-language field notes on AI for Edmonton and Alberta small businesses: what
 
 - Website: https://kr8tiv.ai/
 - Phone: (780) 915-5471
-- Email: hello@kr8tiv.ai
+- Email: lucidbloks@gmail.com
 - Intake: https://kr8tiv.ai/start/

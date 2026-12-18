@@ -65,5 +65,5 @@ Custom Business App (https://kr8tiv.ai/services/custom-business-app/), Fractiona
 ## Contact
 
 - Website: https://kr8tiv.ai/
-- Email: hello@kr8tiv.ai
+- Email: lucidbloks@gmail.com
 - Intake: https://kr8tiv.ai/start/

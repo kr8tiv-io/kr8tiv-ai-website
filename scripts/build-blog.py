@@ -170,7 +170,7 @@ def foot(depth):
           <a href="{up}services/">Services</a>
           <a href="{up}work/evolve/">Case study</a>
           <a href="{up}blog/">Field Notes</a>
-          <a href="mailto:hello@kr8tiv.ai">hello@kr8tiv.ai</a>
+          <a href="mailto:lucidbloks@gmail.com">lucidbloks@gmail.com</a>
           <a href="https://www.linkedin.com/company/kr8tivai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="https://github.com/kr8tiv-ai" target="_blank" rel="me noopener">GitHub</a>
           <a href="https://www.facebook.com/people/Kr8tiv-AI/61588252989738/" target="_blank" rel="me noopener">Facebook</a>
@@ -179,7 +179,7 @@ def foot(depth):
         <p class="legal">
           &copy; 2026 kr8tiv AI · Edmonton, Alberta &rarr; everywhere<br />
           <a href="tel:+17809155471">780-915-5471</a> &middot;
-          <a href="mailto:hello@kr8tiv.ai">hello@kr8tiv.ai</a>
+          <a href="mailto:lucidbloks@gmail.com">lucidbloks@gmail.com</a>
         </p>
       </div>
     </footer>
@@ -356,7 +356,7 @@ def index_mirror(posts):
            BLOG_DESC, '', '## Articles', '']
     for p in posts:
         out.append(f'- [{p["title"]}]({p["url"]}) ({nice_date(str(p["publish_date"]))}). {p["excerpt"]} Plain text: {SITE}/blog/{p["slug"]}.md')
-    out += ['', '## Contact', '', '- Website: https://kr8tiv.ai/', '- Phone: (780) 915-5471', '- Email: hello@kr8tiv.ai', '- Intake: https://kr8tiv.ai/start/', '']
+    out += ['', '## Contact', '', '- Website: https://kr8tiv.ai/', '- Phone: (780) 915-5471', '- Email: lucidbloks@gmail.com', '- Intake: https://kr8tiv.ai/start/', '']
     return '\n'.join(out)
 
 

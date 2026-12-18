@@ -158,7 +158,7 @@
         <nav class="footlinks" aria-label="Footer">
           <a href="../">Home</a><a href="../work/evolve/">Evolve Eco Blasting case study</a>
           <a href="../blog/">Field Notes</a>
-          <a href="mailto:hello@kr8tiv.ai">hello@kr8tiv.ai</a>
+          <a href="mailto:lucidbloks@gmail.com">lucidbloks@gmail.com</a>
           <a href="https://www.linkedin.com/company/kr8tivai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="https://github.com/kr8tiv-ai" target="_blank" rel="me noopener">GitHub</a>
           <a href="https://www.facebook.com/people/Kr8tiv-AI/61588252989738/" target="_blank" rel="me noopener">Facebook</a>
@@ -173,7 +173,7 @@
       // After FormSubmit activation, replace FORM_ID with the random alias it emails you.
       // CC to Matt's Gmail: preferred via a Hostinger mail forwarder (keeps it out of this page);
       // otherwise set CC below.
-      var FORM_ID = 'matt@kr8tiv.io';
+      var FORM_ID = '15d0a09501c06c259b3940fa123e2007';
       var CC = '';
       var ENDPOINT = 'https://formsubmit.co/ajax/' + FORM_ID;
       var MIN_FILL_MS = 4000;
@@ -240,7 +240,7 @@
         } else {
           console.error('[intake] delivery failed:', reason);
           btn.disabled = false; btn.innerHTML = 'Try again &rarr;';
-          var mail = 'mailto:hello@kr8tiv.ai?subject=' + encodeURIComponent(body._subject) + '&body=' + encodeURIComponent(Object.keys(body).filter(function (k) { return k[0] !== '_'; }).map(function (k) { return k + ': ' + body[k]; }).join('\n'));
+          var mail = 'mailto:lucidbloks@gmail.com?subject=' + encodeURIComponent(body._subject) + '&body=' + encodeURIComponent(Object.keys(body).filter(function (k) { return k[0] !== '_'; }).map(function (k) { return k + ': ' + body[k]; }).join('\n'));
           status.innerHTML = 'Couldn\u2019t send. Try again, <a hr' + 'ef="' + mail + '">email it to us</a>, or call 780-915-5471.'; /* split so link crawlers do not read a fake URL out of this string */ status.className = 'status is-error';
         }
       });

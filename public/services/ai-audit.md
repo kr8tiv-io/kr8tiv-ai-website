@@ -58,5 +58,5 @@ AI Consulting (https://kr8tiv.ai/services/ai-consulting/), AI Automations (https
 ## Contact
 
 - Website: https://kr8tiv.ai/
-- Email: hello@kr8tiv.ai
+- Email: lucidbloks@gmail.com
 - Intake: https://kr8tiv.ai/start/

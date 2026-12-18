@@ -86,5 +86,5 @@ Corporate Training Systems (https://kr8tiv.ai/services/corporate-training/), Com
 ## Contact
 
 - Website: https://kr8tiv.ai/
-- Email: hello@kr8tiv.ai
+- Email: lucidbloks@gmail.com
 - Intake: https://kr8tiv.ai/start/

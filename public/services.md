@@ -38,5 +38,5 @@ Bigger, specialized work for companies ready to change how the whole place runs.
 ## Contact
 
 - Website: https://kr8tiv.ai/
-- Email: hello@kr8tiv.ai
+- Email: lucidbloks@gmail.com
 - Intake: https://kr8tiv.ai/start/

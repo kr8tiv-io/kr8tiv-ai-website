@@ -59,5 +59,5 @@ Full Business Overhaul (https://kr8tiv.ai/services/business-overhaul/), AI Consu
 ## Contact
 
 - Website: https://kr8tiv.ai/
-- Email: hello@kr8tiv.ai
+- Email: lucidbloks@gmail.com
 - Intake: https://kr8tiv.ai/start/

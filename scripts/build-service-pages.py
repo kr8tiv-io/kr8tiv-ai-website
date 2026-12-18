@@ -516,7 +516,7 @@ def foot(depth):
           <a href="{up}services/">Services</a>
           <a href="{up}work/evolve/">Case study</a>
           <a href="{up}blog/">Field Notes</a>
-          <a href="mailto:hello@kr8tiv.ai">hello@kr8tiv.ai</a>
+          <a href="mailto:lucidbloks@gmail.com">lucidbloks@gmail.com</a>
           <a href="https://www.linkedin.com/company/kr8tivai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="https://github.com/kr8tiv-ai" target="_blank" rel="me noopener">GitHub</a>
           <a href="https://www.facebook.com/people/Kr8tiv-AI/61588252989738/" target="_blank" rel="me noopener">Facebook</a>
@@ -525,7 +525,7 @@ def foot(depth):
         <p class="legal">
           &copy; 2026 kr8tiv AI · Edmonton, Alberta &rarr; everywhere<br />
           <a href="tel:+17809155471">780-915-5471</a> &middot;
-          <a href="mailto:hello@kr8tiv.ai">hello@kr8tiv.ai</a>
+          <a href="mailto:lucidbloks@gmail.com">lucidbloks@gmail.com</a>
         </p>
       </div>
     </footer>
@@ -899,7 +899,7 @@ def service_markdown(s):
         "## Contact",
         "",
         f"- Website: {SITE}/",
-        "- Email: hello@kr8tiv.ai",
+        "- Email: lucidbloks@gmail.com",
         f"- Intake: {SITE}/start/",
         "",
     ]
@@ -933,7 +933,7 @@ def hub_markdown():
         "## Contact",
         "",
         f"- Website: {SITE}/",
-        "- Email: hello@kr8tiv.ai",
+        "- Email: lucidbloks@gmail.com",
         f"- Intake: {SITE}/start/",
         "",
     ]

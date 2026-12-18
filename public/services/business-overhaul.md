@@ -61,5 +61,5 @@ Fractional CTO (https://kr8tiv.ai/services/fractional-cto/), Custom Business App
 ## Contact
 
 - Website: https://kr8tiv.ai/
-- Email: hello@kr8tiv.ai
+- Email: lucidbloks@gmail.com
 - Intake: https://kr8tiv.ai/start/
