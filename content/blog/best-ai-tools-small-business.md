@@ -2,7 +2,7 @@
 slug: best-ai-tools-small-business
 title: "The Best AI Tools for Small Business (And the Subscriptions You Can Cancel Today)"
 seo_title: "Best AI Tools for Small Business in 2026 | KR8TIV AI"
-meta_description: "A plain-language guide to the best AI tools for small business: assistants, meetings, bookkeeping, and automation, with real prices and Canadian privacy notes."
+meta_description: "A plain-language guide to the best AI tools for small business: assistants, meetings, bookkeeping, automation, prices, and Canadian privacy notes."
 excerpt: "You do not need twelve AI subscriptions to run a small business. You need three or four tools that earn their keep on a Tuesday, and the nerve to cancel the rest."
 publish_date: '2026-12-22'
 updated: '2026-12-22'
@@ -170,12 +170,12 @@ If you want a straight answer on which tools fit your crew, which old subscripti
 1. Statistics Canada, *Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026* (June 2026): [statcan.gc.ca](https://www150.statcan.gc.ca/n1/en/catalogue/11-621-M2026010)
 2. Office of the Privacy Commissioner of Canada, *Principles for responsible, trustworthy and privacy-protective generative AI technologies*: [priv.gc.ca](https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai)
 3. Office of the Information and Privacy Commissioner of Alberta, *Personal Information Protection Act (PIPA)*: [oipc.ab.ca](https://oipc.ab.ca/legislation/pipa/)
-4. OpenAI, *ChatGPT pricing and business plans* (checked December 2026): [openai.com/chatgpt/pricing](https://openai.com/chatgpt/pricing/)
+4. OpenAI, *ChatGPT pricing and business plans* (checked December 2026): [chatgpt.com/pricing](https://chatgpt.com/pricing/)
 5. Anthropic, *Claude Team and Pro pricing* (checked December 2026): [claude.com/pricing](https://claude.com/pricing)
 6. Google Workspace, *Business plans and pricing with Gemini* (checked December 2026): [workspace.google.com/pricing](https://workspace.google.com/pricing)
-7. Microsoft, *Microsoft 365 Copilot Business plans and pricing* (checked December 2026): [microsoft.com](https://www.microsoft.com/en-us/microsoft-365/copilot/business)
+7. Microsoft, *Microsoft 365 Copilot Business plans and pricing* (checked December 2026): [microsoft.com](https://www.microsoft.com/en-us/copilot/pricing/business)
 8. Zapier, *Plans and pricing* (checked December 2026): [zapier.com/pricing](https://zapier.com/pricing)
-9. Make, *Plans and pricing* (checked December 2026): [make.com/en/pricing](https://www.make.com/en/pricing)
+9. Make, *Plans and pricing* (checked December 2026): [make.com/pricing](https://www.make.com/pricing)
 10. Otter.ai, *Plans and pricing* (checked December 2026): [otter.ai/pricing](https://otter.ai/pricing)
 11. Fathom, *Plans and pricing* (checked December 2026): [fathom.ai/pricing](https://www.fathom.ai/pricing)
 12. QuickBooks Canada, *Plans and pricing* (checked December 2026): [quickbooks.intuit.com/ca/pricing](https://quickbooks.intuit.com/ca/pricing/)
