@@ -95,6 +95,8 @@ ErrorDocument 404 /404.html
 
 # Markdown mirrors for AI crawlers and answer engines (blog/*.md, blog.md).
 # Same words as the HTML pages; the HTML page is the source of truth.
+# X-Robots-Tag keeps Googlebot from indexing raw Markdown duplicates while
+# allowing AI answer engines (via llms.txt + rel="alternate") full access.
 <IfModule mod_mime.c>
   AddType text/markdown .md
   AddType image/avif .avif
@@ -104,6 +106,7 @@ ErrorDocument 404 /404.html
 AddCharset UTF-8 .md
 <IfModule mod_headers.c>
   <FilesMatch "\.md$">
-    Header set Cache-Control "public, max-age=300, must-revalidate"
+    Header set Cache-Control "no-cache, must-revalidate, max-age=0"
+    Header set X-Robots-Tag "noindex, follow"
   </FilesMatch>
 </IfModule>
