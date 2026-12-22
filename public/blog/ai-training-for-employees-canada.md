@@ -3,7 +3,7 @@
 This is a plain-text version of https://kr8tiv.ai/blog/ai-training-for-employees-canada/. The HTML page is the source of truth.
 
 - Author: Matt Haynes, founder of KR8TIV AI (Edmonton, Alberta)
-- Published: November 25, 2026. Updated: November 25, 2026.
+- Published: November 25, 2026. Updated: December 22, 2026.
 - Blog: https://kr8tiv.ai/blog/
 
 Your team is already using AI. Here is what the Canadian numbers say, what goes sideways when people wing it, and how Edmonton and Alberta businesses can train their crews without the snooze-fest.
@@ -121,7 +121,7 @@ The point is not replacing anyone. It is giving a crew lead, a bookkeeper or a p
 5. **Measure and adjust.** Track hours saved and errors caught, then expand what works.
 6. **Schedule refreshers.** The tools will change. Your training should too.
 
-For the bigger Alberta picture, including the grants that can cover most of the training bill, see [AI adoption in Alberta](https://kr8tiv.ai/blog/ai-ready-workforce-alberta/). For the first project itself, start with [how to implement AI in your business](https://kr8tiv.ai/blog/how-to-implement-ai-in-your-business-edmonton/).
+For the bigger Alberta picture, including the grants that can cover most of the training bill, see [AI adoption in Alberta](https://kr8tiv.ai/blog/ai-ready-workforce-alberta/). For the first project itself, start with [how to implement AI in your business](https://kr8tiv.ai/blog/how-to-implement-ai-in-your-business-edmonton/). If you already know training matters and want to compare programs, prices and 2026 grants, read [the best AI training in Canada for employees](https://kr8tiv.ai/blog/best-ai-training-canada-employees/).
 
 ## Frequently asked questions
 

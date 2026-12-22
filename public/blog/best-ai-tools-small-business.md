@@ -21,7 +21,7 @@ If you run a small business in Canada, you do not need a shelf full of shiny sof
 
 Here is the honest breakdown of the best AI tools for small business right now, grouped by the actual job they do, with current December 2026 list prices, the Canadian privacy catch most lists skip, and the exact order to buy them so your credit card statement does not turn into a crime scene.
 
-## The short answer: the four-tool stack that covers 90 percent of small businesses
+## The four-tool stack that covers 90 percent of small businesses
 
 If you want to skip the software tour and get back to running your company, here is the realistic stack for a crew of one to twenty people:
 

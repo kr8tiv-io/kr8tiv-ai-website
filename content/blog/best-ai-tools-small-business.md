@@ -2,7 +2,7 @@
 slug: best-ai-tools-small-business
 title: "The Best AI Tools for Small Business (And the Subscriptions You Can Cancel Today)"
 seo_title: "Best AI Tools for Small Business in 2026 | KR8TIV AI"
-meta_description: "A plain-language guide to the best AI tools for small business: assistants, meetings, bookkeeping, and workflow automation, with real prices and Canadian privacy notes."
+meta_description: "A plain-language guide to the best AI tools for small business: assistants, meetings, bookkeeping, and automation, with real prices and Canadian privacy notes."
 excerpt: "You do not need twelve AI subscriptions to run a small business. You need three or four tools that earn their keep on a Tuesday, and the nerve to cancel the rest."
 publish_date: '2026-12-22'
 updated: '2026-12-22'
@@ -54,7 +54,7 @@ If you run a small business in Canada, you do not need a shelf full of shiny sof
 
 Here is the honest breakdown of the best AI tools for small business right now, grouped by the actual job they do, with current December 2026 list prices, the Canadian privacy catch most lists skip, and the exact order to buy them so your credit card statement does not turn into a crime scene.
 
-## The short answer: the four-tool stack that covers 90 percent of small businesses
+## The four-tool stack that covers 90 percent of small businesses
 
 If you want to skip the software tour and get back to running your company, here is the realistic stack for a crew of one to twenty people:
 

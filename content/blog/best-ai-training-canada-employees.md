@@ -1,8 +1,8 @@
 ---
 slug: best-ai-training-canada-employees
 title: "The Best AI Training in Canada for Employees: How to Compare Programs, Prices, and Grants"
-seo_title: "Best AI Training in Canada for Employees (2026 Guide) | KR8TIV AI"
-meta_description: "Compare the best AI training options in Canada for employees: federal courses, universities, national AI institutes, custom workshops, real prices, and 2026 provincial grants."
+seo_title: "Best AI Training in Canada for Employees (2026) | KR8TIV AI"
+meta_description: "Compare the best AI training options in Canada for employees: federal courses, universities, national AI institutes, workshops, prices, and 2026 grants."
 excerpt: "Canada now has everything from a new federal AI literacy course to university certificates and hands-on on-site workshops. Here is how to pick the one your team will actually finish."
 publish_date: '2026-12-22'
 updated: '2026-12-22'
