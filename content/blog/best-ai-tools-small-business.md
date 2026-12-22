@@ -30,7 +30,7 @@ hero_alt: "A smiling small business owner in a charcoal work jacket sits at a wo
 og_image: /blog/images/best-ai-tools-small-business-og.jpg
 summary:
 - "Most small businesses only need one core AI assistant, one meeting or notes helper if they live on calls, and one connector tool when they are ready to wire apps together."
-- "As of December 2026, ChatGPT Business and Claude Team both sit at $20 USD per seat per month billed annually ($25 monthly), Google Workspace Business Standard includes Gemini at $14 USD annually, and Microsoft 365 Copilot Business is $21 USD annually on top of an eligible Microsoft 365 plan."
+- "As of December 2026, ChatGPT Business and Claude Team both sit at $20 USD per seat per month billed annually ($25 monthly), Google Workspace Business Standard includes Gemini at $14 USD per user per month on the annual plan, and Microsoft 365 Copilot Business lists at $21 USD per user per month on the annual plan, on top of an eligible Microsoft 365 plan."
 - "Consumer chat accounts and business accounts do not share the same privacy terms. Canadian businesses handling personal information under PIPEDA or Alberta PIPA should move to a paid team workspace before staff paste real client work."
 - "Buy for the job that steals the most hours each week, run it for 30 days, and cancel anything nobody opened twice."
 faqs:
@@ -39,7 +39,7 @@ faqs:
 - q: "How much should a small business spend on AI tools per month?"
   a: "A solo owner can cover most daily writing, research, and admin work for about $20 USD a month. A five-person team on a business workspace typically spends $70 to $125 USD a month before adding a connector tool like Make or Zapier. Spend more only after the first tool saves measurable hours."
 - q: "Should a small business choose ChatGPT Business, Claude Team, Microsoft 365 Copilot, or Google Workspace Gemini?"
-  a: "Pick the workspace where your files already live. If your team lives in Gmail and Google Drive, Google Workspace Business Standard includes Gemini for $14 USD per user annually. If you live in Outlook, Word, and Excel, Microsoft 365 Copilot fits best. If you want a standalone workhorse for long documents and natural writing, pick Claude Team. If you want an all-rounder with strong file handling and image creation, pick ChatGPT Business."
+  a: "Pick the workspace where your files already live. If your team lives in Gmail and Google Drive, Google Workspace Business Standard includes Gemini for $14 USD per user per month on the annual plan. If you live in Outlook, Word, and Excel, Microsoft 365 Copilot fits best. If you want a standalone workhorse for long documents and natural writing, pick Claude Team. If you want an all-rounder with strong file handling and image creation, pick ChatGPT Business."
 - q: "Are AI tools safe for Canadian customer data under PIPEDA and Alberta PIPA?"
   a: "Consumer accounts are not built for client records. Paid business plans from OpenAI, Anthropic, Google, and Microsoft exclude workspace data from model training by default, which is the bare minimum for Canadian privacy rules. Even on a business plan, keep sensitive personal identifiers, health details, and payment information out of prompts unless your privacy policy and vendor agreement cover them."
 - q: "Do I need Zapier or Make to use AI in my business?"
@@ -73,7 +73,7 @@ All prices below are USD list prices before tax, checked in December 2026. Canad
 
 | Tool | Monthly billing (per user) | Annual billing (per user/mo) | Best fit | Skip it if |
 | --- | --- | --- | --- | --- |
-| **ChatGPT Business (Standard)** | $25 USD | $20 USD (2 to 200 seats) | All-purpose drafting, spreadsheets, images, and quick research | You already pay for Google Workspace or Microsoft 365 and want zero extra logins |
+| **ChatGPT Business (Standard)** | $25 USD | $20 USD (1 to 200 seats) | All-purpose drafting, spreadsheets, images, and quick research | You already pay for Google Workspace or Microsoft 365 and want zero extra logins |
 | **Claude Team (Standard)** | $25 USD | $20 USD (2 to 150 seats) | Natural writing that sounds like a person, long quotes, contracts, and SOPs | Your main need is generating images inside the same chat window |
 | **Google Workspace Business Standard (Gemini included)** | $16.80 USD | $14 USD (up to 300 users) | Teams already running on Gmail, Drive, Docs, and Meet | Your office runs on Microsoft Office and Outlook |
 | **Microsoft 365 Copilot Business (add-on)** | $25.20 USD | $21 USD list ($18 promo through Dec 31, 2026) | Teams living inside Outlook, Teams, Word, and Excel | You do not already pay for an eligible Microsoft 365 Business plan |
@@ -81,12 +81,12 @@ All prices below are USD list prices before tax, checked in December 2026. Canad
 
 ### How to pick between them without overthinking it
 
-- **Already living in Google Workspace?** Stop shopping and open what you already own. Google rolled Gemini into Workspace Business Starter ($7 USD annual) and Business Standard ($14 USD annual, with Gemini built into Docs, Gmail, Drive, and Meet). For a five-person crew, $70 USD a month covers email, cloud storage, video calls, and AI on one tidy invoice.
-- **Running the office on Microsoft 365?** Microsoft 365 Copilot Business is the neatest fit because it sits right inside Outlook, Teams, Word, and Excel without forcing your staff to learn another tab. Just read the fine print: the $21 USD annual price (or $18 USD promotional first-year rate running through December 31, 2026) is an add-on on top of an eligible Microsoft 365 Business license, or you can pick up the combined Business Standard with Copilot bundle at $23.50 USD per user annually.
+- **Already living in Google Workspace?** Stop shopping and open what you already own. Google rolled Gemini into Workspace Business Starter ($7 USD per user per month on the annual plan) and Business Standard ($14 USD per user per month on the annual plan, with Gemini built into Docs, Gmail, Drive, and Meet). For a five-person crew, $70 USD a month covers email, cloud storage, video calls, and AI on one tidy invoice.
+- **Running the office on Microsoft 365?** Microsoft 365 Copilot Business is the neatest fit because it sits right inside Outlook, Teams, Word, and Excel without forcing your staff to learn another tab. Just read the fine print: the $21 USD per user per month price paid yearly (or $18 USD per user per month promotional first-year rate running through December 31, 2026) is an add-on on top of an eligible Microsoft 365 Business license, or you can pick up the combined Business Standard with Copilot bundle at $23.50 USD per user per month, paid yearly.
 - **Want writing that actually sounds like a human wrote it?** Claude Team is hard to beat. Hand it a chaotic site-visit transcript or a five-page supplier quote and ask for a plain-English customer summary, and it skips the stiff corporate buzzwords that make readers roll their eyes.
 - **Need an all-purpose Swiss Army knife?** ChatGPT Business handles drafting, ugly spreadsheets, connectors to Google and Microsoft drives, and quick visual mockups under one roof.
 
-If you are a solo owner, start with a single $20 USD individual plan (ChatGPT Plus or Claude Pro) for 30 days, and turn off model-training sharing in your privacy settings on day one. The moment a second person joins the workflow, move to a business workspace so you own the account and the data stays under your roof.
+If you are a solo owner, start with a single individual plan at about $20 USD a month (ChatGPT Plus at $20 monthly, or Claude Pro at $20 monthly / $17 billed annually) for 30 days, and turn off model-training sharing in your privacy settings on day one. The moment a second person joins the workflow, move to a business workspace so you own the account and the data stays under your roof.
 
 ## Category 2: Meeting notes and call summaries (only if your calendar is full)
 
@@ -104,7 +104,7 @@ One practical etiquette rule for Canadian businesses: tell people at the start o
 
 Small business owners love the fantasy of an AI that magically files their GST while they sleep. Reality is quieter, less dramatic, and far less likely to summon an uninvited audit letter from the CRA.
 
-In Canada, **QuickBooks Online** bundles its AI tools under Intuit Intelligence across paid plans (EasyStart lists at $30 CAD a month in Canada before introductory discounts, with Essentials at $70 CAD and Plus at $110 CAD). It helps with expense categorization, invoice reminders, and basic account questions. If you already run QuickBooks or Xero, turn on receipt capture and bank-feed rules before shopping for a separate AI finance app.
+In Canada, **QuickBooks Online** bundles its AI tools under Intuit Intelligence across paid plans (EasyStart lists at $30 CAD a month in Canada before introductory discounts, and Plus lists at $110 CAD; check the current plan names on the QuickBooks Canada pricing page before you buy, because the public lineup can change). It helps with expense categorization, invoice reminders, and basic account questions. If you already run QuickBooks or Xero, turn on receipt capture and bank-feed rules before shopping for a separate AI finance app.
 
 Where AI genuinely shines in small-business admin is **receipt and job-note intake**: snapping a photo of a crumpled Home Depot receipt in the truck, letting an automation pull the vendor, date, GST, and job name, and filing it into the right folder or spreadsheet automatically. That is the exact workflow we built for [Evolve Eco Blasting](../../work/evolve/), an Edmonton crew with no office staff, running on the spreadsheet and drive they already owned.
 
@@ -116,8 +116,8 @@ Once your team is using a core assistant every week, you will notice the next bo
 
 Two tools lead this category for small businesses:
 
-- **Zapier**: The easiest place to start if nobody on your team likes looking at flowcharts. The $0 starter tier gives you 100 tasks a month for simple two-step connections. Zapier Professional starts at $19.99 USD a month billed annually ($29.99 monthly) for 750 tasks, or $49 USD annually for 2,000 tasks. It connects to almost every small-business app on earth, including QuickBooks Online, Gmail, HubSpot, and Slack.
-- **Make (formerly Integromat)**: Visual, flexible, and much cheaper once your volume climbs. The $0 starter tier includes 1,000 credits a month. Make Core starts around $9 to $12 USD a month billed annually (depending on region) for 10,000 credits, with Pro at $16 to $21 USD annually. Make takes an extra hour to learn, and then saves you a pile of money if you run multi-step workflows.
+- **Zapier**: The easiest place to start if nobody on your team likes looking at flowcharts. The $0 starter tier gives you 100 tasks a month for simple two-step connections. Zapier Professional starts at $19.99 USD a month billed annually ($29.99 monthly) for 750 tasks. The 2,000-task tier sits on the Team plan, from $69 USD a month billed annually. It connects to almost every small-business app on earth, including QuickBooks Online, Gmail, HubSpot, and Slack.
+- **Make (formerly Integromat)**: Visual, flexible, and much cheaper once your volume climbs. The $0 starter tier includes 1,000 credits a month. Make Core lists at $12 USD a month billed annually for 10,000 credits, with Pro at $21 USD a month billed annually. Make takes an extra hour to learn, and then saves you a pile of money if you run multi-step workflows.
 
 Do not wire up ten automations on your first weekend. Pick one repetitive, low-risk job, like turning a website enquiry into a tidy row in your tracker plus a draft reply sitting in your inbox for human approval. Our step-by-step walkthrough of that 30-day pilot lives in [how to automate your business with AI](../how-to-implement-ai-in-your-business-edmonton/).
 
@@ -176,3 +176,7 @@ If you want a straight answer on which tools fit your crew, which old subscripti
 7. Microsoft, *Microsoft 365 Copilot Business plans and pricing* (checked December 2026): [microsoft.com](https://www.microsoft.com/en-us/microsoft-365/copilot/business)
 8. Zapier, *Plans and pricing* (checked December 2026): [zapier.com/pricing](https://zapier.com/pricing)
 9. Make, *Plans and pricing* (checked December 2026): [make.com/en/pricing](https://www.make.com/en/pricing)
+10. Otter.ai, *Plans and pricing* (checked December 2026): [otter.ai/pricing](https://otter.ai/pricing)
+11. Fathom, *Plans and pricing* (checked December 2026): [fathom.ai/pricing](https://www.fathom.ai/pricing)
+12. QuickBooks Canada, *Plans and pricing* (checked December 2026): [quickbooks.intuit.com/ca/pricing](https://quickbooks.intuit.com/ca/pricing/)
+13. Perplexity, *Pro plans and pricing* (checked December 2026): [perplexity.ai/pro](https://www.perplexity.ai/pro)
