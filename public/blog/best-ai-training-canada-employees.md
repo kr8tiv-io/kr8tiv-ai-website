@@ -25,7 +25,7 @@ We already covered *why* employee AI training matters in [our earlier Canadian g
 
 According to [KPMG Canada's Generative AI Adoption Index](https://assets.kpmg.com/content/dam/kpmgsites/ca/pdf/services/digital/ca-generative-ai-adoption-index-report-en.pdf.coredownload.inline.pdf), 82 percent of Canadian employees want employer-provided AI training, yet fewer than half feel they get enough of it. Even more telling: [BCG's AI at Work research](https://www.bcg.com/publications/2025/ai-at-work-momentum-builds-but-gaps-remain) found that regular frontline AI use jumps sharply only when employees receive at least five hours of training combined with live, in-person coaching.
 
-Watching a forty-minute slideshow about "the history of neural networks" does not teach an estimator how to turn site notes into a quote, or teach an office manager what never to paste under PIPEDA or Alberta PIPA. People learn AI the exact same way they learn a new piece of shop equipment: by putting their own hands on it with somebody nearby to catch mistakes.
+Watching a forty-minute slideshow that starts with Alan Turing in 1950 while half the room mentally plans supper does not teach an estimator how to turn messy site notes into a clean quote, or teach an office manager what never to paste under PIPEDA or Alberta PIPA. People learn AI the exact same way they learn a new piece of shop equipment: by putting their own hands on it with somebody nearby to catch mistakes and crack a joke when the bot hallucinates.
 
 ## The four types of employee AI training in Canada compared
 
@@ -44,7 +44,7 @@ Let us look closely at each option so you can see where your money goes.
 
 In mid-December 2026, the federal government rolled out **AI for All: Essentials for Canadians**, a six-chapter online literacy course funded under Ottawa's $13-million National AI Literacy Initiative and developed by Edmonton's **Alberta Machine Intelligence Institute (Amii)**. It is open to every Canadian in English and French, covers fundamentals, privacy, bias, and workplace uses, and awards a digital completion badge ([BetaKit, December 14, 2026](https://betakit.com/canada-rolling-out-free-online-ai-literacy-training/)).
 
-It is a genuinely useful public resource. It also comes with a very Canadian quirk: [CBC News](https://www.cbc.ca/news/business/government-ai-course-9.7470896) pointed out on December 22, 2026, that the course is almost entirely text, roughly the length of *The Great Gatsby*. If your crew loves reading long web pages on a Friday afternoon, they will breeze through it. If your crew spends all day on tools, trucks, or phones, expecting them to read a novel about AI after hours is optimistic.
+It is a genuinely useful public resource. It also comes with a very Canadian quirk: [CBC News](https://www.cbc.ca/news/business/government-ai-course-9.7470896) pointed out on December 22, 2026, that the course is almost entirely text, roughly the length of *The Great Gatsby*. If your crew loves reading long web pages on a Friday afternoon, they will breeze right through it. If your crew spends all day on tools, trucks, or phones, expecting them to curl up with a novel about artificial intelligence after a ten-hour shift is a bold social experiment.
 
 **How to use self-paced courses well:** Treat *AI for All*, LinkedIn Learning, or Coursera as a shared baseline vocabulary, not the entire training plan. Give staff paid work time to finish one module a week, then talk about it for fifteen minutes as a group.
 
@@ -66,7 +66,7 @@ Two big advantages here:
 1. **Grant eligibility is usually straightforward.** Because polytechnics and universities are established third-party training institutions, provincial grant reviewers already recognize them.
 2. **Individual champions get real depth.** Sending your operations manager or marketing lead to a multi-week applied certificate is a smart way to grow an internal AI champion.
 
-The drawback is speed and specificity. A polytechnic class has to serve twenty people from twenty different industries in one room. Your employee still has to translate those lessons back to your own quoting sheet, CRM, and customers.
+The drawback is speed and specificity. A polytechnic class has to serve twenty people from twenty different industries in one room. Your employee still has to translate those lessons back to your own quoting sheet, CRM, and customers, which only happens if you give them breathing room to apply it instead of burying them in emails the second they walk back into the office.
 
 ## Option 4: Live, custom hands-on workplace workshops
 
@@ -74,7 +74,7 @@ This is where most small and mid-sized Canadian businesses see the fastest retur
 
 Instead of teaching twenty strangers abstract theory, a good workplace trainer sits down with your actual team (in person or live online), uses the exact tools your company approved, and works directly on your own tasks: customer emails, quotes, inspection reports, scheduling notes, job postings, and SOPs.
 
-Good custom training also solves the silent blocker nobody talks about: **fear**. When staff think AI is being brought in to replace them, they either resist it or hide their own use. When a trainer shows a skeptical crew member how to stop spending two hours every Friday retyping site notes, and makes the room laugh while doing it, adoption happens organically.
+Good custom training also solves the silent blocker nobody puts on the agenda: **fear**. Nobody wants to look clueless in front of their coworkers, and nobody wants to train the machine they secretly suspect is gunning for their desk. Show a skeptical dispatcher how to stop spending two hours every Friday retyping site notes, get the room laughing while doing it, and suddenly the person who had their arms crossed ten minutes ago is asking what else it can handle.
 
 ### Seven questions to vet any corporate AI trainer in Canada
 
@@ -95,11 +95,11 @@ Many provinces replaced or renamed their old Canada Job Grant streams over the p
 | Province / Program | Reimbursement rate | Maximum per trainee / employer | Key rule you cannot miss |
 | --- | --- | --- | --- |
 | **Alberta: Canada-Alberta Productivity Grant (CAPG)** | 75% of eligible costs (employer pays 25%) | Up to $5,000 per trainee; $100,000 per employer per fiscal year | Apply at least 30 days ahead; status must read *Application Received* (after trainee email consent) before training starts. Since Oct 8, 2026, active business owners and employed family members are also eligible ([Alberta.ca](https://www.alberta.ca/canada-alberta-productivity-grant)). |
-| **British Columbia: B.C. Employer Training Grant (ETG)** | Up to 80% of eligible costs | Up to $10,000 per employee; $300,000 per employer per fiscal year | Open for 2026/27 fiscal year; covers classroom, online, and third-party skills training ([WorkBC](https://www.workbc.ca/find-loans-and-grants/industry-and-employers/bc-employer-training-grant)). |
-| **Ontario: Ontario Job Grant** | 50% (100+ staff) to 83% (under 100 staff) | Up to $10,000 per trainee | Renamed and redesigned from the Canada-Ontario Job Grant in May 2026; third-party training must be approved before start. |
+| **British Columbia: B.C. Employer Training Grant (ETG)** | Up to 80% of eligible costs | Up to $10,000 per employee; $300,000 per employer per fiscal year | Open for 2026/27 fiscal year; covers classroom, online, and third-party skills training ([WorkBC](https://www.workbc.ca/employers-industry/funding-programs/bc-employer-training-grant)). |
+| **Ontario: Ontario Job Grant** | 50% (100+ staff) to 83% (under 100 staff) | Up to $10,000 per trainee | Renamed and redesigned from the Canada-Ontario Job Grant in May 2026; third-party training must be approved before start ([Ontario.ca](https://www.ontario.ca/page/ontario-job-grant)). |
 | **Federal: Canada Training Credit** | Personal tax credit | $250/year accumulation, up to $5,000 lifetime | For individual Canadian workers aged 26 to 65 taking eligible courses at Canadian educational institutions ([CRA](https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-training-credit.html)). |
 
-**One important heads-up on Scale AI:** If you read an older 2025 blog post recommending Scale AI's workforce training funding, note that Scale AI paused new applications for its Training Program on October 23, 2026. Check their site before building a budget around it.
+**One important heads-up on Scale AI:** If you read an older 2025 blog post recommending Scale AI's workforce training subsidies, note that in its 2026-2027 plan Scale AI shifted focus to completing already-approved training initiatives rather than funding brand-new general intakes. Check [scaleai.ca](https://www.scaleai.ca/) before building a budget around it.
 
 **The golden grant rule across every province:** Never pay for or start the course before your grant application is submitted and in the required status. Retroactive applications are almost universally declined.
 
@@ -150,6 +150,7 @@ If you are not sure where to start, [tell us what your team does every week](htt
 3. CBC News, *Ottawa's AI course for average Canadians is the length of The Great Gatsby* (December 22, 2026): [cbc.ca](https://www.cbc.ca/news/business/government-ai-course-9.7470896)
 4. Alberta Machine Intelligence Institute (Amii), *AI Courses and Training*: [amii.ca](https://www.amii.ca/courses-literacy/training)
 5. Government of Alberta, *Canada-Alberta Productivity Grant (CAPG)* (updated October 8, 2026): [alberta.ca](https://www.alberta.ca/canada-alberta-productivity-grant)
-6. WorkBC, *B.C. Employer Training Grant*: [workbc.ca](https://www.workbc.ca/find-loans-and-grants/industry-and-employers/bc-employer-training-grant)
-7. Canada Revenue Agency, *Canada Training Credit*: [canada.ca](https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-training-credit.html)
-8. Boston Consulting Group (BCG), *AI at Work 2025: Momentum Builds, But Gaps Remain*: [bcg.com](https://www.bcg.com/publications/2025/ai-at-work-momentum-builds-but-gaps-remain)
+6. WorkBC, *B.C. Employer Training Grant*: [workbc.ca](https://www.workbc.ca/employers-industry/funding-programs/bc-employer-training-grant)
+7. Government of Ontario, *Ontario Job Grant*: [ontario.ca](https://www.ontario.ca/page/ontario-job-grant)
+8. Canada Revenue Agency, *Canada Training Credit*: [canada.ca](https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-training-credit.html)
+9. Boston Consulting Group (BCG), *AI at Work 2025: Momentum Builds, But Gaps Remain*: [bcg.com](https://www.bcg.com/publications/2025/ai-at-work-momentum-builds-but-gaps-remain)

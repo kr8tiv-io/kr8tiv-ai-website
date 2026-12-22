@@ -48,7 +48,7 @@ faqs:
   a: "No. Tools like QuickBooks Online now include built-in AI expense categorization and chat summaries, which speed up the sorting, but Canadian GST, payroll, and year-end compliance still belong to a real bookkeeper or accountant."
 ---
 
-Every week, somebody sends me a list of "47 AI tools every small business must use right now." Half of them are the exact same chatbot wearing a different hat. A quarter of them will not exist by next stampede season. And the remaining quarter all want $39 USD a month on your company Visa, billed forever, because you forgot which email address you used to sign up.
+Every week, somebody sends me a list of "47 AI tools every small business must use right now." Half of them are the exact same chatbot wearing a different hat. A quarter of them will not exist by next Stampede season. And the remaining quarter all want $39 USD a month on your company Visa, billed forever, because you forgot which email address you used to sign up.
 
 If you run a small business in Canada, you do not need a shelf full of shiny software. You need a tiny, dependable toolkit that gives you back your Tuesday nights.
 
@@ -81,10 +81,10 @@ All prices below are USD list prices before tax, checked in December 2026. Canad
 
 ### How to pick between them without overthinking it
 
-- **If your company already lives in Google Workspace**, stop shopping and open what you own. Google rolled Gemini into Workspace Business Starter ($7 USD annual) and Business Standard ($14 USD annual, with Gemini in Docs, Gmail, Drive, and Meet). For a five-person crew, $70 USD a month covers email, cloud storage, video calls, and AI in one bill.
-- **If your company lives in Microsoft 365**, Microsoft 365 Copilot Business is the neatest fit because it sits right inside Outlook, Teams, Word, and Excel. Just read the fine print: the $21 USD annual price (or $18 USD promotional first-year rate running through December 31, 2026) is an add-on on top of your existing Microsoft 365 Business license, or you can buy the combined Business Standard with Copilot bundle at $23.50 USD per user annually.
-- **If you want the cleanest writing and document work**, Claude Team is hard to beat. When you hand it a messy site-visit transcript or a five-page supplier quote and ask for a plain-English customer summary, it stays closer to a human voice than almost anything else on the market.
-- **If you want a Swiss Army knife**, ChatGPT Business handles text, messy spreadsheets, connectors to Google and Microsoft drives, and quick visual mockups in one place.
+- **Already living in Google Workspace?** Stop shopping and open what you already own. Google rolled Gemini into Workspace Business Starter ($7 USD annual) and Business Standard ($14 USD annual, with Gemini built into Docs, Gmail, Drive, and Meet). For a five-person crew, $70 USD a month covers email, cloud storage, video calls, and AI on one tidy invoice.
+- **Running the office on Microsoft 365?** Microsoft 365 Copilot Business is the neatest fit because it sits right inside Outlook, Teams, Word, and Excel without forcing your staff to learn another tab. Just read the fine print: the $21 USD annual price (or $18 USD promotional first-year rate running through December 31, 2026) is an add-on on top of an eligible Microsoft 365 Business license, or you can pick up the combined Business Standard with Copilot bundle at $23.50 USD per user annually.
+- **Want writing that actually sounds like a human wrote it?** Claude Team is hard to beat. Hand it a chaotic site-visit transcript or a five-page supplier quote and ask for a plain-English customer summary, and it skips the stiff corporate buzzwords that make readers roll their eyes.
+- **Need an all-purpose Swiss Army knife?** ChatGPT Business handles drafting, ugly spreadsheets, connectors to Google and Microsoft drives, and quick visual mockups under one roof.
 
 If you are a solo owner, start with a single $20 USD individual plan (ChatGPT Plus or Claude Pro) for 30 days, and turn off model-training sharing in your privacy settings on day one. The moment a second person joins the workflow, move to a business workspace so you own the account and the data stays under your roof.
 
@@ -98,13 +98,13 @@ If you spend half your week on discovery calls, client check-ins, or supplier ne
 | **Otter.ai** | Basic: $0 (300 min/month, 30-min cap per call) | Pro: $8.33 annual / $16.99 monthly | Business: $19.99 annual / $30 monthly | Live transcription, imported audio files, and mobile recording |
 | **Built-in Meet / Teams** | Included in paid Workspace Standard or Copilot plans | Included | Included | Zero awkward third-party bot joining your client's call |
 
-One practical etiquette rule for Canadian businesses: tell people at the start of the call that the meeting is being recorded for notes, and ask if anyone prefers it turned off. A mystery robot named "Dave's Notetaker" silently joining a sensitive pricing call is a fast way to make a new client clam up.
+One practical etiquette rule for Canadian businesses: tell people at the start of the call that the meeting is being recorded for notes, and ask if anyone prefers it turned off. A mystery robot named "Dave's Notetaker" silently parachuting into a sensitive pricing call is a fast way to make a new client clam up and start speaking exclusively in legal disclaimers.
 
 ## Category 3: Bookkeeping and admin (use what you already pay for)
 
-Small business owners love the fantasy of an AI that magically does their taxes while they sleep. Reality is quieter and much safer.
+Small business owners love the fantasy of an AI that magically files their GST while they sleep. Reality is quieter, less dramatic, and far less likely to summon an uninvited audit letter from the CRA.
 
-As of December 2026, **QuickBooks Online** bundles its AI features under Intuit Intelligence across paid plans (Simple Start lists at $38 a month before introductory discounts). It helps with expense categorization, invoice reminders, and basic account questions. If you already run QuickBooks or Xero, turn on receipt capture and bank-feed rules before shopping for a separate AI finance app.
+In Canada, **QuickBooks Online** bundles its AI tools under Intuit Intelligence across paid plans (EasyStart lists at $30 CAD a month in Canada before introductory discounts, with Essentials at $70 CAD and Plus at $110 CAD). It helps with expense categorization, invoice reminders, and basic account questions. If you already run QuickBooks or Xero, turn on receipt capture and bank-feed rules before shopping for a separate AI finance app.
 
 Where AI genuinely shines in small-business admin is **receipt and job-note intake**: snapping a photo of a crumpled Home Depot receipt in the truck, letting an automation pull the vendor, date, GST, and job name, and filing it into the right folder or spreadsheet automatically. That is the exact workflow we built for [Evolve Eco Blasting](../../work/evolve/), an Edmonton crew with no office staff, running on the spreadsheet and drive they already owned.
 
@@ -112,7 +112,7 @@ A human bookkeeper still reconciles the books, checks GST, and files with the CR
 
 ## Category 4: Workflow automation (the glue between your apps)
 
-Once your team is using a core assistant every week, you will notice the next bottleneck: humans acting as copy-and-paste cables between apps. A lead fills out your website form, someone copies it into a spreadsheet, then copies it into an email, then forgets to follow up on Thursday.
+Once your team is using a core assistant every week, you will notice the next bottleneck: humans acting as copy-and-paste cables between apps. A lead fills out your website form on Friday afternoon, somebody copies it into a spreadsheet, somebody else copies it into an email, and by Monday morning the lead has already hired your competitor.
 
 Two tools lead this category for small businesses:
 
@@ -126,7 +126,7 @@ Do not wire up ten automations on your first weekend. Pick one repetitive, low-r
 Two small, sharp tools earn a spot for owners who hate typing:
 
 - **Perplexity Pro** ($20 USD a month, or $200 a year): When you need to check a Canadian regulation, compare supplier specs, or research a competitor and you want clickable links attached to every claim, Perplexity beats a standard chatbot. Still click the links. Never quote a summary without checking the source page.
-- **Built-in phone dictation plus your core assistant**: If you work in trades, field service, or retail, you do not need a fancy $40 writing app. Talk into your phone's voice recorder for two minutes after a site visit, drop the transcript into Claude or ChatGPT, and ask it to format a clean scope of work in your company's template.
+- **Built-in phone dictation plus your core assistant**: If you work in trades, field service, or retail, you do not need a fancy $40 writing app or frostbitten thumbs from typing quotes in the truck cab at 6:30 p.m. Talk into your phone's voice recorder for two minutes after a site visit, drop the transcript into Claude or ChatGPT, and ask it to format a clean scope of work in your company's template.
 
 ## What to skip (the subscriptions that eat budgets alive)
 
@@ -138,7 +138,7 @@ Half of saving money on AI is knowing what to leave on the shelf:
 
 ## The Canadian privacy rule most "best AI tools" lists forget
 
-Almost every list of AI tools online is written for American startups that move fast and apologize later. Canadian small businesses play by different rules.
+Almost every "best AI tools" list online is written by a 24-year-old in San Francisco whose entire compliance plan is hoping nobody notices. Canadian small businesses play by different rules.
 
 Private-sector businesses in Canada fall under the federal **Personal Information Protection and Electronic Documents Act (PIPEDA)** or substantially similar provincial laws, such as Alberta's **Personal Information Protection Act (PIPA)**, B.C.'s PIPA, or Quebec's Law 25. Canada's federal, provincial, and territorial privacy regulators published joint [principles for responsible, trustworthy, and privacy-protective generative AI](https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai), which boil down to common sense: know your legal authority, collect only what you need, and keep personal information out of public training pools.
 
@@ -167,7 +167,7 @@ If you want a straight answer on which tools fit your crew, which old subscripti
 
 ## Sources
 
-1. Statistics Canada, *Analysis on expected use of artificial intelligence by businesses in Canada, second quarter of 2026* (June 2026): [statcan.gc.ca](https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm)
+1. Statistics Canada, *Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026* (June 2026): [statcan.gc.ca](https://www150.statcan.gc.ca/n1/en/catalogue/11-621-M2026010)
 2. Office of the Privacy Commissioner of Canada, *Principles for responsible, trustworthy and privacy-protective generative AI technologies*: [priv.gc.ca](https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai)
 3. Office of the Information and Privacy Commissioner of Alberta, *Personal Information Protection Act (PIPA)*: [oipc.ab.ca](https://oipc.ab.ca/legislation/pipa/)
 4. OpenAI, *ChatGPT pricing and business plans* (checked December 2026): [openai.com/chatgpt/pricing](https://openai.com/chatgpt/pricing/)
