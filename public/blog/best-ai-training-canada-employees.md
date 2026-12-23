@@ -19,7 +19,7 @@ There is a very specific look a team gives you when you announce a mandatory "AI
 
 If you are trying to figure out the best AI training in Canada for employees, the hard part is no longer finding a course. In late 2026, Canada is swimming in them. The hard part is telling the difference between a program that changes how your crew works on Monday and a glossy webinar that quietly drains your training budget.
 
-We already covered *why* employee AI training matters in [our earlier Canadian guide](https://kr8tiv.ai/ai-training-for-employees-canada/), and the Alberta adoption numbers in [AI adoption in Alberta](https://kr8tiv.ai/ai-ready-workforce-alberta/). This guide is the buyer's comparison: the four types of AI training available across Canada right now, what they actually cost, which provincial grants still pay for them in December 2026, and how to pick the right fit without putting your team to sleep.
+We already covered *why* employee AI training matters in [our earlier Canadian guide](https://kr8tiv.ai/blog/ai-training-for-employees-canada/), and the Alberta adoption numbers in [AI adoption in Alberta](https://kr8tiv.ai/blog/ai-ready-workforce-alberta/). This guide is the buyer's comparison: the four types of AI training available across Canada right now, what they actually cost, which provincial grants still pay for them in December 2026, and how to pick the right fit without putting your team to sleep.
 
 ## Why most workplace AI training misses the mark
 
@@ -105,7 +105,7 @@ Many provinces replaced or renamed their old Canada Job Grant streams over the p
 
 ## How to pick the right training plan by company size
 
-- **1 to 5 people:** Start with one shared paid business AI workspace (covered in [the best AI tools for small business](https://kr8tiv.ai/best-ai-tools-small-business/)), have everyone complete two modules of *AI for All* for common vocabulary, and book one focused half-day or full-day hands-on session on your actual quotes, emails, and admin work.
+- **1 to 5 people:** Start with one shared paid business AI workspace (covered in [the best AI tools for small business](https://kr8tiv.ai/blog/best-ai-tools-small-business/)), have everyone complete two modules of *AI for All* for common vocabulary, and book one focused half-day or full-day hands-on session on your actual quotes, emails, and admin work.
 - **6 to 25 people:** Run a company-wide live seminar to set the rules, remove the fear, and align everyone on privacy, then split into two role-based hands-on workshops (for example: field/operations vs. office/sales). Build a shared company playbook so new hires learn the same habits.
 - **25+ people:** Combine a formal corporate training system (role-based tracks, written AI governance, and internal champions) with targeted polytechnic or institute credentials for technical leads, and file your provincial employer training grant 30 to 60 days ahead of rollout.
 

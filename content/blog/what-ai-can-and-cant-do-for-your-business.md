@@ -5,7 +5,7 @@ seo_title: "What AI Can and Cannot Do for Edmonton Shops | KR8TIV AI"
 meta_description: "What AI can really do for an Edmonton small business, what it cannot, and why companies that replace people with AI keep walking it back."
 excerpt: "AI is a power tool, not a new hire. What it does well for Edmonton trades, shops and offices, where it falls on its face, and why firing people for a chatbot keeps backfiring."
 publish_date: '2026-11-23'
-updated: '2026-11-23'
+updated: '2026-12-23'
 draft: false
 author: Matt Haynes
 category: Field notes
@@ -175,6 +175,8 @@ Want the step-by-step version? [How to implement AI in your Edmonton business](.
 | Chasing an unpaid invoice | Flag it and draft the reminder | Decide when to call |
 
 If the task is repeatable and a mistake is cheap to catch, let AI take it. If a mistake costs money, safety or trust, AI prepares and a person decides.
+
+If the list is receipts, quote follow-ups, and invoice chasing, the next decision is whether to hire an admin or automate the typing. [Hire an admin or automate in Alberta](../../blog/hire-admin-or-automate-alberta/) prices the person first, then splits the work.
 
 ## Frequently asked questions
 

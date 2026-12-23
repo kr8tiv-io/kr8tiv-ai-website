@@ -3,7 +3,7 @@
 This is a plain-text version of https://kr8tiv.ai/blog/how-to-implement-ai-in-your-business-edmonton/. The HTML page is the source of truth.
 
 - Author: Matt Haynes, founder of KR8TIV AI (Edmonton, Alberta)
-- Published: December 14, 2026. Updated: December 14, 2026.
+- Published: December 14, 2026. Updated: December 23, 2026.
 - Blog: https://kr8tiv.ai/blog/
 
 Start with the work that makes your best people sigh. Here is how to automate it with AI, what must keep a human in charge, and how to prove it worked in 30 days.
@@ -220,6 +220,8 @@ The last row matters. If a task took 20 minutes and now takes 5 to draft plus 8 
 
 A few local notes. Our busy and quiet seasons swing hard, so run your pilot in a normal stretch, not the week of the first snowfall or the long weekend before Christmas. Many Edmonton businesses are small crews with one person wearing five hats, so keep the first project small enough to be done between jobs. And if customers are in Alberta, personal information rules apply to you, so build the privacy habit from day one. If you want to see what a small Edmonton crew with no office staff looks like with its systems in place, our [Evolve Eco Blasting case study](https://kr8tiv.ai/work/evolve/) is the real-world version.
 
+If that first project is receipts, quotes, and invoices, price the hire before you post the job. [Should you hire an admin assistant or automate in Alberta](https://kr8tiv.ai/blog/hire-admin-or-automate-alberta/) walks through Edmonton wages, CPP, EI, and the jobs software can take.
+
 And when a customer asks a chatbot who to call in Edmonton, you want your name in the answer. That part is in [how to get your business seen in AI search](https://kr8tiv.ai/blog/get-found-in-ai-search-canada/).
 
 ## Frequently asked questions
@@ -274,6 +276,6 @@ Not by default. Keep names, phone numbers, addresses, and payment details out of
 
 ## Want a second pair of eyes?
 
-If you would like someone to look at your setup, KR8TIV AI does reviews. We look at how your work moves today, point out what is safe to automate first, and tell you what to leave alone. That starts with an [AI audit](https://kr8tiv.ai/services/ai-audit/).
+If you would like someone to look at your setup, KR8TIV AI does reviews. We look at how your work moves today, point out what is safe to automate first, and tell you what to leave alone. That starts with an [AI audit](https://kr8tiv.ai/services/ai-audit/). Once the pilot shows a saving, [what AI automation costs a small business in Canada](https://kr8tiv.ai/blog/ai-automation-cost-small-business-canada/) puts tool prices, setup, and upkeep on one page.
 
 If you would rather have your people learn it properly, we also teach it. Hands-on [AI training](https://kr8tiv.ai/services/ai-training/) for your team, in plain words, on your own work. See the [training options](https://kr8tiv.ai/services/ai-training/), or [tell us what your team is working on](https://kr8tiv.ai/start/).

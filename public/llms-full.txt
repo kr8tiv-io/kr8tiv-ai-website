@@ -52,6 +52,8 @@ Evolve is a business app kr8tiv AI built for Evolve Eco Blasting, and the proof 
 ## Field Notes (blog)
 
 - Index: https://kr8tiv.ai/blog/ (plain text: https://kr8tiv.ai/blog.md)
+- [What AI Automation Costs a Small Business in Canada (2026 Prices, in Dollars)](https://kr8tiv.ai/blog/ai-automation-cost-small-business-canada/): What AI automation costs a Canadian small business in 2026: tools, setup, upkeep, and a dollar payback worksheet. From KR8TIV AI. Plain text: https://kr8tiv.ai/blog/ai-automation-cost-small-business-canada.md
+- [Should You Hire an Admin Assistant or Automate? The Alberta Cost Math](https://kr8tiv.ai/blog/hire-admin-or-automate-alberta/): Hire an admin assistant or automate in Alberta? Edmonton wages, CPP, EI, vacation pay, virtual assistants, and the jobs AI can take. Plain text: https://kr8tiv.ai/blog/hire-admin-or-automate-alberta.md
 - [The Best AI Tools for Small Business (And the Subscriptions You Can Cancel Today)](https://kr8tiv.ai/blog/best-ai-tools-small-business/): A plain-language guide to the best AI tools for small business: assistants, meetings, bookkeeping, automation, prices, and Canadian privacy notes. Plain text: https://kr8tiv.ai/blog/best-ai-tools-small-business.md
 - [The Best AI Training in Canada for Employees: How to Compare Programs, Prices, and Grants](https://kr8tiv.ai/blog/best-ai-training-canada-employees/): Compare the best AI training options in Canada for employees: federal courses, universities, national AI institutes, workshops, prices, and 2026 grants. Plain text: https://kr8tiv.ai/blog/best-ai-training-canada-employees.md
 - [Your Best Employee Is Doing Robot Work: How to Automate Your Business With AI](https://kr8tiv.ai/blog/how-to-implement-ai-in-your-business-edmonton/): A plain-language Edmonton guide to automating your business with AI: what to automate first, what a person must always check, and a 30-day pilot. Plain text: https://kr8tiv.ai/blog/how-to-implement-ai-in-your-business-edmonton.md
@@ -79,6 +81,46 @@ Evolve is a business app kr8tiv AI built for Evolve Eco Blasting, and the proof 
 ## Field Notes in detail
 
 Summaries and answers from each published article. The article pages are the source of truth.
+
+### What AI Automation Costs a Small Business in Canada (2026 Prices, in Dollars)
+
+URL: https://kr8tiv.ai/blog/ai-automation-cost-small-business-canada/
+Plain text: https://kr8tiv.ai/blog/ai-automation-cost-small-business-canada.md
+Author: Matt Haynes. Published December 23, 2026.
+
+Short answer:
+- The real bill has three layers: tool subscriptions, one-time setup, and upkeep. A single monthly number on a quote is not the cost.
+- As of December 23, 2026, Zapier Professional starts at $19.99 USD a month billed annually, about $28.68 CAD at the Bank of Canada rate of 1.4347 on December 22. Make Core lists at $12 a month on annual billing. Make's page shows a dollar sign without naming the currency.
+- At KR8TIV AI a single automation starts from $250 CAD. The AI Ops Audit is $495, credited toward builds of $1,000 or more. Bigger builds are quoted at a fixed price after the audit.
+- Payback is hours saved per month times the loaded hourly cost of the person doing the work, minus monthly running cost, compared with setup. If the process changes every week, automation usually costs more than it saves.
+
+Questions answered:
+- How much does AI automation cost a small business in Canada? There is no single price. Tool subscriptions can start at a few dollars a month or climb as volume grows. Setup is either your own hours or a build fee. At KR8TIV AI a single automation starts from $250 CAD, and the AI Ops Audit that scopes bigger work is $495. Upkeep is the third layer: logins expire, apps change, and someone has to own the workflow.
+- Is Zapier or Make cheaper for a Canadian small business? Make's listed Core price is lower on the public page: $12 a month with annual billing selected, versus Zapier Professional from $19.99 USD a month billed annually. Convert Zapier at the current exchange rate, add any card foreign exchange fee, and watch the meter. Zapier bills tasks. Make bills credits, and each module action counts as one credit. Volume decides the real winner.
+- Should I pay for an audit before I automate? If you already know the one repetitive job and you can write the steps, you can start smaller. If you are staring at a pile of tools and a pile of quotes, the $495 AI Ops Audit is the week that maps where the hours go. You keep the written plan whoever builds it. It is credited toward builds of $1,000 or more.
+- What does upkeep cost after the automation is built? At minimum, someone on your team has to own the logins, watch failed runs, and fix the workflow when an app changes. KR8TIV's managed option is the AI Support Plan, from $750 a month, for monitoring, fixes, tool updates, and small changes. Month to month. You keep the source.
+- How do I know if an automation will pay for itself? Count hours saved per month. Multiply by the loaded hourly cost of the person doing the work. Subtract the monthly running cost. Compare that monthly net with the setup cost. Use your own hours. A worked example in this article is labelled as a hypothetical, not a client result.
+- Does KR8TIV replace the tools I already pay for? Usually no. The Evolve Eco Blasting build ran on the spreadsheet and drive they already had. Tools replaced: none. If a subscription is unused, cancel it. If it already holds the work, wire into it.
+
+### Should You Hire an Admin Assistant or Automate? The Alberta Cost Math
+
+URL: https://kr8tiv.ai/blog/hire-admin-or-automate-alberta/
+Plain text: https://kr8tiv.ai/blog/hire-admin-or-automate-alberta.md
+Author: Matt Haynes. Published December 23, 2026.
+
+Short answer:
+- A full-time administrative assistant at the Edmonton median of $29.00 an hour costs about $65,077 a year in wages plus employer CPP and EI, about $31.29 per paid hour, before benefits, WCB, recruiting, or equipment.
+- Half-time at the same wage is about $32,435 a year on the same basis. These are estimates from published 2026 rates, not a quote for any specific hire.
+- A dedicated Canadian virtual assistant is a contractor, not an employee. One published example lists $33 to $35 CAD an hour with a 20 hour monthly minimum.
+- Hire a person when the work is phones, scheduling chaos, and customer relationships. Automate the typing around them: receipts, quote follow-ups, invoice reminders, and the morning summary.
+
+Questions answered:
+- How much does an administrative assistant cost in Edmonton? Job Bank lists the Edmonton Region median at $29.00 an hour, with a low of $20.00 and a high of $37.50, wages updated November 18, 2026. Full-time at that median is $60,320 in gross wages. Add 2026 employer CPP of about $3,380.79 and employer EI of about $1,376.50 and you are near $65,077 a year, about $31.29 per paid hour, before benefits, WCB, recruiting, training, equipment, or payroll software. Treat that as an estimate, not a quote.
+- Is a virtual assistant cheaper than an employee? Sometimes on the hourly rate, not always on the monthly bill. A contractor invoice does not carry employer CPP or EI the way payroll does, but you still pay for the hours, and a dedicated Canadian virtual assistant in one published October 2026 example starts at $33 to $35 CAD an hour with a 20 hour monthly minimum. Compare the hours you actually need, not the sticker on a job ad.
+- Can AI replace an office admin? No. Software can draft, sort, file, and remind. A person still has to handle upset customers, judgment calls, anything that moves money, and anything that needs a signature. CFIB's November 2026 survey found that 72 percent of businesses adopting or exploring AI reported no workforce changes in the past 12 months, and 2 percent eliminated positions.
+- What admin tasks should a small business automate first? Start with work that uses the same steps every time and is cheap to catch if it goes wrong: filing a photographed receipt, chasing a quote that went quiet, reminding on an unpaid invoice, and sending a morning summary. Keep a person on the send button for anything that quotes a price or moves money.
+- Can I throw out paper receipts after photographing them? Only if the image meets the CRA rules. Paper records must stay in paper unless they are saved in an acceptable electronic image format. Images must be accurate reproductions, imaged records must follow CAN/CGSB 72.34, and you still keep backups. If the imaging does not meet that standard, keep the originals.
+- What does KR8TIV charge to build an automation? A single automation starts from $250 CAD. Bigger builds are scoped in the $495 AI Ops Audit and quoted at a fixed price. The audit is credited toward builds of $1,000 or more, and the written plan is yours whoever builds it.
 
 ### The Best AI Tools for Small Business (And the Subscriptions You Can Cancel Today)
 
