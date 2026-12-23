@@ -25,6 +25,7 @@ keywords:
 - admin tasks to automate small business
 - CPP EI employer cost Alberta 2026
 hero_image: /blog/images/hire-admin-or-automate-alberta-hero
+hero_video: /blog/images/hire-admin-or-automate-alberta-hero-loop
 hero_alt: "The blue horned KR8TIV monster sits buried in towers of paper receipts at a cluttered wooden desk, holding a calculator with a worried look, while the small brass robot calmly files a photographed receipt on a lit tray, with snow falling past the shop window and a pickup truck outside."
 og_image: /blog/images/hire-admin-or-automate-alberta-og.jpg
 summary:

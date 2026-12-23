@@ -26,6 +26,7 @@ keywords:
 - AI Ops Audit cost Edmonton
 - automation upkeep small business
 hero_image: /blog/images/ai-automation-cost-small-business-canada-hero
+hero_video: /blog/images/ai-automation-cost-small-business-canada-hero-loop
 hero_alt: "The small brass KR8TIV robot builds a machine of brass gears that carries blank paper forms along a glowing conveyor belt, while the blue horned monster leans in with a magnifying glass and a grin, with snow on the workshop window behind them."
 og_image: /blog/images/ai-automation-cost-small-business-canada-og.jpg
 summary:
