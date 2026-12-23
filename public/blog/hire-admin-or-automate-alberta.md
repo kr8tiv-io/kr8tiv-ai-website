@@ -67,7 +67,7 @@ Do the 20 hour minimum at $35. That is $700 a month, $8,400 a year, before you a
 
 A virtual assistant can be cheaper than a half-time employee if the work really is 20 hours of filing and inbox. It stops being cheap the moment you need someone in the shop or on the phone with a regular who is already annoyed. Remote hours do not cover a walk-in.
 
-If the phone is the actual problem, read [how small businesses handle missed calls](https://kr8tiv.ai/ai-answer-missed-calls-small-business/) before you buy a receptionist plan because a pricing page listed one. Voice tools are a separate decision from hiring.
+If the phone is the actual problem, read [how small businesses handle missed calls](https://kr8tiv.ai/blog/ai-answer-missed-calls-small-business/) before you buy a receptionist plan because a pricing page listed one. Voice tools are a separate decision from hiring.
 
 ## What automation can take
 
@@ -81,7 +81,7 @@ Receipts. A photo in the truck, a vendor, a date, a total, a job name, a row in 
 
 Quote follow-ups. The quote went out Tuesday. Nobody answered. A person should decide whether to call. Software can notice the silence and put a draft reminder in front of you on Thursday morning.
 
-Invoice reminders. [Xero's Small Business Insights for Canada](https://www.xero.com/resources/small-business-insights/latest-canada/), published October 29, 2026, covering July to September 2026: Canadian small businesses waited 28.4 days to be paid, and were paid on average 10.5 days late. Alberta: 28.0 days, but September rose to 34.1 days, the longest since August 2023. Alberta small business sales rose 5.9 percent year over year in the quarter. Late payment is not a personality flaw in your customers. It is a cash problem. A reminder that goes out on day eight is cheaper than you remembering on day twenty-two.
+Invoice reminders. [Xero's Small Business Insights for Canada](https://www.xero.com/ca/resources/small-business-insights/latest-canada/), published October 29, 2026, covering July to September 2026: Canadian small businesses waited 28.4 days to be paid, and were paid on average 10.5 days late. Alberta: 28.0 days, but September rose to 34.1 days, the longest since August 2023. Alberta small business sales rose 5.9 percent year over year in the quarter. Late payment is not a personality flaw in your customers. It is a cash problem. A reminder that goes out on day eight is cheaper than you remembering on day twenty-two.
 
 The morning summary. What is booked. Which quotes went quiet. Which invoices aged. Who still owes a deposit.
 
@@ -89,7 +89,7 @@ The only client example I will use is [Evolve Eco Blasting](https://kr8tiv.ai/wo
 
 That is the shape of the work software can carry. Filing. Drafting. Reminding. Flagging.
 
-Inbox work sits next to this. If your admin day is mostly customer email, [answering customer emails with AI](https://kr8tiv.ai/ai-customer-emails-small-business/) is the closer Field Note. Same rule: draft first, person sends.
+Inbox work sits next to this. If your admin day is mostly customer email, [answering customer emails with AI](https://kr8tiv.ai/blog/ai-customer-emails-small-business/) is the closer Field Note. Same rule: draft first, person sends.
 
 CFIB's [red tape report](https://www.cfib-fcei.ca/en/research-economic-analysis/canadas-red-tape-report), 7th edition, January 2025: in 2024 the average small business owner lost the equivalent of 32 business days to red tape. The smallest businesses pay over five times more per employee than larger ones. I am not claiming software files your WCB or your GST. A lot of owner evenings already go to paper that a person should not have to retype.
 
@@ -99,7 +99,7 @@ Phone calls with upset customers. Judgment calls. Anything that moves money. Any
 
 Our rule at KR8TIV is plain. Software drafts, sorts, files, and reminds. A person approves anything that sends money or a price.
 
-A chatbot that invents a discount is not a clever assistant. It is a liability with a send button. The longer version of that limit is in [what AI can and cannot do for your business](https://kr8tiv.ai/what-ai-can-and-cant-do-for-your-business/). Replacing people with a tool that cannot handle the hard calls backfires. I have watched owners try it. The customer does not care that the software was confident.
+A chatbot that invents a discount is not a clever assistant. It is a liability with a send button. The longer version of that limit is in [what AI can and cannot do for your business](https://kr8tiv.ai/blog/what-ai-can-and-cant-do-for-your-business/). Replacing people with a tool that cannot handle the hard calls backfires. I have watched owners try it. The customer does not care that the software was confident.
 
 If you already have staff, the 15 percent CFIB figure is the more honest picture: people moved to different tasks, headcount stayed. The person who used to type receipts can call the customer whose invoice is late.
 
@@ -115,7 +115,7 @@ Write every admin task as it happens. Receipt from the fuel stop. Quote follow-u
 
 Then price each pile.
 
-The "same steps every time" pile is the automation candidate. Count the hours. Multiply by the loaded hour if an employee would do it, or by the contractor rate if a virtual assistant would. Compare that monthly cost with the cost of building and running the automation. The companion piece on [what AI automation costs a small business in Canada](https://kr8tiv.ai/ai-automation-cost-small-business-canada/) walks through tool prices, setup, upkeep, and a payback worksheet.
+The "same steps every time" pile is the automation candidate. Count the hours. Multiply by the loaded hour if an employee would do it, or by the contractor rate if a virtual assistant would. Compare that monthly cost with the cost of building and running the automation. The companion piece on [what AI automation costs a small business in Canada](https://kr8tiv.ai/blog/ai-automation-cost-small-business-canada/) walks through tool prices, setup, upkeep, and a payback worksheet.
 
 The "needs a person to check" pile is where most shops actually live. Software drafts the reminder. You read it. You send it.
 
@@ -133,7 +133,7 @@ Hiring is also the right answer when the job list is judgment all the way down. 
 
 And hiring is the right answer when the split test shows the "needs a person" pile is most of the week. Automating the leftover typing still helps. It does not replace the hire.
 
-If you want a 30-day way to try the typing pile before you spend on a person or a build, the [Edmonton implementation Field Note](https://kr8tiv.ai/how-to-implement-ai-in-your-business-edmonton/) is the pilot. Start with tools you already pay for. Measure the hours. Then decide.
+If you want a 30-day way to try the typing pile before you spend on a person or a build, the [Edmonton implementation Field Note](https://kr8tiv.ai/blog/how-to-implement-ai-in-your-business-edmonton/) is the pilot. Start with tools you already pay for. Measure the hours. Then decide.
 
 ## Where the money and the data live
 
@@ -141,7 +141,7 @@ Admin work is full of personal information. Names. Phone numbers. Addresses. Som
 
 Alberta businesses fall under [PIPA](https://oipc.ab.ca/legislation/pipa/). If a service provider outside Canada handles personal information, Alberta says that must be [disclosed in your policy](https://www.alberta.ca/organization-responsibilities-for-protecting-personal-information). The federal privacy office published [principles for responsible generative AI](https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/). Know your legal authority. Collect what you need. Keep personal information out of public training pools.
 
-A virtual assistant, an employee, and a software tool are three different places your customer list can sit. Write down which one is allowed to see what. If you want a one-page version of that rule, we published [an AI policy for small Alberta businesses](https://kr8tiv.ai/ai-policy-small-business-alberta/).
+A virtual assistant, an employee, and a software tool are three different places your customer list can sit. Write down which one is allowed to see what. If you want a one-page version of that rule, we published [an AI policy for small Alberta businesses](https://kr8tiv.ai/blog/ai-policy-small-business-alberta/).
 
 I am not a privacy lawyer. If your files include health records, get advice before you paste.
 
@@ -189,7 +189,7 @@ Single [automations start from $250](https://kr8tiv.ai/services/automations/). [
 6. Virtual Assistant Canada, *Pricing* (updated October 2026): [virtualassistantcanada.ca/pricing](https://virtualassistantcanada.ca/pricing/)
 7. CFIB, *New Phase of Exploration: AI Usage and Workforce impact in Small Businesses* (November 24, 2026): [cfib-fcei.ca](https://www.cfib-fcei.ca/en/research-economic-analysis/new-phase-of-exploration-ai-usage-and-workforce-impact-in-small-businesses)
 8. CFIB, *Canada's Red Tape Report*, 7th edition (January 2025): [cfib-fcei.ca](https://www.cfib-fcei.ca/en/research-economic-analysis/canadas-red-tape-report)
-9. Xero, *Small Business Insights Canada* (published October 29, 2026): [xero.com](https://www.xero.com/resources/small-business-insights/latest-canada/)
+9. Xero, *Small Business Insights Canada* (published October 29, 2026): [xero.com](https://www.xero.com/ca/resources/small-business-insights/latest-canada/)
 10. Canada Revenue Agency, *Acceptable format, imaging paper documents and backing up electronic files*: [canada.ca](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/keeping-records/acceptable-format-imaging-paper-documents-backing-electronic-files.html)
 11. Office of the Information and Privacy Commissioner of Alberta, *PIPA*: [oipc.ab.ca](https://oipc.ab.ca/legislation/pipa/)
 12. Government of Alberta, *Organization responsibilities for protecting personal information*: [alberta.ca](https://www.alberta.ca/organization-responsibilities-for-protecting-personal-information)

@@ -3,7 +3,7 @@
 This is a plain-text version of https://kr8tiv.ai/blog/best-ai-tools-small-business/. The HTML page is the source of truth.
 
 - Author: Matt Haynes, founder of KR8TIV AI (Edmonton, Alberta)
-- Published: December 22, 2026. Updated: December 22, 2026.
+- Published: December 22, 2026. Updated: December 23, 2026.
 - Blog: https://kr8tiv.ai/blog/
 
 You do not need twelve AI subscriptions to run a small business. You need three or four tools that earn their keep on a Tuesday, and the nerve to cancel the rest.
@@ -77,6 +77,8 @@ Where AI genuinely shines in small-business admin is **receipt and job-note inta
 
 A human bookkeeper still reconciles the books, checks GST, and files with the CRA. AI sorts the shoebox. It does not sign the return.
 
+If you are deciding whether to hire someone to retype that shoebox, [hire an admin or automate in Alberta](https://kr8tiv.ai/blog/hire-admin-or-automate-alberta/) prices the person against the automation.
+
 ## Category 4: Workflow automation (the glue between your apps)
 
 Once your team is using a core assistant every week, you will notice the next bottleneck: humans acting as copy-and-paste cables between apps. A lead fills out your website form on Friday afternoon, somebody copies it into a spreadsheet, somebody else copies it into an email, and by Monday morning the lead has already hired your competitor.
@@ -86,7 +88,7 @@ Two tools lead this category for small businesses:
 - **Zapier**: The easiest place to start if nobody on your team likes looking at flowcharts. The $0 starter tier gives you 100 tasks a month for simple two-step connections. Zapier Professional starts at $19.99 USD a month billed annually ($29.99 monthly) for 750 tasks. The 2,000-task tier sits on the Team plan, from $69 USD a month billed annually. It connects to almost every small-business app on earth, including QuickBooks Online, Gmail, HubSpot, and Slack.
 - **Make (formerly Integromat)**: Visual, flexible, and much cheaper once your volume climbs. The $0 starter tier includes 1,000 credits a month. Make Core lists at $12 USD a month billed annually for 10,000 credits, with Pro at $21 USD a month billed annually. Make takes an extra hour to learn, and then saves you a pile of money if you run multi-step workflows.
 
-Do not wire up ten automations on your first weekend. Pick one repetitive, low-risk job, like turning a website enquiry into a tidy row in your tracker plus a draft reply sitting in your inbox for human approval. Our step-by-step walkthrough of that 30-day pilot lives in [how to automate your business with AI](https://kr8tiv.ai/how-to-implement-ai-in-your-business-edmonton/).
+Do not wire up ten automations on your first weekend. Pick one repetitive, low-risk job, like turning a website enquiry into a tidy row in your tracker plus a draft reply sitting in your inbox for human approval. Our step-by-step walkthrough of that 30-day pilot lives in [how to automate your business with AI](https://kr8tiv.ai/blog/how-to-implement-ai-in-your-business-edmonton/). Listed Zapier and Make prices are only the first layer. [What AI automation costs a small business in Canada](https://kr8tiv.ai/blog/ai-automation-cost-small-business-canada/) adds setup, upkeep, and a payback worksheet in dollars.
 
 ## Category 5: Cited research and voice-to-text
 
@@ -100,7 +102,7 @@ Two small, sharp tools earn a spot for owners who hate typing:
 Half of saving money on AI is knowing what to leave on the shelf:
 
 - **Standalone "AI wrapper" copywriting tools at $69+ USD a seat.** Unless you have a five-person marketing team publishing daily in one shared brand system, a $20 assistant plus a one-page document of your brand voice, prices, and refusal list will write better copy for a third of the price.
-- **AI phone receptionists you have not tested on your own accent and background noise.** Voice bots are improving quickly, but an angry homeowner calling about a leaking water heater at 9:00 p.m. does not want to argue with a cheerful robot that mishears "Sherwood Park." Test any voice tool on real calls first, or start with instant missed-call text-back. We break down that exact trade-off in [how to stop missing customer calls](https://kr8tiv.ai/ai-answer-missed-calls-small-business/).
+- **AI phone receptionists you have not tested on your own accent and background noise.** Voice bots are improving quickly, but an angry homeowner calling about a leaking water heater at 9:00 p.m. does not want to argue with a cheerful robot that mishears "Sherwood Park." Test any voice tool on real calls first, or start with instant missed-call text-back. We break down that exact trade-off in [how to stop missing customer calls](https://kr8tiv.ai/blog/ai-answer-missed-calls-small-business/).
 - **Shiny "all-in-one autonomous agent" platforms promising to run your whole business while you golf.** Any tool that emails customers, edits invoices, or spends money without a human approval step is a liability wearing a tuxedo.
 
 ## The Canadian privacy rule most "best AI tools" lists forget
@@ -112,7 +114,7 @@ Private-sector businesses in Canada fall under the federal **Personal Informatio
 Before you hand a tool to your team, do three things:
 
 1. **Buy the business tier, not the consumer tier.** Business plans from OpenAI, Anthropic, Google, and Microsoft keep your workspace prompts out of public model training by default.
-2. **Write a one-page rule sheet.** Name which account is approved, what never gets pasted (SIN numbers, credit cards, health records, raw payroll), and who checks customer-facing drafts. We published a plain-language template in [one-page AI policy for small Alberta businesses](https://kr8tiv.ai/ai-policy-small-business-alberta/).
+2. **Write a one-page rule sheet.** Name which account is approved, what never gets pasted (SIN numbers, credit cards, health records, raw payroll), and who checks customer-facing drafts. We published a plain-language template in [one-page AI policy for small Alberta businesses](https://kr8tiv.ai/blog/ai-policy-small-business-alberta/).
 3. **Keep a human on the send button.** In *Moffatt v. Air Canada*, the B.C. Civil Resolution Tribunal ruled that a company is responsible for what its own chatbot tells a customer. "The software wrote it" does not hold up in Canada.
 
 ## A 30-day buying order that keeps your bank account intact

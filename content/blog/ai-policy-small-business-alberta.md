@@ -5,7 +5,7 @@ seo_title: "A one-page AI policy for Alberta shops | KR8TIV AI"
 meta_description: "Staff already paste customer details into ChatGPT. A one-page AI policy for Alberta shops covers what stays out, who reviews it, and the privacy rules."
 excerpt: "Your crew already has a chat tool on their phones. One page can say which account is allowed, what never gets pasted, and who reads the draft before it goes out."
 publish_date: '2026-12-10'
-updated: '2026-12-10'
+updated: '2026-12-23'
 draft: false
 author: Matt Haynes
 category: Field notes
@@ -238,4 +238,4 @@ Do not assume you own it, and do not promise the client they do. A federal repor
 
 ## Put the page on the table this week
 
-You already know the Tuesday this page is for. Fill in the brackets, book twenty minutes, and open one setting while people watch. If you want a second pair of eyes on the draft before you teach it, [tell us what your team is working on](../../start/).
+You already know the Tuesday this page is for. Fill in the brackets, book twenty minutes, and open one setting while people watch. If you want a second pair of eyes on the draft before you teach it, [tell us what your team is working on](../../start/). Writing the page is one cost. Wiring the tools around it is another. [What AI automation costs a small business in Canada](../../blog/ai-automation-cost-small-business-canada/) covers tools, setup, and upkeep in dollars.

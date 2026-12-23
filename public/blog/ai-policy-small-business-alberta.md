@@ -3,7 +3,7 @@
 This is a plain-text version of https://kr8tiv.ai/blog/ai-policy-small-business-alberta/. The HTML page is the source of truth.
 
 - Author: Matt Haynes, founder of KR8TIV AI (Edmonton, Alberta)
-- Published: December 10, 2026. Updated: December 10, 2026.
+- Published: December 10, 2026. Updated: December 23, 2026.
 - Blog: https://kr8tiv.ai/blog/
 
 Your crew already has a chat tool on their phones. One page can say which account is allowed, what never gets pasted, and who reads the draft before it goes out.
@@ -228,4 +228,4 @@ Do not assume you own it, and do not promise the client they do. A federal repor
 
 ## Put the page on the table this week
 
-You already know the Tuesday this page is for. Fill in the brackets, book twenty minutes, and open one setting while people watch. If you want a second pair of eyes on the draft before you teach it, [tell us what your team is working on](https://kr8tiv.ai/start/).
+You already know the Tuesday this page is for. Fill in the brackets, book twenty minutes, and open one setting while people watch. If you want a second pair of eyes on the draft before you teach it, [tell us what your team is working on](https://kr8tiv.ai/start/). Writing the page is one cost. Wiring the tools around it is another. [What AI automation costs a small business in Canada](https://kr8tiv.ai/blog/ai-automation-cost-small-business-canada/) covers tools, setup, and upkeep in dollars.

@@ -2,7 +2,7 @@
 slug: hire-admin-or-automate-alberta
 title: "Should You Hire an Admin Assistant or Automate? The Alberta Cost Math"
 seo_title: "Hire an Admin or Automate? Alberta Costs | KR8TIV AI"
-meta_description: "Should you hire an admin assistant or automate in Alberta? Edmonton wages, CPP, EI, vacation pay, virtual assistants, and the jobs AI can take."
+meta_description: "Hire an admin assistant or automate in Alberta? Edmonton wages, CPP, EI, vacation pay, virtual assistants, and the jobs AI can take."
 excerpt: "Most owners asking this question do not want an admin. They want the receipts filed, the quotes followed up, and the invoices chased. Price the person first, then split the job list."
 publish_date: '2026-12-23'
 updated: '2026-12-23'
@@ -113,7 +113,7 @@ Receipts. A photo in the truck, a vendor, a date, a total, a job name, a row in 
 
 Quote follow-ups. The quote went out Tuesday. Nobody answered. A person should decide whether to call. Software can notice the silence and put a draft reminder in front of you on Thursday morning.
 
-Invoice reminders. [Xero's Small Business Insights for Canada](https://www.xero.com/resources/small-business-insights/latest-canada/), published October 29, 2026, covering July to September 2026: Canadian small businesses waited 28.4 days to be paid, and were paid on average 10.5 days late. Alberta: 28.0 days, but September rose to 34.1 days, the longest since August 2023. Alberta small business sales rose 5.9 percent year over year in the quarter. Late payment is not a personality flaw in your customers. It is a cash problem. A reminder that goes out on day eight is cheaper than you remembering on day twenty-two.
+Invoice reminders. [Xero's Small Business Insights for Canada](https://www.xero.com/ca/resources/small-business-insights/latest-canada/), published October 29, 2026, covering July to September 2026: Canadian small businesses waited 28.4 days to be paid, and were paid on average 10.5 days late. Alberta: 28.0 days, but September rose to 34.1 days, the longest since August 2023. Alberta small business sales rose 5.9 percent year over year in the quarter. Late payment is not a personality flaw in your customers. It is a cash problem. A reminder that goes out on day eight is cheaper than you remembering on day twenty-two.
 
 The morning summary. What is booked. Which quotes went quiet. Which invoices aged. Who still owes a deposit.
 
@@ -197,7 +197,7 @@ Single [automations start from $250](../../services/automations/). [AI consultin
 6. Virtual Assistant Canada, *Pricing* (updated October 2026): [virtualassistantcanada.ca/pricing](https://virtualassistantcanada.ca/pricing/)
 7. CFIB, *New Phase of Exploration: AI Usage and Workforce impact in Small Businesses* (November 24, 2026): [cfib-fcei.ca](https://www.cfib-fcei.ca/en/research-economic-analysis/new-phase-of-exploration-ai-usage-and-workforce-impact-in-small-businesses)
 8. CFIB, *Canada's Red Tape Report*, 7th edition (January 2025): [cfib-fcei.ca](https://www.cfib-fcei.ca/en/research-economic-analysis/canadas-red-tape-report)
-9. Xero, *Small Business Insights Canada* (published October 29, 2026): [xero.com](https://www.xero.com/resources/small-business-insights/latest-canada/)
+9. Xero, *Small Business Insights Canada* (published October 29, 2026): [xero.com](https://www.xero.com/ca/resources/small-business-insights/latest-canada/)
 10. Canada Revenue Agency, *Acceptable format, imaging paper documents and backing up electronic files*: [canada.ca](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/keeping-records/acceptable-format-imaging-paper-documents-backing-electronic-files.html)
 11. Office of the Information and Privacy Commissioner of Alberta, *PIPA*: [oipc.ab.ca](https://oipc.ab.ca/legislation/pipa/)
 12. Government of Alberta, *Organization responsibilities for protecting personal information*: [alberta.ca](https://www.alberta.ca/organization-responsibilities-for-protecting-personal-information)

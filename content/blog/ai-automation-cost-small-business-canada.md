@@ -2,7 +2,7 @@
 slug: ai-automation-cost-small-business-canada
 title: "What AI Automation Costs a Small Business in Canada (2026 Prices, in Dollars)"
 seo_title: "What AI Automation Costs in Canada (2026) | KR8TIV AI"
-meta_description: "What AI automation costs a Canadian small business in 2026: tool subscriptions, setup, upkeep, and a payback worksheet in dollars. From KR8TIV AI."
+meta_description: "What AI automation costs a Canadian small business in 2026: tools, setup, upkeep, and a dollar payback worksheet. From KR8TIV AI."
 excerpt: "Every quote shows one number. The real bill has three layers: tool subscriptions, setup, and upkeep. Payback depends on hours, not hype."
 publish_date: '2026-12-23'
 updated: '2026-12-23'
@@ -100,7 +100,7 @@ The metering catch is the part that bites. A two-step Zap that runs 20 times a d
 
 The assistant layer is a separate bill. Chat tools, meeting notes, the AI already sitting in your inbox. I priced that stack in [the best AI tools for small business](../best-ai-tools-small-business/). Do not buy a connector until you know which weekly task repeats the same way.
 
-Xero's Canada numbers are a useful reminder that admin delay has a cash cost. [Small Business Insights](https://www.xero.com/resources/small-business-insights/latest-canada/), published October 29, 2026: Canadian small businesses waited 28.4 days to be paid, and were paid on average 10.5 days late. Alberta September 2026 stretched to 34.1 days. An invoice reminder automation is cheap next to a month of waiting. That does not mean every automation is cheap. It means you should price the delay you already have.
+Xero's Canada numbers are a useful reminder that admin delay has a cash cost. [Small Business Insights](https://www.xero.com/ca/resources/small-business-insights/latest-canada/), published October 29, 2026: Canadian small businesses waited 28.4 days to be paid, and were paid on average 10.5 days late. Alberta September 2026 stretched to 34.1 days. An invoice reminder automation is cheap next to a month of waiting. That does not mean every automation is cheap. It means you should price the delay you already have.
 
 ## Setup: your hours, or a build
 
@@ -206,7 +206,7 @@ If you want the hours mapped before you buy another tool, start with the [$495 A
 3. Bank of Canada, daily average USD/CAD exchange rate, 1.4347 on December 22, 2026 (1.4394 on December 21). Named here without a link because the public rates page blocks automated checkers.
 4. CFIB, *New Phase of Exploration: AI Usage and Workforce impact in Small Businesses* (November 24, 2026): [cfib-fcei.ca](https://www.cfib-fcei.ca/en/research-economic-analysis/new-phase-of-exploration-ai-usage-and-workforce-impact-in-small-businesses)
 5. CFIB, *Canada's Red Tape Report*, 7th edition (January 2025): [cfib-fcei.ca](https://www.cfib-fcei.ca/en/research-economic-analysis/canadas-red-tape-report)
-6. Xero, *Small Business Insights Canada* (published October 29, 2026): [xero.com](https://www.xero.com/resources/small-business-insights/latest-canada/)
+6. Xero, *Small Business Insights Canada* (published October 29, 2026): [xero.com](https://www.xero.com/ca/resources/small-business-insights/latest-canada/)
 7. Canada Revenue Agency, *Acceptable format, imaging paper documents and backing up electronic files*: [canada.ca](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/keeping-records/acceptable-format-imaging-paper-documents-backing-electronic-files.html)
 8. Office of the Information and Privacy Commissioner of Alberta, *PIPA*: [oipc.ab.ca](https://oipc.ab.ca/legislation/pipa/)
 9. Government of Alberta, *Organization responsibilities for protecting personal information*: [alberta.ca](https://www.alberta.ca/organization-responsibilities-for-protecting-personal-information)

@@ -27,7 +27,7 @@ This note is the Western Canada picture, the public money that actually pays for
 
 Canada's scoreboard is labour productivity: real GDP per hour worked in the business sector. In the second quarter of 2026 it rose 1.0 percent, the largest increase since the second quarter of 2020, while hours worked edged down 0.1 percent. Unit labour costs still rose 0.6 percent, a fifth straight quarterly increase. ([Statistics Canada, The Daily, 3 September 2026](https://www150.statcan.gc.ca/n1/daily-quotidien/260903/dq260903c-eng.htm))
 
-When Erik Brynjolfsson, Danielle Li and Lindsey Raymond gave a generative assistant to 5,172 customer-support agents, issues resolved per hour rose 15 percent on average. Less experienced and lower-skilled workers improved speed and quality. The most experienced and highest-skilled workers saw small gains in speed and small declines in quality. Those lines are the abstract in the Quarterly Journal of Economics, May 2025. (Brynjolfsson, Li and Raymond) The Edmonton telling of the same study is in [what AI can and cannot do](https://kr8tiv.ai/what-ai-can-and-cant-do-for-your-business/).
+When Erik Brynjolfsson, Danielle Li and Lindsey Raymond gave a generative assistant to 5,172 customer-support agents, issues resolved per hour rose 15 percent on average. Less experienced and lower-skilled workers improved speed and quality. The most experienced and highest-skilled workers saw small gains in speed and small declines in quality. Those lines are the abstract in the Quarterly Journal of Economics, May 2025. (Brynjolfsson, Li and Raymond) The Edmonton telling of the same study is in [what AI can and cannot do](https://kr8tiv.ai/blog/what-ai-can-and-cant-do-for-your-business/).
 
 > The biggest documented gains did not come from removing the newest person. They came from giving that person the habits of the best person, with a human still on the call.
 
@@ -54,7 +54,7 @@ The figures below are Table 33-10-1167-01, second quarter of 2026, re-checked fr
 | Manitoba | 13.1% |
 | Canada | 19.2% |
 
-Ontario was 18.1 percent and Quebec was 20.1 percent. The earlier national climb is in [the Field Note on training for employees](https://kr8tiv.ai/ai-training-for-employees-canada/).
+Ontario was 18.1 percent and Quebec was 20.1 percent. The earlier national climb is in [the Field Note on training for employees](https://kr8tiv.ai/blog/ai-training-for-employees-canada/).
 
 <figure>
 <picture>
@@ -113,7 +113,7 @@ Train on a real quote. A login with no job attached is how a year disappears.
 
 ## What about firing people and buying the tool instead?
 
-Orgvue published a survey of 1,163 C-suite and senior leaders on 29 April 2025. The firms had at least 2,000 seats in the United States, Canada, the United Kingdom and Ireland, and at least 500 seats in Australia, Hong Kong, Malaysia and Singapore. Of those leaders, 39 percent had made employees redundant as a result of deploying AI. Of that group, 55 percent said they made the wrong decisions about those redundancies. ([Orgvue](https://www.orgvue.com/news/55-of-businesses-admit-wrong-decisions-in-making-employees-redundant-when-bringing-ai-into-the-workforce/)) These are large firms, not an Alberta crew. The hiring-back pattern is already in [what AI can and cannot do](https://kr8tiv.ai/what-ai-can-and-cant-do-for-your-business/). The point still travels to a crew of eight: the tool does not carry the licence, the stamp or the liability.
+Orgvue published a survey of 1,163 C-suite and senior leaders on 29 April 2025. The firms had at least 2,000 seats in the United States, Canada, the United Kingdom and Ireland, and at least 500 seats in Australia, Hong Kong, Malaysia and Singapore. Of those leaders, 39 percent had made employees redundant as a result of deploying AI. Of that group, 55 percent said they made the wrong decisions about those redundancies. ([Orgvue](https://www.orgvue.com/news/55-of-businesses-admit-wrong-decisions-in-making-employees-redundant-when-bringing-ai-into-the-workforce/)) These are large firms, not an Alberta crew. The hiring-back pattern is already in [what AI can and cannot do](https://kr8tiv.ai/blog/what-ai-can-and-cant-do-for-your-business/). The point still travels to a crew of eight: the tool does not carry the licence, the stamp or the liability.
 
 <figure>
 <picture>
@@ -322,7 +322,7 @@ Anyone who can talk into a phone can use the best AI tools, and the best tools k
 <figcaption>The useful workflow starts out loud, in the trailer.</figcaption>
 </figure>
 
-We prefer Grok Bot because you talk to it and it works across email, calendar and files, instead of in its own silo. Pair that with one company brain, so every tool and every person pulls the same way. A person still sends, still signs, and still owns the safety line. KR8TIV builds a [Company Brain](https://kr8tiv.ai/services/company-brain/) for $1,000 CAD. You own it. The tribunal case of a chatbot promise a company then had to honour is in [the training Field Note](https://kr8tiv.ai/ai-training-for-employees-canada/).
+We prefer Grok Bot because you talk to it and it works across email, calendar and files, instead of in its own silo. Pair that with one company brain, so every tool and every person pulls the same way. A person still sends, still signs, and still owns the safety line. KR8TIV builds a [Company Brain](https://kr8tiv.ai/services/company-brain/) for $1,000 CAD. You own it. The tribunal case of a chatbot promise a company then had to honour is in [the training Field Note](https://kr8tiv.ai/blog/ai-training-for-employees-canada/).
 
 ## What does the first 90 days look like?
 

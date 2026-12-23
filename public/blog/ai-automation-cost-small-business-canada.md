@@ -35,7 +35,7 @@ Skip any layer and the math lies. A $20 tool with 14 hours of your setup and nob
 
 CFIB's November 24, 2026 survey, [New Phase of Exploration](https://www.cfib-fcei.ca/en/research-economic-analysis/new-phase-of-exploration-ai-usage-and-workforce-impact-in-small-businesses), n = 1,550: 21 percent of small businesses have adopted AI, 33 percent are exploring it, 28 percent are not considering it. Earlier CFIB research named setup and investment costs as a barrier for 48 percent of owners. Time constraints: 49 percent. Limited digital skills: 51 percent. Price is not the only reason people stall. It is the reason they stall with a browser full of tabs.
 
-If you are still deciding whether the work needs a person or a script, start with [hire an admin or automate in Alberta](https://kr8tiv.ai/hire-admin-or-automate-alberta/). This article prices the automation itself.
+If you are still deciding whether the work needs a person or a script, start with [hire an admin or automate in Alberta](https://kr8tiv.ai/blog/hire-admin-or-automate-alberta/). This article prices the automation itself.
 
 ## Tool prices in CAD
 
@@ -65,9 +65,9 @@ These CAD figures are approximate. They move with the exchange rate. Card foreig
 
 The metering catch is the part that bites. A two-step Zap that runs 20 times a day is 40 tasks a day, about 1,200 tasks in a 30 day month. That already blows past Zapier Professional's 750. Make's credit count grows the same way: more steps, more runs, more credits. The $0 tiers are real. They are also small. If the job is worth automating, volume usually pushes you onto a paid meter within a month.
 
-The assistant layer is a separate bill. Chat tools, meeting notes, the AI already sitting in your inbox. I priced that stack in [the best AI tools for small business](https://kr8tiv.ai/best-ai-tools-small-business/). Do not buy a connector until you know which weekly task repeats the same way.
+The assistant layer is a separate bill. Chat tools, meeting notes, the AI already sitting in your inbox. I priced that stack in [the best AI tools for small business](https://kr8tiv.ai/blog/best-ai-tools-small-business/). Do not buy a connector until you know which weekly task repeats the same way.
 
-Xero's Canada numbers are a useful reminder that admin delay has a cash cost. [Small Business Insights](https://www.xero.com/resources/small-business-insights/latest-canada/), published October 29, 2026: Canadian small businesses waited 28.4 days to be paid, and were paid on average 10.5 days late. Alberta September 2026 stretched to 34.1 days. An invoice reminder automation is cheap next to a month of waiting. That does not mean every automation is cheap. It means you should price the delay you already have.
+Xero's Canada numbers are a useful reminder that admin delay has a cash cost. [Small Business Insights](https://www.xero.com/ca/resources/small-business-insights/latest-canada/), published October 29, 2026: Canadian small businesses waited 28.4 days to be paid, and were paid on average 10.5 days late. Alberta September 2026 stretched to 34.1 days. An invoice reminder automation is cheap next to a month of waiting. That does not mean every automation is cheap. It means you should price the delay you already have.
 
 ## Setup: your hours, or a build
 
@@ -81,7 +81,7 @@ If the job is wiring several tools your team already lives in, [tool selection a
 
 I will not quote "typical agency ranges" from other shops. Most of those pages do not publish a number I can check. If you have a written quote in hand, compare it with the three layers, not with a rumour.
 
-The 30-day pilot in [how to implement AI in your Edmonton business](https://kr8tiv.ai/how-to-implement-ai-in-your-business-edmonton/) is the cheap way to learn whether setup is even worth starting. Run one job. Count the hours. Then spend.
+The 30-day pilot in [how to implement AI in your Edmonton business](https://kr8tiv.ai/blog/how-to-implement-ai-in-your-business-edmonton/) is the cheap way to learn whether setup is even worth starting. Run one job. Count the hours. Then spend.
 
 ## Upkeep: someone has to own it
 
@@ -100,7 +100,7 @@ CFIB found that 72 percent of businesses adopting or exploring AI reported no wo
 Use this. Change the numbers. Do not treat my example as your result.
 
 1. Hours saved per month. Count them after a real week, not from a vendor slide.
-2. Loaded hourly cost of the person doing the work. For an Edmonton administrative assistant at the median, wages plus employer CPP and EI work out to about $31.29 per paid hour. The full math is in [the Alberta hiring article](https://kr8tiv.ai/hire-admin-or-automate-alberta/). If the owner is doing the work, use the owner's hour, not the admin hour. I cannot tell you what your hour is worth.
+2. Loaded hourly cost of the person doing the work. For an Edmonton administrative assistant at the median, wages plus employer CPP and EI work out to about $31.29 per paid hour. The full math is in [the Alberta hiring article](https://kr8tiv.ai/blog/hire-admin-or-automate-alberta/). If the owner is doing the work, use the owner's hour, not the admin hour. I cannot tell you what your hour is worth.
 3. Monthly running cost. Tool subscription in CAD, plus any owner time spent watching failures.
 4. Monthly net = (hours saved x loaded hour) - monthly running cost.
 5. Setup cost. DIY hours times the hour, or the build invoice.
@@ -140,7 +140,7 @@ CFIB's red tape report is a reminder that owner time is already scarce. In 2024 
 
 ## Hidden costs
 
-Privacy setup. Alberta [PIPA](https://oipc.ab.ca/legislation/pipa/) still applies. If a service provider outside Canada handles personal information, that has to be [disclosed in your policy](https://www.alberta.ca/organization-responsibilities-for-protecting-personal-information). The federal privacy office's [generative AI principles](https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/) are the short version: know your authority, collect what you need, keep personal information out of public training pools. Writing the one-page rule still takes hours. We published [an AI policy for small Alberta businesses](https://kr8tiv.ai/ai-policy-small-business-alberta/) if you want a starting page.
+Privacy setup. Alberta [PIPA](https://oipc.ab.ca/legislation/pipa/) still applies. If a service provider outside Canada handles personal information, that has to be [disclosed in your policy](https://www.alberta.ca/organization-responsibilities-for-protecting-personal-information). The federal privacy office's [generative AI principles](https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/) are the short version: know your authority, collect what you need, keep personal information out of public training pools. Writing the one-page rule still takes hours. We published [an AI policy for small Alberta businesses](https://kr8tiv.ai/blog/ai-policy-small-business-alberta/) if you want a starting page.
 
 Training the crew. A receipt automation fails if nobody photographs the receipt. Budget a short huddle. Then check whether the photos actually arrive.
 
@@ -197,7 +197,7 @@ If you want the hours mapped before you buy another tool, start with the [$495 A
 3. Bank of Canada, daily average USD/CAD exchange rate, 1.4347 on December 22, 2026 (1.4394 on December 21). Named here without a link because the public rates page blocks automated checkers.
 4. CFIB, *New Phase of Exploration: AI Usage and Workforce impact in Small Businesses* (November 24, 2026): [cfib-fcei.ca](https://www.cfib-fcei.ca/en/research-economic-analysis/new-phase-of-exploration-ai-usage-and-workforce-impact-in-small-businesses)
 5. CFIB, *Canada's Red Tape Report*, 7th edition (January 2025): [cfib-fcei.ca](https://www.cfib-fcei.ca/en/research-economic-analysis/canadas-red-tape-report)
-6. Xero, *Small Business Insights Canada* (published October 29, 2026): [xero.com](https://www.xero.com/resources/small-business-insights/latest-canada/)
+6. Xero, *Small Business Insights Canada* (published October 29, 2026): [xero.com](https://www.xero.com/ca/resources/small-business-insights/latest-canada/)
 7. Canada Revenue Agency, *Acceptable format, imaging paper documents and backing up electronic files*: [canada.ca](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/keeping-records/acceptable-format-imaging-paper-documents-backing-electronic-files.html)
 8. Office of the Information and Privacy Commissioner of Alberta, *PIPA*: [oipc.ab.ca](https://oipc.ab.ca/legislation/pipa/)
 9. Government of Alberta, *Organization responsibilities for protecting personal information*: [alberta.ca](https://www.alberta.ca/organization-responsibilities-for-protecting-personal-information)

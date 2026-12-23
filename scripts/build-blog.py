@@ -59,8 +59,21 @@ def load_posts():
 
 
 def absolutize(md_text):
-    """Relative links (../../services/x/) become absolute for the .md mirror."""
-    return re.sub(r'\]\((?:\.\./)+', f']({SITE}/', md_text)
+    """Relative links become absolute for the .md mirror.
+
+    Sibling Field Notes links are written as ../slug/ and must land under /blog/.
+    Paths that already name a site root (blog/, services/, work/, start/, training/)
+    keep that root after the ../ segments are stripped.
+    """
+    site_roots = ('blog/', 'services/', 'work/', 'start/', 'training/')
+
+    def repl(match):
+        cleaned = re.sub(r'^(?:\.\./)+', '', match.group(1))
+        if not cleaned.startswith(site_roots):
+            cleaned = 'blog/' + cleaned
+        return f']({SITE}/{cleaned})'
+
+    return re.sub(r'\]\(((?:\.\./)+[^)\s]+)\)', repl, md_text)
 
 
 def render_body(post):

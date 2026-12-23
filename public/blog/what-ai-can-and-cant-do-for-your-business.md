@@ -3,7 +3,7 @@
 This is a plain-text version of https://kr8tiv.ai/blog/what-ai-can-and-cant-do-for-your-business/. The HTML page is the source of truth.
 
 - Author: Matt Haynes, founder of KR8TIV AI (Edmonton, Alberta)
-- Published: November 23, 2026. Updated: November 23, 2026.
+- Published: November 23, 2026. Updated: December 23, 2026.
 - Blog: https://kr8tiv.ai/blog/
 
 AI is a power tool, not a new hire. What it does well for Edmonton trades, shops and offices, where it falls on its face, and why firing people for a chatbot keeps backfiring.
@@ -152,6 +152,8 @@ Want the step-by-step version? [How to implement AI in your Edmonton business](h
 | Chasing an unpaid invoice | Flag it and draft the reminder | Decide when to call |
 
 If the task is repeatable and a mistake is cheap to catch, let AI take it. If a mistake costs money, safety or trust, AI prepares and a person decides.
+
+If the list is receipts, quote follow-ups, and invoice chasing, the next decision is whether to hire an admin or automate the typing. [Hire an admin or automate in Alberta](https://kr8tiv.ai/blog/hire-admin-or-automate-alberta/) prices the person first, then splits the work.
 
 ## Frequently asked questions
 

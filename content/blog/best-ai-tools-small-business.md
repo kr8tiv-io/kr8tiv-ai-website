@@ -5,7 +5,7 @@ seo_title: "Best AI Tools for Small Business in 2026 | KR8TIV AI"
 meta_description: "A plain-language guide to the best AI tools for small business: assistants, meetings, bookkeeping, automation, prices, and Canadian privacy notes."
 excerpt: "You do not need twelve AI subscriptions to run a small business. You need three or four tools that earn their keep on a Tuesday, and the nerve to cancel the rest."
 publish_date: '2026-12-22'
-updated: '2026-12-22'
+updated: '2026-12-23'
 draft: false
 author: Matt Haynes
 category: Field notes
@@ -110,6 +110,8 @@ Where AI genuinely shines in small-business admin is **receipt and job-note inta
 
 A human bookkeeper still reconciles the books, checks GST, and files with the CRA. AI sorts the shoebox. It does not sign the return.
 
+If you are deciding whether to hire someone to retype that shoebox, [hire an admin or automate in Alberta](../hire-admin-or-automate-alberta/) prices the person against the automation.
+
 ## Category 4: Workflow automation (the glue between your apps)
 
 Once your team is using a core assistant every week, you will notice the next bottleneck: humans acting as copy-and-paste cables between apps. A lead fills out your website form on Friday afternoon, somebody copies it into a spreadsheet, somebody else copies it into an email, and by Monday morning the lead has already hired your competitor.
@@ -119,7 +121,7 @@ Two tools lead this category for small businesses:
 - **Zapier**: The easiest place to start if nobody on your team likes looking at flowcharts. The $0 starter tier gives you 100 tasks a month for simple two-step connections. Zapier Professional starts at $19.99 USD a month billed annually ($29.99 monthly) for 750 tasks. The 2,000-task tier sits on the Team plan, from $69 USD a month billed annually. It connects to almost every small-business app on earth, including QuickBooks Online, Gmail, HubSpot, and Slack.
 - **Make (formerly Integromat)**: Visual, flexible, and much cheaper once your volume climbs. The $0 starter tier includes 1,000 credits a month. Make Core lists at $12 USD a month billed annually for 10,000 credits, with Pro at $21 USD a month billed annually. Make takes an extra hour to learn, and then saves you a pile of money if you run multi-step workflows.
 
-Do not wire up ten automations on your first weekend. Pick one repetitive, low-risk job, like turning a website enquiry into a tidy row in your tracker plus a draft reply sitting in your inbox for human approval. Our step-by-step walkthrough of that 30-day pilot lives in [how to automate your business with AI](../how-to-implement-ai-in-your-business-edmonton/).
+Do not wire up ten automations on your first weekend. Pick one repetitive, low-risk job, like turning a website enquiry into a tidy row in your tracker plus a draft reply sitting in your inbox for human approval. Our step-by-step walkthrough of that 30-day pilot lives in [how to automate your business with AI](../how-to-implement-ai-in-your-business-edmonton/). Listed Zapier and Make prices are only the first layer. [What AI automation costs a small business in Canada](../ai-automation-cost-small-business-canada/) adds setup, upkeep, and a payback worksheet in dollars.
 
 ## Category 5: Cited research and voice-to-text
 
